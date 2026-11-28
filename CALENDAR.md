@@ -9,13 +9,14 @@ Short pada hari video sebaiknya memancing ke video itu; Short pada hari lain bol
 - [x] Short #4 — 48% Anak Bukan Anak Suami Ibunya (Jum 27 Nov 20.00 WIB) https://www.youtube.com/watch?v=EfGFTVRCqU0
 - [x] Video #4 — Setia Itu Kodrat atau Budaya? (Sab 28 Nov, terjadwal 17.00 WIB) https://www.youtube.com/watch?v=GdZwAcoKiUE
 - [x] Short #6 — Suami Cuma Datang Malam Hari, Pulang Sebelum Fajar? Tradisi Mosuo (Sab 28 Nov, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=27IwbKDce1c
+- [x] Short #7 — "5 Bahasa Cinta" Itu Mitos? Ini Kata Ilmuwan (Min 29 Nov, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=FWTQPi8Txws
 
 ## Rencana
 | Tanggal | Video 17.00 | Short 20.00 |
 |---|---|---|
 | Jum 27 Nov | – | [x] Short #4 "Anak dengan dua ayah?" https://www.youtube.com/watch?v=EfGFTVRCqU0 |
 | Sab 28 Nov | [x] #4 Setia Itu Kodrat atau Budaya? (terjadwal 17.00) https://www.youtube.com/watch?v=GdZwAcoKiUE | [x] Short #6 "Suami Cuma Datang Malam Hari" (Mosuo, terjadwal 20.00) https://www.youtube.com/watch?v=27IwbKDce1c |
-| Min 29 Nov | – | [ ] Himba: 48% anak, dan suami tahu |
+| Min 29 Nov | – | [x] Short #7 "5 Bahasa Cinta" Itu Mitos? (terjadwal 20.00; menggantikan topik Himba yang sudah dibahas Short #4) https://www.youtube.com/watch?v=FWTQPi8Txws |
 | Sen 30 Nov | – | [ ] "Contempt": prediktor perceraian terkuat (teaser #5) |
 | Sel 1 Des | [ ] #5 Rahasia pernikahan awet (Gottman: 5:1, empat penunggang kuda, upaya perbaikan) | [ ] Kritik vs keluhan: bedanya |
 | Rab 2 Des | – | [ ] Separuh budaya tak kenal ciuman romantis (teaser #6) |
@@ -38,4 +39,4 @@ Short pada hari video sebaiknya memancing ke video itu; Short pada hari lain bol
 | Sab 19 Des | [ ] #13 Mitos keperawanan & selaput dara | [ ] Asal mitos "darah malam pertama" |
 
 ## Cadangan topik
-- Apakah "5 bahasa cinta" terbukti ilmiah? · Daya tarik: simetri, suara, bau · Stres, tidur & gairah · Kenapa orang ghosting? · Sejarah kontrasepsi kuno · Kenapa kita cemburu pada mantan pasangan?
+Daya tarik: simetri, suara, bau · Stres, tidur & gairah · Kenapa orang ghosting? · Sejarah kontrasepsi kuno · Kenapa kita cemburu pada mantan pasangan?
