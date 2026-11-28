@@ -1,0 +1,6 @@
+{"hook": [[0.3, "pop"], [1.2, "pop"], [2.2, "pop"], [3.2, "pop"], [4.2, "pop"], [8.2, "stamp"]],
+ "buku": [[0.2, "paper"], [1.4, "pop"], [6.0, "ding"]],
+ "tinjau": [[0.3, "paper"], [1.4, "stamp"]],
+ "temuan": [[0.5, "heartbeat"], [6.0, "stamp"]],
+ "gizi": [[0.4, "pop"], [1.0, "pop"], [1.6, "pop"]],
+ "CTA": [[0.1, "ding"], [0.8, "click"]]}
