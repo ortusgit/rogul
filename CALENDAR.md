@@ -10,6 +10,7 @@ Short pada hari video sebaiknya memancing ke video itu; Short pada hari lain bol
 - [x] Video #4 — Setia Itu Kodrat atau Budaya? (Sab 28 Nov, terjadwal 17.00 WIB) https://www.youtube.com/watch?v=GdZwAcoKiUE
 - [x] Short #6 — Suami Cuma Datang Malam Hari, Pulang Sebelum Fajar? Tradisi Mosuo (Sab 28 Nov, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=27IwbKDce1c
 - [x] Short #7 — "5 Bahasa Cinta" Itu Mitos? Ini Kata Ilmuwan (Min 29 Nov, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=FWTQPi8Txws
+- [x] Short #8 — Bukan Selingkuh! Ini Tanda Bahaya #1 Pernikahan (contempt, Sen 30 Nov, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=nhNimNNumqU
 
 ## Rencana
 | Tanggal | Video 17.00 | Short 20.00 |
@@ -17,7 +18,7 @@ Short pada hari video sebaiknya memancing ke video itu; Short pada hari lain bol
 | Jum 27 Nov | – | [x] Short #4 "Anak dengan dua ayah?" https://www.youtube.com/watch?v=EfGFTVRCqU0 |
 | Sab 28 Nov | [x] #4 Setia Itu Kodrat atau Budaya? (terjadwal 17.00) https://www.youtube.com/watch?v=GdZwAcoKiUE | [x] Short #6 "Suami Cuma Datang Malam Hari" (Mosuo, terjadwal 20.00) https://www.youtube.com/watch?v=27IwbKDce1c |
 | Min 29 Nov | – | [x] Short #7 "5 Bahasa Cinta" Itu Mitos? (terjadwal 20.00; menggantikan topik Himba yang sudah dibahas Short #4) https://www.youtube.com/watch?v=FWTQPi8Txws |
-| Sen 30 Nov | – | [ ] "Contempt": prediktor perceraian terkuat (teaser #5) |
+| Sen 30 Nov | – | [x] Short #8 "Contempt": tanda bahaya #1 pernikahan (teaser #5, terjadwal 20.00) https://www.youtube.com/watch?v=nhNimNNumqU |
 | Sel 1 Des | [ ] #5 Rahasia pernikahan awet (Gottman: 5:1, empat penunggang kuda, upaya perbaikan) | [ ] Kritik vs keluhan: bedanya |
 | Rab 2 Des | – | [ ] Separuh budaya tak kenal ciuman romantis (teaser #6) |
 | Kam 3 Des | [ ] #6 Kenapa manusia berciuman? (sejarah & sains) | [ ] Ciuman tertua dalam catatan sejarah |
