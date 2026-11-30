@@ -37,13 +37,16 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Kam 10 Des | [ ] Ensiklopedia Jawa yang jarang dibahas (teaser #9) | [ ] #9 Serat Centhini & Asmaragama: pendidikan seks Jawa kuno | [ ] Kisah Amongraga & Tambangraras |
 | Jum 11 Des | [ ] Asmaragama: nasihat Jawa soal kelembutan | – | [ ] Candi Sukuh: relief yang bikin kaget |
 | Sab 12 Des | [ ] Patah hati itu nyata secara fisik (teaser #10) | [ ] #10 Kenapa patah hati terasa sakit fisik? | [ ] Sindrom patah hati (takotsubo) |
-| Min 13 Des | [ ] Patah hati & obat pereda nyeri | – | [ ] Berapa lama move on menurut riset? |
+| Min 13 Des | [ ] Patah hati & obat pereda nyeri | [ ] **MARATON #1 "Cinta, Cemburu & Kesetiaan"** (±35–40 menit; urutan: #1 Cinta 3 tahun → #8 Kimia jatuh cinta → #2 Kenapa cemburu → #3 Kenapa selingkuh → #4 Setia itu budaya → #5 Rahasia pernikahan awet; sumber: branch arsip) | [ ] Berapa lama move on menurut riset? |
 | Sen 14 Des | [ ] Otak saat melihat foto mantan | – | [ ] Menikah karena cinta itu ide baru (teaser #11) |
 | Sel 15 Des | [ ] Dulu pernikahan = kontrak keluarga (teaser #11) | [ ] #11 Sejarah pernikahan: dari kontrak ke cinta | [ ] Mahar di berbagai budaya |
 | Rab 16 Des | [ ] Pernikahan tertua yang tercatat | – | [ ] Studi kaus bau & gen MHC (teaser #12) |
 | Kam 17 Des | [ ] Bisakah kita "mencium" pasangan yang cocok? (teaser #12) | [ ] #12 Feromon manusia: mitos atau fakta? | [ ] Parfum feromon: buang uang? |
 | Jum 18 Des | [ ] Suara & daya tarik | – | [ ] Tes keperawanan dikecam WHO (teaser #13) |
 | Sab 19 Des | [ ] Mitos selaput dara (teaser #13) | [ ] #13 Mitos keperawanan & selaput dara | [ ] Asal mitos "darah malam pertama" |
+
+## Maraton bulanan
+Satu video maraton (30–45 menit) per bulan, di hari tanpa video panjang, 17.00 WIB. #1: Min 13 Des. #2 (Jan 2027): "Sejarah & Budaya Asmara" (Kamasutra, Serat Centhini, sejarah pernikahan, ciuman, Mosuo/Himba).
 
 ## Cadangan topik
 Video: Daya tarik: simetri, suara, bau · Stres, tidur & gairah · Kenapa orang ghosting? · Sejarah kontrasepsi kuno · Kenapa kita cemburu pada mantan pasangan?

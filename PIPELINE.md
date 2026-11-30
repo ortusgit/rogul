@@ -98,6 +98,22 @@ Data 1 Okt–30 Nov: video panjang ±17 views/hari, rata-rata ditonton 1:40, tot
    - Playlist bertema (dibuat pemilik sekali di Studio): *Budaya & Kesetiaan*, *Cinta & Otak*, *Rahasia Pasangan Awet*, *Naskah & Sejarah Asmara*, *Kamasastra Shorts*. Sebutkan di ringkasan harian ke playlist mana video baru masuk.
    - **Layar akhir (end screen)** tidak bisa diatur lewat vidIQ: video panjang menyisakan 15–20 detik penutup dengan area kosong untuk layar akhir; di ringkasan harian, tulis instruksi untuk pemilik: "Studio → Editor → Layar akhir → Impor dari video → (video sebelumnya)" atau pilih 1 video + tombol subscribe.
 
+## Arsip & video maraton bulanan (disepakati 30 Nov 2026)
+**Arsip:** setiap video panjang final juga disimpan di branch **arsip** (tidak pernah di-force-push; tambah commit biasa):
+```bash
+cd /tmp && rm -rf ar && git clone --depth 1 -b arsip https://github.com/ortusgit/rogul ar
+cp <FINAL.mp4> /tmp/ar/videoNN-<slug>.mp4 && cd /tmp/ar && git add -A && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Arsip video #NN" && git -c push.negotiate=true push origin arsip
+```
+(Batas GitHub 100 MB per file: bila lebih, encode ulang CRF 23 sebelum diarsipkan.)
+
+**Maraton bulanan (30–45 menit, hampir tanpa kredit):** gabungan 5–7 video panjang setema dari branch arsip.
+- Tambahkan nilai baru agar bukan sekadar daur ulang: adegan pembuka baru (±30 detik, alur cerita maraton), jembatan pendek antarbagian (±10–15 detik: "tadi kita tahu…, sekarang…"), dan penutup ringkasan + pertanyaan komentar. Narasi baru saja yang memakai kredit (±1.000–1.500 total).
+- Buang adegan subscribe/pustaka/komentar dari tiap bagian bila perlu (potong dengan ffmpeg), satukan daftar pustaka di deskripsi.
+- Samakan resolusi 1920×1080, 30 fps, loudness −14 LUFS; gabung dengan ffmpeg concat (encode ulang).
+- Deskripsi wajib berisi bab (timestamp tiap bagian) + link video aslinya; thumbnail khusus "MARATON".
+- Tayang di hari tanpa video panjang (hari itu = 2 Short + 1 maraton = 3 upload), jam 17.00 WIB.
+
 ## 7. Setelah selesai
+- Video panjang: arsipkan file final ke branch `arsip` (lihat bagian Arsip).
 - Centang topik di `CALENDAR.md`, isi link YouTube, commit & push ke `main`.
 - Simpan naskah ke project "Konten Youtube": `claude/naskah-voice-over-<topik>.md`.
