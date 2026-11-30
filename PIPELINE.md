@@ -113,6 +113,14 @@ cp <FINAL.mp4> /tmp/ar/videoNN-<slug>.mp4 && cd /tmp/ar && git add -A && git -c 
 - Deskripsi wajib berisi bab (timestamp tiap bagian) + link video aslinya; thumbnail khusus "MARATON".
 - Tayang di hari tanpa video panjang (hari itu = 2 Short + 1 maraton = 3 upload), jam 17.00 WIB.
 
+## Anggaran vidIQ (keputusan pemilik 30 Nov 2026: kredit vidIQ dimaksimalkan untuk analitik & riset)
+Saldo 150 kredit/bulan (reset ±tanggal 26, 14.44 WIB). Upload & draf gratis. Cek `vidiq_balance` tiap pagi. Hitung: **anggaran bebas = saldo − (5 × sisa video panjang sampai reset) − penyangga 5**, lalu pakai sesuai jadwal berikut (5 kredit per panggilan kecuali disebut lain; cek biaya di deskripsi tool sebelum memakai tool baru; hindari laporan yang butuh ekstensi browser):
+- **Setiap video panjang:** `vidiq_keyword_research` (wajib, 5).
+- **Setiap Senin — Laporan mingguan ke pemilik (±15):** `vidiq_channel_analytics` report `top_videos` (7 hari), `traffic_sources` (7 hari), dan `audience_retention` untuk video panjang terbaik minggu lalu. Kirim ringkasan + 3 rekomendasi konkret di ringkasan harian, dan terapkan pelajarannya (titik penonton pergi → perbaiki pola naskah) di PIPELINE/kalender.
+- **Setiap Kamis — Ide topik (±5–10):** `vidiq_keyword_research` mode `rising` (niche: hubungan, psikologi cinta, sejarah seksualitas) atau `vidiq_outliers` di niche edukasi relasi; masukkan 2–3 topik terbaik ke cadangan CALENDAR.
+- **Sisa anggaran (hari lain):** kurva retensi (`audience_retention`) video panjang terbaru atau `shorts_vs_longform_split`, untuk memantau dampak strategi retensi.
+- 3 hari sebelum reset: habiskan sisa saldo untuk analitik tambahan yang paling berguna (mis. retensi beberapa video sekaligus, riset kata kunci topik bulan depan).
+
 ## 7. Setelah selesai
 - Video panjang: arsipkan file final ke branch `arsip` (lihat bagian Arsip).
 - Centang topik di `CALENDAR.md`, isi link YouTube, commit & push ke `main`.
