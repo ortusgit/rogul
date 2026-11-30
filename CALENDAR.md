@@ -1,6 +1,6 @@
 # Kalender konten Kamasastra
 
-Kesepakatan (diperbarui 30 Nov 2026, berlaku mulai Sel 1 Des): **2 Short setiap hari, 12.00 & 20.00 WIB**; **video panjang Rabu & Sabtu 17.00 WIB**.
+Kesepakatan (diperbarui 30 Nov 2026, berlaku mulai Sel 1 Des): **2 Short setiap hari, 12.00 & 20.00 WIB**; **video panjang Selasa, Kamis, Sabtu 17.00 WIB**.
 Pada hari video ada 3 upload (= batas harian vidIQ gratis), jadi jangan tambah upload lain di hari itu.
 Status: [ ] belum · [x] tayang (isi link). Topik boleh ditukar bila ada yang lebih relevan; tambahkan topik baru bila sisa daftar < 7 hari.
 Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh mengambil fakta dari video sebelumnya atau berdiri sendiri.
@@ -25,26 +25,25 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 ## Rencana
 | Tanggal | Short 12.00 | Video 17.00 | Short 20.00 |
 |---|---|---|---|
-| Sel 1 Des | [ ] Kritik vs keluhan: bedanya | – | [ ] Diam saat bertengkar (stonewalling): kenapa berbahaya |
-| Rab 2 Des | [ ] Kalimat kecil yang menyelamatkan pertengkaran (teaser #5) | [ ] #5 Rahasia pernikahan awet (Gottman: 5:1, empat penunggang kuda, upaya perbaikan) | [ ] Pasangan awet tetap punya masalah abadi |
-| Kam 3 Des | [ ] Separuh budaya tak kenal ciuman romantis | – | [ ] Kenapa kepala miring saat berciuman? |
+| Sel 1 Des | [ ] Kalimat kecil yang menyelamatkan pertengkaran (teaser #5) | [ ] #5 Rahasia pernikahan awet (Gottman: 5:1, empat penunggang kuda, upaya perbaikan) | [ ] Pasangan awet tetap punya masalah abadi |
+| Rab 2 Des | [ ] Kritik vs keluhan: bedanya | – | [ ] Diam saat bertengkar (stonewalling): kenapa berbahaya |
+| Kam 3 Des | [ ] Ciuman itu naluri atau budaya? (teaser #6) | [ ] #6 Kenapa manusia berciuman? (sejarah & sains) | [ ] Kenapa kepala miring saat berciuman? |
 | Jum 4 Des | [ ] Ciuman tertua dalam catatan sejarah | – | [ ] Satu ciuman, jutaan bakteri berpindah |
-| Sab 5 Des | [ ] Ciuman itu naluri atau budaya? (teaser #6) | [ ] #6 Kenapa manusia berciuman? (sejarah & sains) | [ ] Mitos "ciuman Eskimo" |
-| Min 6 Des | [ ] Kamasutra cuma sebagian kecil soal seks | – | [ ] Siapa Vatsyayana? |
-| Sen 7 Des | [ ] Kamasutra & 64 keterampilan | – | [ ] Kenapa Barat salah paham soal Kamasutra |
-| Sel 8 Des | [ ] Kamasutra soal etika berpacaran | – | [ ] Kamasutra ditulis untuk siapa? |
-| Rab 9 Des | [ ] Buku yang paling disalahpahami (teaser #7) | [ ] #7 Kamasutra yang sebenarnya (bukan buku posisi) | [ ] Pelajaran Kamasutra yang masih relevan |
-| Kam 10 Des | [ ] Otak jatuh cinta mirip otak kecanduan | – | [ ] Pelukan & oksitosin: fakta atau mitos? |
-| Jum 11 Des | [ ] Kenapa cinta baru bikin susah tidur | – | [ ] Serotonin & pikiran obsesif saat jatuh cinta |
-| Sab 12 Des | [ ] Notifikasi dari dia & dopamin (teaser #8) | [ ] #8 Kimia jatuh cinta: dopamin, oksitosin, serotonin | [ ] Kimia cinta jangka panjang |
-| Min 13 Des | [ ] Naskah Jawa 12 jilid tentang hidup & asmara | – | [ ] Asmaragama: nasihat Jawa soal kelembutan |
-| Sen 14 Des | [ ] Kenapa leluhur lebih terbuka soal ini? | – | [ ] Candi Sukuh: relief yang bikin kaget |
-| Sel 15 Des | [ ] Serat Centhini: siapa penulisnya? | – | [ ] Keharmonisan pasangan menurut naskah Jawa |
-| Rab 16 Des | [ ] Ensiklopedia Jawa yang jarang dibahas (teaser #9) | [ ] #9 Serat Centhini & Asmaragama: pendidikan seks Jawa kuno | [ ] Kisah Amongraga & Tambangraras |
-| Kam 17 Des | [ ] Patah hati & obat pereda nyeri | – | [ ] Sindrom patah hati (takotsubo) |
-| Jum 18 Des | [ ] Berapa lama move on menurut riset? | – | [ ] Otak saat melihat foto mantan |
-| Sab 19 Des | [ ] Patah hati itu nyata secara fisik (teaser #10) | [ ] #10 Kenapa patah hati terasa sakit fisik? | [ ] Cara pulih dari patah hati menurut riset |
+| Sab 5 Des | [ ] Buku yang paling disalahpahami (teaser #7) | [ ] #7 Kamasutra yang sebenarnya (bukan buku posisi) | [ ] Siapa Vatsyayana? |
+| Min 6 Des | [ ] Kamasutra & 64 keterampilan | – | [ ] Kenapa Barat salah paham soal Kamasutra |
+| Sen 7 Des | [ ] Kamasutra soal etika berpacaran | – | [ ] Otak jatuh cinta mirip otak kecanduan (teaser #8) |
+| Sel 8 Des | [ ] Notifikasi dari dia & dopamin (teaser #8) | [ ] #8 Kimia jatuh cinta: dopamin, oksitosin, serotonin | [ ] Kimia cinta jangka panjang |
+| Rab 9 Des | [ ] Pelukan & oksitosin: fakta atau mitos? | – | [ ] Kenapa cinta baru bikin susah tidur |
+| Kam 10 Des | [ ] Ensiklopedia Jawa yang jarang dibahas (teaser #9) | [ ] #9 Serat Centhini & Asmaragama: pendidikan seks Jawa kuno | [ ] Kisah Amongraga & Tambangraras |
+| Jum 11 Des | [ ] Asmaragama: nasihat Jawa soal kelembutan | – | [ ] Candi Sukuh: relief yang bikin kaget |
+| Sab 12 Des | [ ] Patah hati itu nyata secara fisik (teaser #10) | [ ] #10 Kenapa patah hati terasa sakit fisik? | [ ] Sindrom patah hati (takotsubo) |
+| Min 13 Des | [ ] Patah hati & obat pereda nyeri | – | [ ] Berapa lama move on menurut riset? |
+| Sen 14 Des | [ ] Otak saat melihat foto mantan | – | [ ] Menikah karena cinta itu ide baru (teaser #11) |
+| Sel 15 Des | [ ] Dulu pernikahan = kontrak keluarga (teaser #11) | [ ] #11 Sejarah pernikahan: dari kontrak ke cinta | [ ] Mahar di berbagai budaya |
+| Rab 16 Des | [ ] Pernikahan tertua yang tercatat | – | [ ] Studi kaus bau & gen MHC (teaser #12) |
+| Kam 17 Des | [ ] Bisakah kita "mencium" pasangan yang cocok? (teaser #12) | [ ] #12 Feromon manusia: mitos atau fakta? | [ ] Parfum feromon: buang uang? |
+| Jum 18 Des | [ ] Suara & daya tarik | – | [ ] Tes keperawanan dikecam WHO (teaser #13) |
+| Sab 19 Des | [ ] Mitos selaput dara (teaser #13) | [ ] #13 Mitos keperawanan & selaput dara | [ ] Asal mitos "darah malam pertama" |
 
 ## Cadangan topik
-Video: Sejarah pernikahan: dari kontrak ke cinta · Feromon manusia: mitos atau fakta? · Mitos keperawanan & selaput dara · Daya tarik: simetri, suara, bau · Stres, tidur & gairah · Kenapa orang ghosting? · Sejarah kontrasepsi kuno.
-Short: Mahar di berbagai budaya · Studi kaus bau & gen MHC · Tes keperawanan dikecam WHO · Menikah karena cinta itu ide baru.
+Video: Daya tarik: simetri, suara, bau · Stres, tidur & gairah · Kenapa orang ghosting? · Sejarah kontrasepsi kuno · Kenapa kita cemburu pada mantan pasangan?
