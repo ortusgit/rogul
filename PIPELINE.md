@@ -65,12 +65,15 @@ Target −14 s/d −15 LUFS. Cek beberapa frame sebelum lanjut.
 ## Jadwal tayang (WIB)
 - Short **12.00** & **20.00** (setiap hari) · Video **17.00** (Selasa, Kamis, Sabtu). Hari video = 3 upload (batas harian vidIQ gratis). Siapkan kedua Short sekaligus agar pengguna cukup menyetujui sekali. Sesuaikan bila data vidIQ menunjukkan jam lain lebih baik.
 
-## Anggaran kualitas (sisa kredit ElevenLabs)
-Kebutuhan dasar ±22.800 kredit/minggu (3 video × 4.800 + 14 Short × 600); ruang kualitas tipis: musik khusus hanya untuk sebagian video; paket Creator 121.752/bulan. Sisanya dipakai untuk kualitas, **selalu sisakan cadangan ≥ 10.000** dan hitung dulu kebutuhan sampai tanggal reset:
-1. **Musik latar khusus per video panjang** (±900 kredit, model musik ElevenLabs; instrumental, tenang, sesuai suasana topik) → simpan juga ke `sfx/norm/` bila bagus untuk dipakai ulang. Short boleh memakai `musik-loop.mp3`.
-2. **Efek suara baru** yang pas dengan adegan (±17 kredit/efek, maks ±10 per video) → normalisasi lalu simpan di `sfx/norm/` dan commit agar bisa dipakai ulang.
-3. **Narasi lebih kaya**: video boleh 6–7 menit untuk topik besar; Short sampai 55 detik dengan 6–7 adegan.
-4. Jangan membuat ulang suara yang sudah ada; jangan memakai foto/AI realistis (kartun saja, agar label konten sintetis tetap "Tidak").
+## Anggaran kualitas (sisa kredit ElevenLabs DIHABISKAN untuk kualitas — keputusan pemilik 30 Nov 2026)
+Setiap pagi hitung: **anggaran bebas = sisa kredit − kebutuhan dasar sampai tanggal reset − penyangga 2.000**.
+Kebutuhan dasar: video ±4.800, Short ±600 (3 video + 14 Short per minggu). Penyangga 2.000 hanya untuk menutup kelebihan pemakaian, bukan cadangan.
+Bagi anggaran bebas secara merata ke sisa hari sampai reset, lalu habiskan bagian hari itu, urut prioritas:
+1. **Musik latar khusus untuk setiap video panjang** (±900; instrumental, sesuai suasana topik). Simpan yang bagus di `sfx/norm/` untuk dipakai ulang di Short.
+2. **Efek suara baru** yang pas dengan adegan (±17/efek): ambience lokasi, aksi tokoh, aksen data. Normalisasi lalu simpan di `sfx/norm/` dan commit.
+3. **Video lebih kaya**: 6–7 menit dengan lebih banyak adegan dan contoh; Short sampai 55 detik dengan 6–7 adegan.
+4. **Jingle/intro pendek Kamasastra** (sekali saja, ±900) bila belum ada di `sfx/norm/`.
+Menjelang tanggal reset, anggaran bebas tersisa boleh dipakai seluruhnya. Jangan membuat ulang suara yang sudah ada; jangan memakai foto/AI realistis (kartun saja).
 
 ## 7. Setelah selesai
 - Centang topik di `CALENDAR.md`, isi link YouTube, commit & push ke `main`.
