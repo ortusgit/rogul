@@ -75,6 +75,29 @@ Bagi anggaran bebas secara merata ke sisa hari sampai reset, lalu habiskan bagia
 4. **Jingle/intro pendek Kamasastra** (sekali saja, ±900) bila belum ada di `sfx/norm/`.
 Menjelang tanggal reset, anggaran bebas tersisa boleh dipakai seluruhnya. Jangan membuat ulang suara yang sudah ada; jangan memakai foto/AI realistis (kartun saja).
 
+## Strategi pertumbuhan (wajib sejak 1 Des 2026)
+Data 1 Okt–30 Nov: video panjang ±17 views/hari, rata-rata ditonton 1:40, total jam tayang memenuhi syarat ±5,7 jam. Target monetisasi (mulai 1 Feb 2027): 1.000 subscriber + 8.000 jam tayang video panjang/365 hari ≈ ±800 views video panjang/hari. Jam tayang video panjang adalah prioritas utama.
+
+1. **Retensi (lama tonton)**
+   - 30 detik pertama = hook: buka dengan klaim/angka paling mengejutkan + pertanyaan yang baru dijawab di akhir. Tanpa salam panjang; perkenalan Si Lontar maksimal 1 kalimat.
+   - Janji isi di adegan 2 ("di akhir video kamu akan tahu …").
+   - "Pertanyaan menggantung" di sekitar 40% dan 70% durasi (mis. "tapi ada satu temuan yang lebih aneh…").
+   - Adegan rata-rata ≤ 12 detik; tiap adegan punya gerakan/perubahan visual; hindari dua adegan teks berturut-turut.
+   - Ajakan subscribe di pertengahan, singkat; adegan pustaka & komentar di akhir dipadatkan.
+2. **Judul & thumbnail berbasis riset kata kunci**
+   - Untuk setiap video panjang: `vidiq_keyword_research` (mode research, bahasa Indonesia; 5 kredit) dengan 1 frasa inti topik. Pilih kata kunci dengan volume terbaik dan kompetisi wajar; masukkan ke 40 karakter pertama judul, kalimat pertama deskripsi, dan tag.
+   - Judul tetap provokatif tapi akurat; thumbnail maksimal 3–4 kata, berbeda dari judul (saling melengkapi).
+   - Anggaran vidIQ: maks ±70 kredit/bulan untuk riset kata kunci; sisakan sisanya untuk analitik.
+3. **Short mengarah ke video panjang**
+   - Setiap Short menyebut dan memancing video panjang terkait (adegan CTA: "versi lengkapnya: <judul video>").
+   - Deskripsi Short: baris pertama berisi link video panjang terkait.
+   - **Video terkait (Related video)** di Short tidak bisa diatur lewat vidIQ: di ringkasan harian, tulis instruksi untuk pemilik: "YouTube Studio → Short <judul> → Detail → Video terkait → pilih <judul video panjang>".
+4. **Rantai tontonan (sesi)**
+   - Narasi penutup video panjang menyebut video berikutnya/terkait secara spesifik.
+   - Deskripsi video panjang memuat link 2 video terkait + playlist.
+   - Playlist bertema (dibuat pemilik sekali di Studio): *Budaya & Kesetiaan*, *Cinta & Otak*, *Rahasia Pasangan Awet*, *Naskah & Sejarah Asmara*, *Kamasastra Shorts*. Sebutkan di ringkasan harian ke playlist mana video baru masuk.
+   - **Layar akhir (end screen)** tidak bisa diatur lewat vidIQ: video panjang menyisakan 15–20 detik penutup dengan area kosong untuk layar akhir; di ringkasan harian, tulis instruksi untuk pemilik: "Studio → Editor → Layar akhir → Impor dari video → (video sebelumnya)" atau pilih 1 video + tombol subscribe.
+
 ## 7. Setelah selesai
 - Centang topik di `CALENDAR.md`, isi link YouTube, commit & push ke `main`.
 - Simpan naskah ke project "Konten Youtube": `claude/naskah-voice-over-<topik>.md`.
