@@ -13,6 +13,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #7 — "5 Bahasa Cinta" Itu Mitos? Ini Kata Ilmuwan (Min 29 Nov, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=FWTQPi8Txws
 - [x] Short #8 — Bukan Selingkuh! Ini Tanda Bahaya #1 Pernikahan (contempt, Sen 30 Nov, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=nhNimNNumqU
 - [x] Short #9 — 1 Kalimat Kecil Ini Bisa Menyelamatkan Pertengkaranmu (Sel 1 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=n6UksGnKuHo
+- [x] Video #5 — Konflik Rumah Tangga Itu Normal. Yang Bikin Cerai Justru 4 Hal Ini (Sel 1 Des, terjadwal 17.00 WIB; arsip: video5) https://www.youtube.com/watch?v=TIkv0_My4VU
+- [x] Short #10 — 69% Pertengkaran Pasangan Tak Pernah Selesai (Dan Itu Normal) (Sel 1 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=HQofNH3K4Xk
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -26,7 +28,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 ## Rencana
 | Tanggal | Short 12.00 | Video 17.00 | Short 20.00 |
 |---|---|---|---|
-| Sel 1 Des | [x] Kalimat kecil yang menyelamatkan pertengkaran (teaser #5) https://www.youtube.com/watch?v=n6UksGnKuHo | [ ] SIAP (draf vidIQ, menunggu persetujuan) #5 "Konflik Rumah Tangga Itu Normal. Yang Bikin Cerai Justru 4 Hal Ini" (`video05-awet/`, arsip: video5) | [ ] SIAP (draf vidIQ, menunggu persetujuan) "69% Pertengkaran Pasangan Tak Pernah Selesai" (`short-masalah-abadi/`) |
+| Sel 1 Des | [x] Kalimat kecil yang menyelamatkan pertengkaran (teaser #5) https://www.youtube.com/watch?v=n6UksGnKuHo | [x] #5 "Konflik Rumah Tangga Itu Normal. Yang Bikin Cerai Justru 4 Hal Ini" (terjadwal 17.00; `video05-awet/`, arsip: video5) https://www.youtube.com/watch?v=TIkv0_My4VU | [x] "69% Pertengkaran Pasangan Tak Pernah Selesai" (terjadwal 20.00; `short-masalah-abadi/`) https://www.youtube.com/watch?v=HQofNH3K4Xk |
 | Rab 2 Des | [ ] Kritik vs keluhan: bedanya | – | [ ] Diam saat bertengkar (stonewalling): kenapa berbahaya |
 | Kam 3 Des | [ ] Ciuman itu naluri atau budaya? (teaser #6) | [ ] #6 Kenapa manusia berciuman? (sejarah & sains) | [ ] Kenapa kepala miring saat berciuman? |
 | Jum 4 Des | [ ] Ciuman tertua dalam catatan sejarah | – | [ ] Satu ciuman, jutaan bakteri berpindah |
