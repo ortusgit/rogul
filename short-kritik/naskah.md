@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "\"Kamu SELALU Begitu!\" Kalimat Kecil yang Diam-diam Merusak Hubungan"
 
-Status: DRAF, menunggu tinjauan ahli · Rencana tayang Rab 2 Des 2026, 12.00 WIB
+Status: DRAF, menunggu tinjauan ahli · Tayang Rab 2 Des 2026, 12.00 WIB · https://www.youtube.com/watch?v=tEhLmXvqp0M
 Format: Short 9:16, 57,3 detik, 6 adegan · Suara: Mona (ElevenLabs, eleven_multilingual_v2) · Repo: `ortusgit/rogul/short-kritik/` · Mengarah ke video #5
 
 **short-01.mp3**: Kamu selalu lupa! Kamu nggak pernah peduli! Terasa wajar saat kesal, padahal kalimat begini merusak pertengkaran.

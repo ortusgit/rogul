@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Dia Diam Saat Bertengkar? Ini Tanda Bahaya Stonewalling"
 
-Status: DRAF, menunggu tinjauan ahli · Rencana tayang Rab 2 Des 2026, 20.00 WIB
+Status: DRAF, menunggu tinjauan ahli · Tayang Rab 2 Des 2026, 20.00 WIB · https://www.youtube.com/watch?v=SYMVHJ5cvkU
 Format: Short 9:16, 51,8 detik, 6 adegan · Suara: Mona (ElevenLabs, eleven_multilingual_v2) · Repo: `ortusgit/rogul/short-stonewalling/` · Mengarah ke video #5
 
 **short-01.mp3**: Saat bertengkar, dia tiba-tiba diam, buang muka, sibuk dengan ponsel. Kelihatannya tenang. Padahal tubuhnya sedang panik.

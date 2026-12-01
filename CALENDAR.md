@@ -15,6 +15,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #9 — 1 Kalimat Kecil Ini Bisa Menyelamatkan Pertengkaranmu (Sel 1 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=n6UksGnKuHo
 - [x] Video #5 — Konflik Rumah Tangga Itu Normal. Yang Bikin Cerai Justru 4 Hal Ini (Sel 1 Des, terjadwal 17.00 WIB; arsip: video5) https://www.youtube.com/watch?v=TIkv0_My4VU
 - [x] Short #10 — 69% Pertengkaran Pasangan Tak Pernah Selesai (Dan Itu Normal) (Sel 1 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=HQofNH3K4Xk
+- [x] Short #11 — "Kamu SELALU Begitu!" Kalimat Kecil yang Diam-diam Merusak Hubungan (Rab 2 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=tEhLmXvqp0M
+- [x] Short #12 — Dia Diam Saat Bertengkar? Ini Tanda Bahaya Stonewalling (Rab 2 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=SYMVHJ5cvkU
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -29,7 +31,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Tanggal | Short 12.00 | Video 17.00 | Short 20.00 |
 |---|---|---|---|
 | Sel 1 Des | [x] Kalimat kecil yang menyelamatkan pertengkaran (teaser #5) https://www.youtube.com/watch?v=n6UksGnKuHo | [x] #5 "Konflik Rumah Tangga Itu Normal. Yang Bikin Cerai Justru 4 Hal Ini" (terjadwal 17.00; `video05-awet/`, arsip: video5) https://www.youtube.com/watch?v=TIkv0_My4VU | [x] "69% Pertengkaran Pasangan Tak Pernah Selesai" (terjadwal 20.00; `short-masalah-abadi/`) https://www.youtube.com/watch?v=HQofNH3K4Xk |
-| Rab 2 Des | [ ] SIAP (draf vidIQ, menunggu "ya") "Kamu SELALU Begitu!" kritik vs keluhan (`short-kritik/`) | – | [ ] SIAP (draf vidIQ, menunggu "ya") "Dia Diam Saat Bertengkar?" stonewalling (`short-stonewalling/`) |
+| Rab 2 Des | [x] "Kamu SELALU Begitu!" kritik vs keluhan (terjadwal 12.00; `short-kritik/`) https://www.youtube.com/watch?v=tEhLmXvqp0M | – | [x] "Dia Diam Saat Bertengkar?" stonewalling (terjadwal 20.00; `short-stonewalling/`) https://www.youtube.com/watch?v=SYMVHJ5cvkU |
 | Kam 3 Des | [ ] Ciuman itu naluri atau budaya? (teaser #6) | [ ] #6 Kenapa manusia berciuman? (sejarah & sains) | [ ] Kenapa kepala miring saat berciuman? |
 | Jum 4 Des | [ ] Ciuman tertua dalam catatan sejarah | – | [ ] Satu ciuman, jutaan bakteri berpindah |
 | Sab 5 Des | [ ] Buku yang paling disalahpahami (teaser #7) | [ ] #7 Kamasutra yang sebenarnya (bukan buku posisi) | [ ] Siapa Vatsyayana? |
