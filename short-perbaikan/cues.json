@@ -1,0 +1,6 @@
+{"hook": [[0.3, "pop"], [1.2, "pop"], [2.0, "pop"]],
+ "lab": [[0.3, "click"], [1.0, "heartbeat"], [2.6, "paper"]],
+ "contoh": [[0.4, "pop"], [1.2, "pop"], [2.8, "pop"], [3.6, "stamp"]],
+ "gagal": [[0.4, "pop"], [1.2, "stamp"]],
+ "sambut": [[1.2, "heartbeat"], [2.8, "stamp"]],
+ "CTA": [[0.1, "ding"], [0.8, "pop"], [1.6, "pop"], [2.4, "pop"], [3.2, "pop"]]}

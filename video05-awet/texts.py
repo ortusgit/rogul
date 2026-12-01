@@ -1,0 +1,36 @@
+TX = [
+("hook","Tiga menit pertama sebuah pertengkaran bisa memberi petunjuk, apakah pasangan itu masih bersama enam tahun kemudian. Dan petunjuknya bukan seberapa sering mereka bertengkar."),
+("janji","Aku Si Lontar. Di akhir video ini, kamu akan tahu empat kebiasaan yang paling sering mendahului perceraian, dan satu kalimat kecil yang dipakai pasangan awet untuk meredam pertengkaran."),
+("lovelab","Di Universitas Washington, psikolog John Gottman membangun apartemen yang dijuluki Laboratorium Cinta. Pasangan menginap di sana, direkam kamera, sambil dipantau detak jantungnya."),
+("tigamenit","Dalam satu studi, seratus dua puluh empat pasangan pengantin baru diminta membahas sumber konflik mereka, lalu diikuti selama enam tahun. Tujuh belas pasangan akhirnya bercerai."),
+("kasar","Pasangan yang kemudian bercerai membuka pembicaraan dengan lebih banyak emosi negatif sejak menit-menit pertama. Gottman menyebutnya awal yang kasar, atau harsh startup."),
+("duapintu","Coba bandingkan. Kamu memang nggak pernah peduli! Atau: aku capek, bisa bantu cuci piring malam ini? Isinya sama, tapi pintu yang dibuka sangat berbeda."),
+("rasio","Yang mengejutkan, pasangan yang awet tetap bertengkar. Bedanya ada pada rasio: sekitar lima interaksi positif untuk setiap satu yang negatif, bahkan di tengah konflik."),
+("tabungan","Interaksi positif itu sederhana: mengangguk, bercanda, menyentuh tangan, atau berkata aku paham maksudmu. Kecil, tapi menumpuk seperti tabungan."),
+("kuda","Lalu ada empat pola yang Gottman juluki empat penunggang kuda kiamat. Kalau keempatnya sering muncul, hubungan sedang dalam bahaya. Kita kenali satu per satu."),
+("kritik","Penunggang pertama: kritik. Bukan keluhan soal perbuatan, tapi serangan pada karakter. Kamu selalu egois. Kamu memang pemalas."),
+("keluhan","Bedanya tipis. Keluhan: aku kesal piringnya menumpuk. Kritik: kamu memang jorok. Yang pertama membahas kejadian, yang kedua menyerang orangnya."),
+("defensif","Kedua: defensif. Membela diri dan membalikkan tuduhan, seolah berkata: masalahnya bukan aku, tapi kamu."),
+("subscribe","Kalau kamu merasa tersindir dua poin tadi, tenang, hampir semua orang pernah. Subscribe Kamasastra supaya bagian berikutnya tidak terlewat."),
+("contempt","Ketiga, dan yang paling berbahaya: contempt, rasa merendahkan. Sindiran sinis, ejekan, memutar bola mata. Gottman menyebutnya peramal perceraian yang paling kuat."),
+("infeksi","Dalam pengamatan Gottman, makin sering suami memasang wajah menghina saat bertengkar, makin sering istrinya sakit infeksi dalam empat tahun berikutnya."),
+("membisu","Keempat: membisu, atau stonewalling. Menutup diri, menatap ponsel, pergi tanpa kata. Dalam pengamatan Gottman, pelakunya lebih sering laki-laki."),
+("banjir","Kenapa orang membisu? Sering karena tubuhnya kebanjiran emosi. Detak jantung bisa melonjak di atas seratus kali per menit, dan otak sulit berpikir jernih."),
+("jeda","Penawarnya: berhenti sejenak. Gottman menyarankan jeda sekitar dua puluh menit untuk menenangkan diri, lalu kembali melanjutkan pembicaraan."),
+("abadi","Tapi ada satu temuan yang lebih mengejutkan. Sebagian besar pertengkaran pasangan ternyata tidak akan pernah selesai. Dan itu tidak apa-apa."),
+("enampuluh","Menurut Gottman, sekitar enam puluh sembilan persen konflik pasangan adalah masalah abadi, berakar pada perbedaan kepribadian dan kebutuhan yang tidak akan hilang."),
+("beda","Yang satu suka rapi, yang lain santai. Yang satu hemat, yang lain spontan. Pasangan awet tidak menghapus perbedaan itu. Mereka belajar membicarakannya sambil tetap tertawa."),
+("ajakan","Rahasia lain ada di momen kecil sehari-hari. Lihat, ada burung bagus di luar! Itu ajakan untuk terhubung. Pasangan bisa menoleh, atau mengabaikannya."),
+("delapanenam","Dalam studi pengantin baru, pasangan yang masih bersama enam tahun kemudian menoleh pada ajakan semacam itu delapan puluh enam persen waktu. Yang bercerai, hanya tiga puluh tiga persen."),
+("menabung","Jadi setiap kali kamu meletakkan ponsel untuk menanggapi pasangan, kamu sedang menabung di rekening hubungan kalian."),
+("perbaikan","Lalu, kalimat kecil yang kujanjikan tadi? Namanya upaya perbaikan. Maaf, aku tadi kasar. Atau, boleh kita ulang dari awal? Kalau upaya ini terus gagal, itu penanda masa depan yang suram."),
+("diterima","Yang menentukan bukan seberapa indah kalimatnya, tapi apakah pasangan mau menerimanya. Dan itu jauh lebih mudah kalau tabungan lima banding satu tadi masih penuh."),
+("catatan","Catatan jujur: banyak angka ini berasal dari Gottman dan lembaganya sendiri, dengan sampel pasangan Amerika. Klaim akurasinya dalam meramal perceraian juga pernah dikritik peneliti lain."),
+("pustaka","Semua sumber ada di deskripsi. Cek sendiri, jangan langsung percaya, termasuk pada daun lontar tua sepertiku."),
+("komentar","Sekarang giliranmu. Dari empat penunggang kuda tadi, mana yang paling sering muncul saat kamu bertengkar? Jawab jujur di kolom komentar."),
+("penutup","Kamis nanti, kita bahas pertanyaan yang lebih manis: kenapa manusia berciuman? Sambil menunggu, tonton video tentang setia itu kodrat atau budaya, di layar ini. Sampai jumpa, dari Si Lontar!"),
+]
+if __name__=="__main__":
+    t=0
+    for k,(i,s) in enumerate(TX): t+=len(s); print(k+1,i,len(s))
+    print("total",t,"est sec",t/14.5)
