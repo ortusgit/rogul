@@ -73,6 +73,8 @@ Bagi anggaran bebas secara merata ke sisa hari sampai reset, lalu habiskan bagia
 2. **Efek suara baru** yang pas dengan adegan (±17/efek): ambience lokasi, aksi tokoh, aksen data. Normalisasi lalu simpan di `sfx/norm/` dan commit.
 3. **Video lebih kaya**: 6–7 menit dengan lebih banyak adegan dan contoh; Short sampai 55 detik dengan 6–7 adegan.
 4. **Jingle/intro pendek Kamasastra** (sekali saja, ±900) bila belum ada di `sfx/norm/`.
+   Catatan harga (cek 2 Des 2026): efek suara `eleven_text_to_sound_v2` = ±17 kredit/efek (estimate_only menampilkan 55, tagihan nyata 17). Musik `eleven_music_v1`/`v2_5` = estimasi 1.650 kredit per generasi; pakai `estimate_only` dulu dan jadwalkan di hari dengan anggaran bebas cukup.
+   Efek di `sfx/norm/` (2 Des): + buzzer (salah), tick (jam), bricks (tumpukan bata).
 Menjelang tanggal reset, anggaran bebas tersisa boleh dipakai seluruhnya. Jangan membuat ulang suara yang sudah ada; jangan memakai foto/AI realistis (kartun saja).
 
 ## Strategi pertumbuhan (wajib sejak 1 Des 2026)

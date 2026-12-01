@@ -1,0 +1,6 @@
+{"hook": [[0.3, "pop"], [1.0, "phone"], [2.8, "heartbeat"]],
+ "tembok": [[0.3, "bricks"], [1.1, "bricks"], [1.9, "bricks"], [2.8, "paper"]],
+ "persen": [[0.4, "pop"], [1.2, "pop"], [2.0, "pop"], [3.0, "stamp"]],
+ "banjir": [[0.1, "heartbeat"], [1.5, "heartbeat"], [2.6, "pop"]],
+ "jeda": [[0.1, "tick"], [1.2, "pop"], [2.0, "ding"]],
+ "CTA": [[0.1, "ding"], [1.2, "pop"], [2.0, "pop"], [2.8, "pop"], [3.6, "pop"], [4.4, "click"]]}

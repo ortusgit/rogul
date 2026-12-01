@@ -29,7 +29,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Tanggal | Short 12.00 | Video 17.00 | Short 20.00 |
 |---|---|---|---|
 | Sel 1 Des | [x] Kalimat kecil yang menyelamatkan pertengkaran (teaser #5) https://www.youtube.com/watch?v=n6UksGnKuHo | [x] #5 "Konflik Rumah Tangga Itu Normal. Yang Bikin Cerai Justru 4 Hal Ini" (terjadwal 17.00; `video05-awet/`, arsip: video5) https://www.youtube.com/watch?v=TIkv0_My4VU | [x] "69% Pertengkaran Pasangan Tak Pernah Selesai" (terjadwal 20.00; `short-masalah-abadi/`) https://www.youtube.com/watch?v=HQofNH3K4Xk |
-| Rab 2 Des | [ ] Kritik vs keluhan: bedanya | – | [ ] Diam saat bertengkar (stonewalling): kenapa berbahaya |
+| Rab 2 Des | [ ] SIAP (draf vidIQ, menunggu "ya") "Kamu SELALU Begitu!" kritik vs keluhan (`short-kritik/`) | – | [ ] SIAP (draf vidIQ, menunggu "ya") "Dia Diam Saat Bertengkar?" stonewalling (`short-stonewalling/`) |
 | Kam 3 Des | [ ] Ciuman itu naluri atau budaya? (teaser #6) | [ ] #6 Kenapa manusia berciuman? (sejarah & sains) | [ ] Kenapa kepala miring saat berciuman? |
 | Jum 4 Des | [ ] Ciuman tertua dalam catatan sejarah | – | [ ] Satu ciuman, jutaan bakteri berpindah |
 | Sab 5 Des | [ ] Buku yang paling disalahpahami (teaser #7) | [ ] #7 Kamasutra yang sebenarnya (bukan buku posisi) | [ ] Siapa Vatsyayana? |

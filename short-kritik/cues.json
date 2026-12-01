@@ -1,0 +1,6 @@
+{"hook": [[0.3, "pop"], [1.1, "pop"], [2.7, "stamp"]],
+ "beda": [[0.3, "pop"], [1.1, "pop"], [2.0, "paper"]],
+ "contoh": [[0.3, "pop"], [1.1, "ding"], [3.8, "pop"], [4.4, "buzzer"]],
+ "cap": [[0.3, "pop"], [1.0, "stamp"], [2.6, "pop"]],
+ "tigamenit": [[0.1, "tick"], [1.4, "ding"], [3.0, "pop"]],
+ "CTA": [[0.1, "ding"], [1.2, "pop"], [2.0, "pop"], [2.8, "pop"], [3.6, "pop"], [4.4, "click"]]}
