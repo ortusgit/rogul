@@ -1,6 +1,6 @@
 # Naskah voice-over: Video #5, "Konflik Rumah Tangga Itu Normal. Yang Bikin Cerai Justru 4 Hal Ini"
 
-Status: DRAF, menunggu tinjauan ahli · Jadwal tayang Sel 1 Des 2026, 17.00 WIB · Durasi 5:56 · 30 adegan
+Status: DRAF, menunggu tinjauan ahli · Tayang Sel 1 Des 2026, 17.00 WIB · https://www.youtube.com/watch?v=TIkv0_My4VU · Short 20.00: https://www.youtube.com/watch?v=HQofNH3K4Xk · Durasi 5:56 · 30 adegan
 Suara: Mona – Storyteller (ElevenLabs, eleven_multilingual_v2), 1 take per adegan · Repo: `ortusgit/rogul/video05-awet/` · Arsip: branch `arsip/video5-konflik-rumah-tangga.mp4`
 Kata kunci vidIQ: "konflik rumah tangga" (±3.440 pencarian/bln, kompetisi 33). Thumbnail: "Pertengkaran yang / 3 MENIT / meramal cerai?"
 
