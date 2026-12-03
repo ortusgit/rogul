@@ -76,6 +76,8 @@ Bagi anggaran bebas secara merata ke sisa hari sampai reset, lalu habiskan bagia
    Catatan harga (cek 2 Des 2026): efek suara `eleven_text_to_sound_v2` = ±17 kredit/efek (estimate_only menampilkan 55, tagihan nyata 17). Musik `eleven_music_v1`/`v2_5` = estimasi 1.650 kredit per generasi; pakai `estimate_only` dulu dan jadwalkan di hari dengan anggaran bebas cukup.
    Efek di `sfx/norm/` (2 Des): + buzzer (salah), tick (jam), bricks (tumpukan bata).
    Efek baru (3 Des): kiss (cium kartun), ape (simpanse), ew (penonton jijik), clay (menulis di tanah liat), harp (glissando romantis), germ (mikroba lucu). Gain sudah terdaftar di `mix_sfx.py`.
+   Efek baru (4 Des): oud (petikan oud Timur Tengah), gasp (penonton terkejut), counter (angka berputar + ding, 2,6 dtk), slurp (minum pakai sedotan), squish (mikroba lucu berlipat), sparkle (kilau penemuan).
+   Jingle: estimasi `eleven_music_v1` 6 detik = 1.650 kredit (cek 4 Des), belum dibuat; jadwalkan saat anggaran bebas harian cukup.
    Tips: `creative_get_generations` memberi URL unduhan lebih ringkas daripada `creative_get_flow_run_status`.
 Menjelang tanggal reset, anggaran bebas tersisa boleh dipakai seluruhnya. Jangan membuat ulang suara yang sudah ada; jangan memakai foto/AI realistis (kartun saja).
 

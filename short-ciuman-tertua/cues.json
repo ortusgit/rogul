@@ -1,0 +1,6 @@
+{"hook": [[0.3, "clay"], [1.2, "kiss"], [2.4, "stamp"]],
+ "meleset": [[0.3, "pop"], [1.4, "pop"], [2.2, "whoosh"], [2.8, "buzzer"]],
+ "mesopotamia": [[0.2, "oud"], [1.4, "sparkle"], [2.8, "paper"]],
+ "dewa": [[0.3, "clay"], [0.9, "sparkle"], [1.6, "pop"], [2.3, "kiss"]],
+ "aturan": [[0.2, "stamp"], [1.2, "pop"], [2.2, "gasp"], [2.8, "buzzer"]],
+ "CTA": [[0.1, "ding"], [1.0, "kiss"], [2.0, "pop"], [2.8, "click"]]}

@@ -1,0 +1,7 @@
+{"hook": [[0.3, "kiss"], [0.9, "squish"], [1.8, "counter"]],
+ "mulut": [[0.3, "pop"], [0.9, "squish"], [2.0, "ding"]],
+ "studi": [[0.4, "pop"], [1.2, "pop"], [2.0, "paper"], [3.4, "ding"]],
+ "probiotik": [[0.3, "slurp"], [1.6, "pop"], [2.2, "pop"], [2.8, "stamp"]],
+ "sembilan": [[0.3, "kiss"], [1.2, "kiss"], [2.4, "sparkle"], [3.2, "squish"]],
+ "hitung": [[0.3, "pop"], [1.2, "pop"], [2.0, "buzzer"], [2.6, "gasp"]],
+ "CTA": [[0.1, "ding"], [1.0, "kiss"], [2.0, "pop"], [2.8, "click"]]}
