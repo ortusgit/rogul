@@ -55,3 +55,4 @@ Satu video maraton (30–45 menit) per bulan, di hari tanpa video panjang, 17.00
 
 ## Cadangan topik
 Video: Daya tarik: simetri, suara, bau · Stres, tidur & gairah · Kenapa orang ghosting? · Sejarah kontrasepsi kuno · Kenapa kita cemburu pada mantan pasangan?
+- Riset vidIQ Kam 3 Des (rising + outliers, niche psikologi cinta): **Limerence: kenapa kita terobsesi pada crush?** (outlier Dr Tom Bellamy 2,4×; kata kunci "what if your crush" naik +235%/bulan) · **Tanda dia suka kamu menurut sains** (Zoomology 229 rb views dalam 1 bulan) · **Nafsu vs cinta: apa bedanya di otak?** (cocok jadi Short teaser #8). Volume pencarian Indonesia untuk topik ciuman masih < 750/bulan; "sejarah ciuman" kompetisi terendah (7).

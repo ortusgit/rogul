@@ -1,0 +1,37 @@
+TX = [
+("hook","Bayangkan menempelkan bibir ke bibir orang lain, bertukar air liur dan jutaan bakteri. Di separuh budaya dunia, ini dianggap menjijikkan. Tapi bagi banyak dari kita, ini tanda cinta. Kenapa?"),
+("janji","Aku Si Lontar. Di akhir video ini, kamu akan tahu apakah kera juga berciuman, di mana ciuman pertama tercatat dalam sejarah, dan teori ilmuwan tentang kenapa kita melakukannya."),
+("definisi","Ilmuwan butuh definisi dulu. Sebuah studi Oxford tahun dua ribu dua puluh lima mendefinisikan ciuman sebagai sentuhan mulut ke mulut yang tidak agresif, dan tanpa memindahkan makanan."),
+("kera","Dengan definisi itu, mereka mencari perilaku serupa pada primata. Ternyata simpanse, bonobo, dan orangutan juga berciuman."),
+("pohon","Lalu perilaku itu dipetakan di pohon keluarga primata, dan model statistiknya dijalankan sepuluh juta kali."),
+("jutatahun","Hasilnya, ciuman kemungkinan sudah ada pada leluhur kera besar, antara dua puluh satu koma lima dan enam belas koma sembilan juta tahun lalu."),
+("neanderthal","Bahkan Neanderthal kemungkinan berciuman. Manusia dan Neanderthal berbagi mikroba mulut yang sama, dan pernah kawin silang."),
+("tunggu","Jadi ciuman itu naluri warisan kera? Tunggu dulu. Ada satu temuan yang membuat cerita ini jauh lebih rumit."),
+("survei","Tahun dua ribu lima belas, antropolog William Jankowiak dan rekan memeriksa catatan etnografi dari seratus enam puluh delapan budaya di seluruh dunia."),
+("persen","Ciuman romantis hanya ditemukan di empat puluh enam persen budaya. Artinya, lebih dari separuh budaya tidak punya catatan ciuman romantis sama sekali."),
+("jijik","Saat pertama melihat orang Eropa berciuman, suku Thonga di Afrika bagian selatan menganggapnya menjijikkan. Suku Mehinaku di Amazon merasakan hal serupa. Di Trobriand, ciuman dianggap konyol."),
+("arktik","Masyarakat pemburu-peramu yang setara umumnya tidak berciuman romantis. Pengecualiannya kawasan Arktik: sembilan dari sebelas masyarakat di sana, termasuk Inuit, berciuman."),
+("kelas","Sebaliknya, masyarakat dengan kelas sosial yang tegas biasanya berciuman. Semakin rumit susunan masyarakatnya, semakin sering ciuman romantis muncul."),
+("subscribe","Kalau fakta ini baru buatmu, kamu ada di channel yang tepat. Subscribe Kamasastra, supaya fakta tabu berikutnya tidak terlewat."),
+("sejarah","Lalu kapan ciuman pertama kali tercatat dalam sejarah? Lama dianggap berasal dari naskah di Asia Selatan, sekitar tiga ribu lima ratus tahun lalu."),
+("tablet","Tapi tahun dua ribu dua puluh tiga, Troels Pank Arbøll dan Sophie Lund Rasmussen menunjukkan bukti yang lebih tua: lempeng tanah liat Mesopotamia, sekitar empat ribu lima ratus tahun lalu."),
+("mesopotamia","Di Mesopotamia, ciuman sudah menjadi bagian dari keintiman romantis, tapi juga dilakukan antara teman dan keluarga. Para peneliti menduga, ciuman tidak lahir di satu tempat saja."),
+("herpes","Ada juga sisi gelapnya. Teks medis Mesopotamia menyebut penyakit bernama bu'shanu, dengan gejala di mulut yang mirip herpes. Tapi para peneliti mengingatkan, teks kuno ini tidak bisa dibaca mentah-mentah."),
+("kenapa","Jadi, kalau ciuman tidak universal, kenapa begitu banyak manusia melakukannya? Ilmuwan punya beberapa teori. Dan salah satunya terdengar agak jorok."),
+("menilai","Teori pertama: ciuman membantu menilai calon pasangan. Survei Rafael Wlodarski di Oxford terhadap sekitar sembilan ratus orang menemukan, perempuan menilai ciuman lebih penting dibanding laki-laki."),
+("pertama","Perempuan juga lebih sering melaporkan ketertarikannya berubah setelah ciuman pertama. Seolah ciuman adalah tes rasa sebelum melangkah lebih jauh."),
+("merekat","Teori kedua: ciuman merekatkan hubungan. Dalam survei yang sama, kualitas ciuman berkaitan dengan kepuasan hubungan, sedangkan seberapa sering berhubungan seks tidak."),
+("hormon","Di Lafayette College, Wendy Hill meneliti lima belas pasangan. Setelah berciuman, hormon stres kortisol turun pada pria dan wanita. Tapi oksitosin hanya naik pada pria."),
+("suap","Teori ketiga, yang agak jorok: ciuman mungkin berasal dari kebiasaan ibu menyuapkan makanan yang sudah dikunyah ke mulut bayi. Ini masih dugaan, belum terbukti."),
+("bakteri","Satu hal yang pasti: ciuman memindahkan mikroba. Studi di Belanda menghitung, ciuman mesra sepuluh detik bisa memindahkan sekitar delapan puluh juta bakteri."),
+("miring","Bonus: sekitar dua pertiga orang memiringkan kepala ke kanan saat berciuman. Kebiasaan ini mungkin sudah terbentuk sejak dalam kandungan."),
+("jawaban","Jadi, naluri atau budaya? Jawabannya: keduanya. Akar biologisnya mungkin setua kera besar, tapi budaya yang menentukan apakah ciuman dianggap romantis, sopan, atau menjijikkan."),
+("catatan","Catatan jujur: data antropologi itu banyak berasal dari catatan awal abad kedua puluh, dan model evolusi Oxford bergantung pada data primata yang masih terbatas."),
+("pustaka","Semua sumber ada di deskripsi. Cek sendiri, jangan langsung percaya, termasuk pada daun lontar tua sepertiku."),
+("komentar","Sekarang giliranmu. Di keluargamu, ciuman itu hal biasa atau tabu? Ceritakan di kolom komentar."),
+("penutup","Sabtu nanti, kita bongkar buku yang paling disalahpahami di dunia: Kamasutra. Bukan buku posisi! Sambil menunggu, tonton video setia itu kodrat atau budaya, di layar ini. Sampai jumpa, dari Si Lontar!"),
+]
+if __name__=="__main__":
+    t=0
+    for k,(i,s) in enumerate(TX): t+=len(s); print(k+1,i,len(s))
+    print("total",t,"est sec",t/14.5)

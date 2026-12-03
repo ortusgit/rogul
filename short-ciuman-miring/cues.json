@@ -1,0 +1,6 @@
+{"hook": [[0.3, "kiss"], [1.4, "whoosh"], [2.2, "pop"]],
+ "studi": [[0.3, "pop"], [0.9, "pop"], [1.5, "pop"], [2.1, "pop"], [2.8, "stamp"], [3.6, "paper"]],
+ "persen": [[0.4, "pop"], [1.2, "pop"], [2.2, "stamp"]],
+ "bayi": [[0.3, "heartbeat"], [1.8, "harp"]],
+ "bangladesh": [[0.3, "kiss"], [1.2, "buzzer"], [2.6, "ding"], [3.2, "paper"]],
+ "CTA": [[0.1, "ding"], [1.0, "kiss"], [2.0, "pop"], [2.6, "pop"], [3.4, "click"]]}

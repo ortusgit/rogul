@@ -1,0 +1,6 @@
+{"hook": [[0.3, "kiss"], [1.2, "pop"], [2.6, "stamp"]],
+ "persen": [[0.3, "paper"], [0.8, "pop"], [1.6, "pop"], [2.4, "pop"], [3.4, "ding"]],
+ "thonga": [[0.3, "kiss"], [1.0, "ew"], [2.8, "pop"]],
+ "kelas": [[0.4, "pop"], [1.4, "pop"], [2.0, "pop"], [2.6, "harp"]],
+ "kera": [[0.2, "ape"], [1.2, "kiss"], [2.4, "paper"]],
+ "CTA": [[0.1, "ding"], [1.0, "kiss"], [2.0, "pop"], [2.8, "click"]]}
