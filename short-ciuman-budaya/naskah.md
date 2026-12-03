@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Berciuman Bukan Naluri? Separuh Budaya Dunia Tak Mengenal Ciuman Romantis"
 
-Status: DRAF, menunggu tinjauan ahli · Tayang Kam 3 Des 2026, 12.00 WIB · LINK
+Status: DRAF, menunggu tinjauan ahli · Tayang Kam 3 Des 2026, 12.00 WIB · https://www.youtube.com/watch?v=6LoCx89B4p0
 Format: Short 9:16, 55,1 detik, 6 adegan · Suara: Mona (ElevenLabs, eleven_multilingual_v2) · Repo: `ortusgit/rogul/short-ciuman-budaya/` · Mengarah ke video #6
 
 **short-01.mp3**: Kamu kira berciuman itu naluri semua manusia? Ternyata, di lebih dari separuh budaya dunia, ciuman romantis tidak tercatat.

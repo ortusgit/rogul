@@ -17,6 +17,9 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #10 — 69% Pertengkaran Pasangan Tak Pernah Selesai (Dan Itu Normal) (Sel 1 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=HQofNH3K4Xk
 - [x] Short #11 — "Kamu SELALU Begitu!" Kalimat Kecil yang Diam-diam Merusak Hubungan (Rab 2 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=tEhLmXvqp0M
 - [x] Short #12 — Dia Diam Saat Bertengkar? Ini Tanda Bahaya Stonewalling (Rab 2 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=SYMVHJ5cvkU
+- [x] Short #13 — Berciuman Bukan Naluri? Separuh Budaya Dunia Tak Mengenal Ciuman Romantis (Kam 3 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=6LoCx89B4p0
+- [x] Video #6 — Sejarah Ciuman: Kenapa Manusia Berciuman? (Kam 3 Des, terjadwal 17.00 WIB; arsip: video06) https://www.youtube.com/watch?v=ldXnK0IkTHQ
+- [x] Short #14 — Kenapa Kepala Miring ke Kanan Saat Berciuman? (Kam 3 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=Ilb6sB6TNDU
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -32,7 +35,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 |---|---|---|---|
 | Sel 1 Des | [x] Kalimat kecil yang menyelamatkan pertengkaran (teaser #5) https://www.youtube.com/watch?v=n6UksGnKuHo | [x] #5 "Konflik Rumah Tangga Itu Normal. Yang Bikin Cerai Justru 4 Hal Ini" (terjadwal 17.00; `video05-awet/`, arsip: video5) https://www.youtube.com/watch?v=TIkv0_My4VU | [x] "69% Pertengkaran Pasangan Tak Pernah Selesai" (terjadwal 20.00; `short-masalah-abadi/`) https://www.youtube.com/watch?v=HQofNH3K4Xk |
 | Rab 2 Des | [x] "Kamu SELALU Begitu!" kritik vs keluhan (terjadwal 12.00; `short-kritik/`) https://www.youtube.com/watch?v=tEhLmXvqp0M | – | [x] "Dia Diam Saat Bertengkar?" stonewalling (terjadwal 20.00; `short-stonewalling/`) https://www.youtube.com/watch?v=SYMVHJ5cvkU |
-| Kam 3 Des | [ ] Ciuman itu naluri atau budaya? (teaser #6) | [ ] #6 Kenapa manusia berciuman? (sejarah & sains) | [ ] Kenapa kepala miring saat berciuman? |
+| Kam 3 Des | [x] "Berciuman Bukan Naluri?" (terjadwal 12.00; `short-ciuman-budaya/`) https://www.youtube.com/watch?v=6LoCx89B4p0 | [x] #6 "Sejarah Ciuman: Kenapa Manusia Berciuman?" (terjadwal 17.00; `video06-ciuman/`, arsip: video06) https://www.youtube.com/watch?v=ldXnK0IkTHQ | [x] "Kenapa Kepala Miring ke Kanan Saat Berciuman?" (terjadwal 20.00; `short-ciuman-miring/`) https://www.youtube.com/watch?v=Ilb6sB6TNDU |
 | Jum 4 Des | [ ] Ciuman tertua dalam catatan sejarah | – | [ ] Satu ciuman, jutaan bakteri berpindah |
 | Sab 5 Des | [ ] Buku yang paling disalahpahami (teaser #7) | [ ] #7 Kamasutra yang sebenarnya (bukan buku posisi) | [ ] Siapa Vatsyayana? |
 | Min 6 Des | [ ] Kamasutra & 64 keterampilan | – | [ ] Kenapa Barat salah paham soal Kamasutra |

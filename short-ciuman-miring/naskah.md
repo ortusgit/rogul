@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Kenapa Kepala Miring ke Kanan Saat Berciuman? Ini Kata Sains"
 
-Status: DRAF, menunggu tinjauan ahli · Tayang Kam 3 Des 2026, 20.00 WIB · LINK
+Status: DRAF, menunggu tinjauan ahli · Tayang Kam 3 Des 2026, 20.00 WIB · https://www.youtube.com/watch?v=Ilb6sB6TNDU
 Format: Short 9:16, 56,0 detik, 6 adegan · Suara: Mona (ElevenLabs, eleven_multilingual_v2) · Repo: `ortusgit/rogul/short-ciuman-miring/` · Mengarah ke video #6
 
 **short-01.mp3**: Perhatikan orang berciuman. Sekitar dua dari tiga pasangan memiringkan kepala ke kanan. Kenapa bukan ke kiri?

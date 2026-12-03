@@ -1,6 +1,6 @@
 # Naskah voice-over: Video #6, "Sejarah Ciuman: Kenapa Manusia Berciuman?"
 
-Status: DRAF, menunggu tinjauan ahli · Tayang Kam 3 Des 2026, 17.00 WIB · LINK
+Status: DRAF, menunggu tinjauan ahli · Tayang Kam 3 Des 2026, 17.00 WIB · https://www.youtube.com/watch?v=ldXnK0IkTHQ
 Format: 16:9, 31 adegan · Suara: Mona (ElevenLabs, eleven_multilingual_v2) · Repo: `ortusgit/rogul/video06-ciuman/` · Kata kunci vidIQ: sejarah ciuman (kompetisi 7), budaya ciuman, asal usul ciuman
 
 **adegan-01.mp3** (hook): Bayangkan menempelkan bibir ke bibir orang lain, bertukar air liur dan jutaan bakteri. Di separuh budaya dunia, ini dianggap menjijikkan. Tapi bagi banyak dari kita, ini tanda cinta. Kenapa?
