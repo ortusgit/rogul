@@ -20,6 +20,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #13 — Berciuman Bukan Naluri? Separuh Budaya Dunia Tak Mengenal Ciuman Romantis (Kam 3 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=6LoCx89B4p0
 - [x] Video #6 — Sejarah Ciuman: Kenapa Manusia Berciuman? (Kam 3 Des, terjadwal 17.00 WIB; arsip: video06) https://www.youtube.com/watch?v=ldXnK0IkTHQ
 - [x] Short #14 — Kenapa Kepala Miring ke Kanan Saat Berciuman? (Kam 3 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=Ilb6sB6TNDU
+- [x] Short #15 — Ciuman Tertua di Dunia Tercatat 4.500 Tahun Lalu (Bukan di India!) (Jum 4 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=NxXH05IXSXo
+- [x] Short #16 — 1 Ciuman = 80 Juta Bakteri? Ini Kata Sains (Jum 4 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=HRNeq6DwiZ4
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -36,7 +38,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Sel 1 Des | [x] Kalimat kecil yang menyelamatkan pertengkaran (teaser #5) https://www.youtube.com/watch?v=n6UksGnKuHo | [x] #5 "Konflik Rumah Tangga Itu Normal. Yang Bikin Cerai Justru 4 Hal Ini" (terjadwal 17.00; `video05-awet/`, arsip: video5) https://www.youtube.com/watch?v=TIkv0_My4VU | [x] "69% Pertengkaran Pasangan Tak Pernah Selesai" (terjadwal 20.00; `short-masalah-abadi/`) https://www.youtube.com/watch?v=HQofNH3K4Xk |
 | Rab 2 Des | [x] "Kamu SELALU Begitu!" kritik vs keluhan (terjadwal 12.00; `short-kritik/`) https://www.youtube.com/watch?v=tEhLmXvqp0M | – | [x] "Dia Diam Saat Bertengkar?" stonewalling (terjadwal 20.00; `short-stonewalling/`) https://www.youtube.com/watch?v=SYMVHJ5cvkU |
 | Kam 3 Des | [x] "Berciuman Bukan Naluri?" (terjadwal 12.00; `short-ciuman-budaya/`) https://www.youtube.com/watch?v=6LoCx89B4p0 | [x] #6 "Sejarah Ciuman: Kenapa Manusia Berciuman?" (terjadwal 17.00; `video06-ciuman/`, arsip: video06) https://www.youtube.com/watch?v=ldXnK0IkTHQ | [x] "Kenapa Kepala Miring ke Kanan Saat Berciuman?" (terjadwal 20.00; `short-ciuman-miring/`) https://www.youtube.com/watch?v=Ilb6sB6TNDU |
-| Jum 4 Des | [ ] Ciuman tertua dalam catatan sejarah | – | [ ] Satu ciuman, jutaan bakteri berpindah |
+| Jum 4 Des | [x] "Ciuman Tertua di Dunia Tercatat 4.500 Tahun Lalu" (terjadwal 12.00; `short-ciuman-tertua/`) https://www.youtube.com/watch?v=NxXH05IXSXo | – | [x] "1 Ciuman = 80 Juta Bakteri?" (terjadwal 20.00; `short-ciuman-bakteri/`) https://www.youtube.com/watch?v=HRNeq6DwiZ4 |
 | Sab 5 Des | [ ] Buku yang paling disalahpahami (teaser #7) | [ ] #7 Kamasutra yang sebenarnya (bukan buku posisi) | [ ] Siapa Vatsyayana? |
 | Min 6 Des | [ ] Kamasutra & 64 keterampilan | – | [ ] Kenapa Barat salah paham soal Kamasutra |
 | Sen 7 Des | [ ] Kamasutra soal etika berpacaran | – | [ ] Otak jatuh cinta mirip otak kecanduan (teaser #8) |

@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "1 Ciuman = 80 Juta Bakteri? Ini Kata Sains"
 
-Status: DRAF, menunggu tinjauan ahli · Tayang Jum 4 Des 2026, 20.00 WIB (menunggu persetujuan)
+Status: DRAF, menunggu tinjauan ahli · Tayang Jum 4 Des 2026, 20.00 WIB · https://www.youtube.com/watch?v=HRNeq6DwiZ4
 Format: Short 9:16, 57,6 detik, 7 adegan · Suara: Mona (ElevenLabs, eleven_multilingual_v2) · Repo: `ortusgit/rogul/short-ciuman-bakteri/` · Mengarah ke video #6 https://www.youtube.com/watch?v=ldXnK0IkTHQ
 
 **short-01.mp3**: Satu ciuman mesra selama sepuluh detik bisa memindahkan sekitar delapan puluh juta bakteri. Masih mau dicium?

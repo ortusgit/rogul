@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Ciuman Tertua di Dunia Tercatat 4.500 Tahun Lalu (Bukan di India!)"
 
-Status: DRAF, menunggu tinjauan ahli · Tayang Jum 4 Des 2026, 12.00 WIB (menunggu persetujuan)
+Status: DRAF, menunggu tinjauan ahli · Tayang Jum 4 Des 2026, 12.00 WIB · https://www.youtube.com/watch?v=NxXH05IXSXo
 Format: Short 9:16, 57,5 detik, 6 adegan · Suara: Mona (ElevenLabs, eleven_multilingual_v2) · Repo: `ortusgit/rogul/short-ciuman-tertua/` · Mengarah ke video #6 https://www.youtube.com/watch?v=ldXnK0IkTHQ
 
 **short-01.mp3**: Catatan ciuman tertua di dunia bukan dari India. Ia tertulis di lempeng tanah liat, sekitar empat ribu lima ratus tahun lalu.
