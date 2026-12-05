@@ -1,0 +1,7 @@
+{"hook": [[0.3, "pop"], [1.2, "paper"], [2.4, "pop"]],
+ "nama": [[0.2, "ding"], [1.4, "pop"], [2.6, "tick"]],
+ "tempat": [[0.2, "whoosh"], [1.2, "stamp"], [2.6, "ding"]],
+ "rangkum": [[0.3, "paper"], [1.2, "paper"], [2.2, "stamp"]],
+ "kurtisan": [[0.3, "pop"], [0.9, "pop"], [1.5, "pop"], [2.4, "gasp"]],
+ "selibat": [[0.3, "paper"], [1.6, "harp"]],
+ "CTA": [[0.1, "ding"], [1.0, "sparkle"], [2.0, "pop"], [2.8, "click"]]}

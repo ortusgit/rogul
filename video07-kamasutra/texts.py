@@ -1,0 +1,37 @@
+TX = [
+("hook","Kamasutra. Satu kata yang bikin orang senyum-senyum, atau buru-buru ganti topik. Tapi kalau kamu benar-benar membukanya, isinya bikin kaget: sebagian besar bukan soal seks."),
+("janji","Aku Si Lontar. Di akhir video ini, kamu akan tahu siapa penulisnya, apa isi tujuh bagiannya, dan kenapa dunia salah paham selama lebih dari seratus tahun."),
+("asal","Kamasutra ditulis dalam bahasa Sanskerta, kemungkinan pada abad ketiga Masehi, di India utara. Penulisnya bernama Vatsyayana Mallanaga."),
+("kata","Namanya gabungan dua kata. Kama berarti hasrat, cinta, dan kenikmatan. Sutra berarti benang, atau kumpulan kalimat ringkas. Jadi kira-kira: rangkuman tentang kenikmatan."),
+("trivarga","Dalam pandangan India kuno, hidup punya tiga tujuan: dharma atau kebajikan, artha atau kemakmuran, dan kama atau kenikmatan. Ketiganya harus seimbang."),
+("kutipan","Kamasutra sendiri menulis: dalam keadaan apa pun, satu tujuan tidak boleh merugikan dua tujuan lainnya. Kenikmatan bukan izin untuk merusak hidup."),
+("struktur","Bukunya terdiri dari tujuh bagian, tiga puluh enam bab, dan sekitar seribu dua ratus lima puluh ayat. Coba tebak, berapa bagian yang khusus membahas hubungan seks?"),
+("satu","Jawabannya: hanya satu, yaitu bagian kedua. Dan pembahasan posisi yang terkenal itu cuma sebagian kecil dari bagian tersebut."),
+("bulan","Bahkan di bagian kedua, ada nasihat untuk setelah bercinta: duduk berdua di teras, menikmati cahaya bulan, mengobrol, sambil menunjukkan bintang-bintang di langit."),
+("bagian1","Bagian pertama membahas dasar-dasar hidup: tujuan hidup, cara belajar, dan keseharian nagaraka, yaitu pria kota yang terpelajar."),
+("seni","Ada daftar enam puluh empat keterampilan yang dianjurkan: menyanyi, menari, memasak, membuat parfum, teka-teki, sampai mengajari burung beo berbicara."),
+("harian","Keseharian si pria kota juga diatur: mandi setiap hari, dipijat, merapikan janggut, dan memakai wewangian. Kebersihan dianggap bagian dari daya tarik."),
+("gantung1","Tapi bagian yang paling mengejutkan bukan daftar keterampilan itu. Ada nasihat untuk pengantin baru yang terdengar sangat modern."),
+("bagian3","Bagian ketiga membahas cara mencari pasangan, melamar, dan memperlakukan pengantin yang baru dinikahi."),
+("tigamalam","Nasihatnya: tiga malam pertama setelah menikah, pengantin tidur di lantai dan tidak berhubungan seks dulu. Waktunya dipakai untuk saling mengenal dan membangun kepercayaan."),
+("lembut","Alasannya ditulis jelas: perempuan butuh awal yang lembut. Kalau didekati dengan paksa, ia bisa jadi membenci hubungan itu sendiri."),
+("subscribe","Kalau kamu baru tahu ini, berarti Kamasutra memang sering disalahpahami. Subscribe Kamasastra, supaya fakta tabu berikutnya tidak terlewat."),
+("bagian4","Bagian keempat membahas kehidupan seorang istri: mengatur rumah tangga dan keuangan, sampai hubungan dengan istri lain. Teks ini juga membahas janda yang menikah lagi."),
+("bagian56","Bagian kelima membahas istri orang lain, dan umumnya justru menasihati agar menjauh. Bagian keenam ditulis untuk para kurtisan, perempuan penghibur kelas atas."),
+("bagian7","Bagian ketujuh berisi resep ramuan dan jimat untuk memikat hati. Yang ini sebaiknya dibaca sebagai catatan sejarah, bukan petunjuk."),
+("gantung2","Lalu, kalau isinya seluas ini, kenapa dunia hanya ingat soal posisi? Jawabannya ada di sebuah penerbitan rahasia di Inggris."),
+("burton","Tahun seribu delapan ratus delapan puluh tiga, terbit terjemahan bahasa Inggris pertama. Nama yang terkenal adalah Richard Burton. Tapi penerjemah utamanya dua sarjana India."),
+("sarjana","Mereka adalah Bhagwan Lal Indraji dan Shivaram Parshuram Bhide, dibimbing Forster Arbuthnot. Burton lebih berperan sebagai penyunting."),
+("rahasia","Karena hukum cabul di Inggris, buku itu dicetak diam-diam atas nama Kama Shastra Society, khusus untuk kalangan terbatas. Jadilah ia buku terlarang yang diburu orang."),
+("suara","Sarjana Wendy Doniger mencatat, edisi itu juga mengecilkan suara perempuan. Seruan Berhenti dari seorang perempuan diubah menjadi kalimat panjang yang samar."),
+("penulis","Dan ingat penulisnya? Di akhir buku, Vatsyayana menulis bahwa ia menyusunnya saat hidup sebagai pelajar agama, dalam renungan. Bukan sekadar untuk memuaskan nafsu."),
+("jawaban","Jadi, Kamasutra yang sebenarnya adalah buku tentang seni hidup: cara mencintai, berumah tangga, dan menikmati hidup tanpa merusak kebajikan dan penghidupan."),
+("catatan","Catatan jujur: tanggal dan penulis Kamasutra tidak pasti, tiap terjemahan bisa memberi makna berbeda, dan banyak isinya mencerminkan nilai zamannya, termasuk soal perempuan."),
+("pustaka","Semua sumber ada di deskripsi. Cek sendiri, jangan langsung percaya, termasuk pada daun lontar tua sepertiku."),
+("komentar","Menurutmu, nasihat mana yang masih relevan hari ini? Tiga malam membangun kepercayaan, atau enam puluh empat keterampilan? Tulis di kolom komentar."),
+("penutup","Selasa nanti, kita masuk ke dalam otak: kimia jatuh cinta, dari dopamin sampai oksitosin. Sambil menunggu, tonton video Sejarah Ciuman di layar ini. Sampai jumpa, dari Si Lontar!"),
+]
+if __name__=="__main__":
+    t=0
+    for k,(i,s) in enumerate(TX): t+=len(s); print(k+1,i,len(s))
+    print("total",t,"est sec",t/14.5)

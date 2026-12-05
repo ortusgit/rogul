@@ -1,0 +1,6 @@
+{"hook": [[0.2, "paper"], [1.2, "pop"], [2.4, "stamp"]],
+ "asal": [[0.3, "paper"], [1.2, "ding"]],
+ "tujuh": [[0.3, "pop"], [1.0, "pop"], [1.8, "pop"], [2.8, "stamp"]],
+ "seni": [[0.3, "counter"], [1.4, "pop"], [2.0, "pop"], [2.6, "pop"], [3.4, "sparkle"]],
+ "tigamalam": [[0.3, "harp"], [1.6, "pop"], [2.8, "heartbeat"]],
+ "CTA": [[0.1, "ding"], [1.0, "sparkle"], [2.0, "pop"], [2.8, "click"]]}
