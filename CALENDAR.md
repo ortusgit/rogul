@@ -22,6 +22,9 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #14 — Kenapa Kepala Miring ke Kanan Saat Berciuman? (Kam 3 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=Ilb6sB6TNDU
 - [x] Short #15 — Ciuman Tertua di Dunia Tercatat 4.500 Tahun Lalu (Bukan di India!) (Jum 4 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=NxXH05IXSXo
 - [x] Short #16 — 1 Ciuman = 80 Juta Bakteri? Ini Kata Sains (Jum 4 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=HRNeq6DwiZ4
+- [x] Short #17 — Kamasutra Bukan Buku Posisi Seks? Ini Isi Aslinya (Sab 5 Des, terjadwal 18.30 WIB; slot 12.00 terlewat karena persetujuan datang 15.20) https://www.youtube.com/watch?v=XwQ5zGHars4
+- [x] Video #7 — Kamasutra yang Sebenarnya: Bukan Buku Posisi Seks (Sab 5 Des, terjadwal 17.00 WIB; versi 25 adegan 4:46 karena ElevenLabs error; arsip: video07) https://www.youtube.com/watch?v=7e386AL6aXE
+- [x] Short #18 — Penulis Kamasutra Ternyata Pelajar Agama? Siapa Vatsyayana (Sab 5 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=qHgcxc9Tv2A
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -39,8 +42,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Rab 2 Des | [x] "Kamu SELALU Begitu!" kritik vs keluhan (terjadwal 12.00; `short-kritik/`) https://www.youtube.com/watch?v=tEhLmXvqp0M | – | [x] "Dia Diam Saat Bertengkar?" stonewalling (terjadwal 20.00; `short-stonewalling/`) https://www.youtube.com/watch?v=SYMVHJ5cvkU |
 | Kam 3 Des | [x] "Berciuman Bukan Naluri?" (terjadwal 12.00; `short-ciuman-budaya/`) https://www.youtube.com/watch?v=6LoCx89B4p0 | [x] #6 "Sejarah Ciuman: Kenapa Manusia Berciuman?" (terjadwal 17.00; `video06-ciuman/`, arsip: video06) https://www.youtube.com/watch?v=ldXnK0IkTHQ | [x] "Kenapa Kepala Miring ke Kanan Saat Berciuman?" (terjadwal 20.00; `short-ciuman-miring/`) https://www.youtube.com/watch?v=Ilb6sB6TNDU |
 | Jum 4 Des | [x] "Ciuman Tertua di Dunia Tercatat 4.500 Tahun Lalu" (terjadwal 12.00; `short-ciuman-tertua/`) https://www.youtube.com/watch?v=NxXH05IXSXo | – | [x] "1 Ciuman = 80 Juta Bakteri?" (terjadwal 20.00; `short-ciuman-bakteri/`) https://www.youtube.com/watch?v=HRNeq6DwiZ4 |
-| Sab 5 Des | [ ] Buku yang paling disalahpahami (teaser #7) | [ ] #7 Kamasutra yang sebenarnya (bukan buku posisi) | [ ] Siapa Vatsyayana? |
-| Min 6 Des | [ ] Kamasutra & 64 keterampilan | – | [ ] Kenapa Barat salah paham soal Kamasutra |
+| Sab 5 Des | [x] "Kamasutra Bukan Buku Posisi Seks?" (digeser ke 18.30; `short-kamasutra-salah/`) https://www.youtube.com/watch?v=XwQ5zGHars4 | [x] #7 "Kamasutra yang Sebenarnya" (terjadwal 17.00; `video07-kamasutra/`, arsip: video07) https://www.youtube.com/watch?v=7e386AL6aXE | [x] "Siapa Vatsyayana?" (terjadwal 20.00; `short-vatsyayana/`) https://www.youtube.com/watch?v=qHgcxc9Tv2A |
+| Min 6 Des | [ ] Kamasutra & 64 keterampilan (⚠️ kuota vidIQ hari Pasifik 5 Des habis: upload baru bisa setelah 15.00 WIB, jadi tayang ±16.00, bukan 12.00) | – | [ ] Kenapa Barat salah paham soal Kamasutra |
 | Sen 7 Des | [ ] Kamasutra soal etika berpacaran | – | [ ] Otak jatuh cinta mirip otak kecanduan (teaser #8) |
 | Sel 8 Des | [ ] Notifikasi dari dia & dopamin (teaser #8) | [ ] #8 Kimia jatuh cinta: dopamin, oksitosin, serotonin | [ ] Kimia cinta jangka panjang |
 | Rab 9 Des | [ ] Pelukan & oksitosin: fakta atau mitos? | – | [ ] Kenapa cinta baru bikin susah tidur |
