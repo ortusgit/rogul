@@ -1,0 +1,7 @@
+{"hook": [[0.3, "pop"], [1.2, "buzzer"], [2.2, "stamp"]],
+ "society": [[0.2, "ding"], [0.6, "press"], [1.4, "paper"], [2.9, "stamp"]],
+ "hukum": [[0.3, "pop"], [1.0, "gavel"], [2.2, "paper"]],
+ "bajak": [[0.3, "press"], [2.0, "whisper"], [3.6, "stamp"]],
+ "seperlima": [[0.4, "pop"], [1.4, "paper"], [2.8, "ding"]],
+ "enampuluhan": [[0.2, "ding"], [1.2, "pop"], [2.2, "sparkle"], [3.6, "stamp"]],
+ "CTA": [[0.1, "ding"], [1.0, "sparkle"], [2.0, "pop"], [2.8, "click"]]}

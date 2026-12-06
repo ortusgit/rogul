@@ -12,7 +12,8 @@ GAIN = {'whoosh': -15, 'pop': -15, 'stamp': -11, 'click': -13, 'heartbeat': -12,
         'buzzer': -17, 'tick': -14, 'bricks': -12,
         'kiss': -14, 'ape': -16, 'ew': -15, 'clay': -13, 'harp': -15, 'germ': -14,
         'oud': -14, 'gasp': -15, 'counter': -15, 'slurp': -14, 'squish': -15, 'sparkle': -15,
-        'sitar': -15, 'tabla': -15, 'leaf': -12}
+        'sitar': -15, 'tabla': -15, 'leaf': -12,
+        'parrot': -13, 'sword': -15, 'press': -12, 'whisper': -12, 'gavel': -13, 'jingle': -19}
 # isyarat per adegan: (detik setelah adegan mulai, efek)
 CUES = {
     'judul': [(0.3, 'ding')],

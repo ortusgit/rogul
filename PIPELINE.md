@@ -77,7 +77,9 @@ Bagi anggaran bebas secara merata ke sisa hari sampai reset, lalu habiskan bagia
    Efek di `sfx/norm/` (2 Des): + buzzer (salah), tick (jam), bricks (tumpukan bata).
    Efek baru (3 Des): kiss (cium kartun), ape (simpanse), ew (penonton jijik), clay (menulis di tanah liat), harp (glissando romantis), germ (mikroba lucu). Gain sudah terdaftar di `mix_sfx.py`.
    Efek baru (4 Des): oud (petikan oud Timur Tengah), gasp (penonton terkejut), counter (angka berputar + ding, 2,6 dtk), slurp (minum pakai sedotan), squish (mikroba lucu berlipat), sparkle (kilau penemuan).
-   Jingle: estimasi `eleven_music_v1` 6 detik = 1.650 kredit (cek 4 Des), belum dibuat; jadwalkan saat anggaran bebas harian cukup.
+   Efek baru (6 Des): parrot (beo), sword (pedang beradu), press (mesin cetak tua), whisper (bisik-bisik), gavel (palu hakim).
+   **Jingle sudah ada (6 Des): `sfx/norm/jingle.wav`** (6 dtk, gamelan + sitar, instrumental; `eleven_music_v2_5`, estimasi 1.650 tapi tagihan nyata ±900). Pakai sebagai cue `jingle` di adegan hook/judul (gain −19, di bawah narasi). Jangan buat jingle lagi.
+   Catatan harga musik (6 Des): estimasi `eleven_music_v2_5` 1.650, tagihan nyata ±900 untuk 6 dtk → musik latar video panjang kemungkinan lebih murah dari estimasi.
    Tips: `creative_get_generations` memberi URL unduhan lebih ringkas daripada `creative_get_flow_run_status`.
 Menjelang tanggal reset, anggaran bebas tersisa boleh dipakai seluruhnya. Jangan membuat ulang suara yang sudah ada; jangan memakai foto/AI realistis (kartun saja).
 
