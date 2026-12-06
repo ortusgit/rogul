@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Kamasutra Menyuruhmu Belajar Kimia & Ilmu Pedang? 64 Seni yang Jarang Dibahas"
 
-Status: DRAF, menunggu tinjauan ahli · Rencana tayang Min 6 Des 2026, 16.00 WIB (slot 12.00 tidak bisa: kuota upload vidIQ baru pulih 15.00 WIB) · Draf vidIQ 308619f2-f9ff-44ae-b4e1-6bcc8758d1b3
+Status: DRAF, menunggu tinjauan ahli · Tayang Min 6 Des 2026, 16.00 WIB · https://www.youtube.com/watch?v=axbuCEwmGvA (slot 12.00 tidak bisa: kuota upload vidIQ baru pulih 15.00 WIB) · Draf vidIQ 308619f2-f9ff-44ae-b4e1-6bcc8758d1b3
 Format: Short 9:16, 54,8 detik (dipercepat 1,06×), 7 adegan · Suara: Mona (ElevenLabs, eleven_multilingual_v2) · Repo: `ortusgit/rogul/short-64-seni/` · Mengarah ke video #7 https://www.youtube.com/watch?v=7e386AL6aXE
 Efek baru: jingle Kamasastra (hook), sword, parrot.
 
