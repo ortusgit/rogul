@@ -62,6 +62,13 @@ Target −14 s/d −15 LUFS. Cek beberapa frame sebelum lanjut.
 4. **Tunjukkan semua draf ke pemilik dan tunggu "ya"** sebelum `vidiq_social_post_publish`. Jangan publish tanpa persetujuan di sesi itu.
 5. Cek `vidiq_social_post_status`, bagikan link. Ingatkan: "Dibuat untuk anak-anak = Tidak", "konten sintetis = Tidak" (default upload di Studio).
 
+## Kuota upload vidIQ
+Kuota 3 upload YouTube/hari dihitung per hari **Pacific** (reset 15.00 WIB). Upload jadwal kemarin sore/malam WIB bisa memakan kuota pagi ini. Jika kuota habis, publish draf setelah 15.00 WIB (tetap bisa dijadwalkan 20.00).
+
+## Pelajaran laporan mingguan
+- 7 Des (30 Nov–6 Des): tema cinta & otak paling kuat (Short teratas, retensi video #1 69%); video #6 ciuman retensi 19% → hook langsung di detik pertama, adegan ≤10 dtk; trafik video terkait hampir nol → pemilik diingatkan memasang Video terkait di setiap Short. 59% views dari iklan.
+- Mona membaca lambat: 7 kalimat × ±140 karakter ≈ 72 dtk mentah. Untuk Short ≤55 dtk, batasi total narasi ±700–750 karakter (lalu percepat 1,1×).
+
 ## Jadwal tayang (WIB)
 - Short **12.00** & **20.00** (setiap hari) · Video **17.00** (Selasa, Kamis, Sabtu). Hari video = 3 upload (batas harian vidIQ gratis). Siapkan kedua Short sekaligus agar pengguna cukup menyetujui sekali. Sesuaikan bila data vidIQ menunjukkan jam lain lebih baik.
 
@@ -78,6 +85,8 @@ Bagi anggaran bebas secara merata ke sisa hari sampai reset, lalu habiskan bagia
    Efek baru (3 Des): kiss (cium kartun), ape (simpanse), ew (penonton jijik), clay (menulis di tanah liat), harp (glissando romantis), germ (mikroba lucu). Gain sudah terdaftar di `mix_sfx.py`.
    Efek baru (4 Des): oud (petikan oud Timur Tengah), gasp (penonton terkejut), counter (angka berputar + ding, 2,6 dtk), slurp (minum pakai sedotan), squish (mikroba lucu berlipat), sparkle (kilau penemuan).
    Efek baru (6 Des): parrot (beo), sword (pedang beradu), press (mesin cetak tua), whisper (bisik-bisik), gavel (palu hakim).
+   Efek baru (7 Des): bell (lonceng kuil), splash (cipratan air), mri (scanner MRI), zap (neuron menyala).
+   **Musik latar khusus (7 Des): `sfx/norm/musik-cinta.mp3`** (90 dtk, pizzicato + marimba + denyut, untuk video #8 Kimia Jatuh Cinta & Short tema cinta-otak; tagihan nyata 900). Pakai dengan `MUSIC=musik-cinta.mp3 python3 mix_sfx.py …` (bawaan: musik-loop.mp3).
    **Jingle sudah ada (6 Des): `sfx/norm/jingle.wav`** (6 dtk, gamelan + sitar, instrumental; `eleven_music_v2_5`, estimasi 1.650 tapi tagihan nyata ±900). Pakai sebagai cue `jingle` di adegan hook/judul (gain −19, di bawah narasi). Jangan buat jingle lagi.
    Catatan harga musik (6 Des): estimasi `eleven_music_v2_5` 1.650, tagihan nyata ±900 untuk 6 dtk → musik latar video panjang kemungkinan lebih murah dari estimasi.
    Tips: `creative_get_generations` memberi URL unduhan lebih ringkas daripada `creative_get_flow_run_status`.

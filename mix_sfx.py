@@ -13,7 +13,8 @@ GAIN = {'whoosh': -15, 'pop': -15, 'stamp': -11, 'click': -13, 'heartbeat': -12,
         'kiss': -14, 'ape': -16, 'ew': -15, 'clay': -13, 'harp': -15, 'germ': -14,
         'oud': -14, 'gasp': -15, 'counter': -15, 'slurp': -14, 'squish': -15, 'sparkle': -15,
         'sitar': -15, 'tabla': -15, 'leaf': -12,
-        'parrot': -13, 'sword': -15, 'press': -12, 'whisper': -12, 'gavel': -13, 'jingle': -19}
+        'parrot': -13, 'sword': -15, 'press': -12, 'whisper': -12, 'gavel': -13, 'jingle': -19,
+        'bell': -15, 'splash': -14, 'mri': -18, 'zap': -16}
 # isyarat per adegan: (detik setelah adegan mulai, efek)
 CUES = {
     'judul': [(0.3, 'ding')],
@@ -68,7 +69,7 @@ for i, sid in enumerate(ids):
         events.append((t0 + off, s))
 events = [(t, s) for t, s in events if 0 <= t < dur - 0.5]
 
-inputs = ['-i', src, '-i', SFX + 'musik-loop.mp3']
+inputs = ['-i', src, '-i', SFX + os.environ.get('MUSIC', 'musik-loop.mp3')]  # MUSIC=musik-cinta.mp3 dst.
 filt = ['[0:a]aformat=channel_layouts=stereo,aresample=44100,asplit=2[voice][sc]',
         f'[1:a]atrim=0:{dur:.2f},volume=-21dB,afade=t=in:d=2,afade=t=out:st={dur-3:.2f}:d=3[mus]',
         '[mus][sc]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=400[duck]']

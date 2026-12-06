@@ -1,0 +1,7 @@
+{"hook": [[0.0, "jingle"], [0.3, "pop"], [1.4, "stamp"], [3.2, "buzzer"]],
+ "lantai": [[0.2, "bell"], [0.8, "pop"], [2.2, "crickets"]],
+ "tujuhhari": [[0.3, "splash"], [1.6, "sitar"], [3.4, "tabla"], [5.2, "pop"]],
+ "kesepuluh": [[0.3, "bell"], [1.8, "whisper"], [4.6, "harp"]],
+ "lembut": [[0.2, "paper"], [1.6, "heartbeat"], [5.0, "stamp"]],
+ "gandharva": [[0.2, "harp"], [1.4, "sparkle"], [6.0, "paper"]],
+ "CTA": [[0.1, "ding"], [1.0, "sparkle"], [2.0, "pop"], [2.8, "click"]]}

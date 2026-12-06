@@ -28,6 +28,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #19 — Kamasutra Menyuruhmu Belajar Kimia & Ilmu Pedang? 64 Seni (Min 6 Des, terjadwal 16.00 WIB; slot 12.00 terlewat karena kuota vidIQ) https://www.youtube.com/watch?v=axbuCEwmGvA
 - [x] Short #20 — Kenapa Kamasutra Dianggap Buku Seks? Gara-gara Penerbit Palsu 1883 (Min 6 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=qIkmXZppxTU
 
+- [x] Short #21 — Kamasutra Justru Menyuruh Pengantin Baru Menahan Diri 3 Malam Pertama? (Sen 7 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=48_dbS9kzrI
+
 
 ## Arsip jadwal lama (sampai 30 Nov)
 | Tanggal | Video 17.00 | Short 20.00 |
@@ -46,7 +48,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Jum 4 Des | [x] "Ciuman Tertua di Dunia Tercatat 4.500 Tahun Lalu" (terjadwal 12.00; `short-ciuman-tertua/`) https://www.youtube.com/watch?v=NxXH05IXSXo | – | [x] "1 Ciuman = 80 Juta Bakteri?" (terjadwal 20.00; `short-ciuman-bakteri/`) https://www.youtube.com/watch?v=HRNeq6DwiZ4 |
 | Sab 5 Des | [x] "Kamasutra Bukan Buku Posisi Seks?" (digeser ke 18.30; `short-kamasutra-salah/`) https://www.youtube.com/watch?v=XwQ5zGHars4 | [x] #7 "Kamasutra yang Sebenarnya" (terjadwal 17.00; `video07-kamasutra/`, arsip: video07) https://www.youtube.com/watch?v=7e386AL6aXE | [x] "Siapa Vatsyayana?" (terjadwal 20.00; `short-vatsyayana/`) https://www.youtube.com/watch?v=qHgcxc9Tv2A |
 | Min 6 Des | [x] "Kamasutra Menyuruhmu Belajar Kimia & Ilmu Pedang? 64 Seni" (terjadwal 16.00; `short-64-seni/`) https://www.youtube.com/watch?v=axbuCEwmGvA | – | [x] "Kenapa Kamasutra Dianggap Buku Seks? Gara-gara Penerbit Palsu 1883" (terjadwal 20.00; `short-barat-salah/`) https://www.youtube.com/watch?v=qIkmXZppxTU |
-| Sen 7 Des | [ ] Kamasutra soal etika berpacaran | – | [ ] Otak jatuh cinta mirip otak kecanduan (teaser #8) |
+| Sen 7 Des | [x] "Kamasutra Justru Menyuruh Pengantin Baru Menahan Diri 3 Malam Pertama?" (terjadwal 12.00; `short-malam-pertama/`) https://www.youtube.com/watch?v=48_dbS9kzrI | – | [ ] "Otak Orang Jatuh Cinta Mirip Otak Pecandu?" (draf menunggu persetujuan; `short-otak-kecanduan/`) |
 | Sel 8 Des | [ ] Notifikasi dari dia & dopamin (teaser #8) | [ ] #8 Kimia jatuh cinta: dopamin, oksitosin, serotonin | [ ] Kimia cinta jangka panjang |
 | Rab 9 Des | [ ] Pelukan & oksitosin: fakta atau mitos? | – | [ ] Kenapa cinta baru bikin susah tidur |
 | Kam 10 Des | [ ] Ensiklopedia Jawa yang jarang dibahas (teaser #9) | [ ] #9 Serat Centhini & Asmaragama: pendidikan seks Jawa kuno | [ ] Kisah Amongraga & Tambangraras |

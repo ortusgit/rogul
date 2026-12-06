@@ -1,0 +1,6 @@
+{"hook": [[0.0, "jingle"], [0.3, "zap"], [1.2, "heartbeat"], [4.5, "stamp"]],
+ "fisher": [[0.2, "ding"], [0.6, "mri"], [2.6, "paper"], [4.4, "pop"]],
+ "vta": [[0.3, "zap"], [1.4, "sparkle"], [3.0, "pop"], [5.2, "ding"]],
+ "ditolak": [[0.2, "ding"], [0.9, "gasp"], [2.4, "mri"], [5.6, "buzzer"]],
+ "catatan": [[0.2, "paper"], [2.4, "phone"], [4.4, "tick"]],
+ "CTA": [[0.1, "ding"], [1.2, "zap"], [2.4, "pop"], [3.6, "sparkle"], [5.2, "click"]]}
