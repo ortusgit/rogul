@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Otak Orang Jatuh Cinta Mirip Otak Pecandu? Ini Hasil Scan Otaknya"
 
-Status: DRAF, menunggu tinjauan ahli · Rencana tayang Sen 7 Des 2026, 20.00 WIB · Draf vidIQ 32d44524-146d-4aac-9d09-241492990114
+Status: DRAF, menunggu tinjauan ahli · Tayang Sen 7 Des 2026, 20.00 WIB · https://www.youtube.com/watch?v=9brZQz-XDLs · Draf vidIQ 32d44524-146d-4aac-9d09-241492990114
 Format: Short 9:16, 57,4 detik (dipercepat 1,15×), 6 adegan · Suara: Mona (ElevenLabs, eleven_multilingual_v2) · Musik: `sfx/norm/musik-cinta.mp3` · Repo: `ortusgit/rogul/short-otak-kecanduan/` · Teaser video #8 (Sel 8 Des) + link video #1 https://www.youtube.com/watch?v=lvaWAdgGo28
 Efek baru: mri (scanner), zap (neuron menyala).
 Catatan: adegan "dorongan seperti lapar & haus, kecanduan alami" (audio-cadangan/short-05.mp3) dibuang agar durasi < 60 dtk; bisa dipakai di video #8.
