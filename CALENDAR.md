@@ -49,22 +49,24 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Sab 5 Des | [x] "Kamasutra Bukan Buku Posisi Seks?" (digeser ke 18.30; `short-kamasutra-salah/`) https://www.youtube.com/watch?v=XwQ5zGHars4 | [x] #7 "Kamasutra yang Sebenarnya" (terjadwal 17.00; `video07-kamasutra/`, arsip: video07) https://www.youtube.com/watch?v=7e386AL6aXE | [x] "Siapa Vatsyayana?" (terjadwal 20.00; `short-vatsyayana/`) https://www.youtube.com/watch?v=qHgcxc9Tv2A |
 | Min 6 Des | [x] "Kamasutra Menyuruhmu Belajar Kimia & Ilmu Pedang? 64 Seni" (terjadwal 16.00; `short-64-seni/`) https://www.youtube.com/watch?v=axbuCEwmGvA | – | [x] "Kenapa Kamasutra Dianggap Buku Seks? Gara-gara Penerbit Palsu 1883" (terjadwal 20.00; `short-barat-salah/`) https://www.youtube.com/watch?v=qIkmXZppxTU |
 | Sen 7 Des | [x] "Kamasutra Justru Menyuruh Pengantin Baru Menahan Diri 3 Malam Pertama?" (terjadwal 12.00; `short-malam-pertama/`) https://www.youtube.com/watch?v=48_dbS9kzrI | – | [ ] "Otak Orang Jatuh Cinta Mirip Otak Pecandu?" (draf menunggu persetujuan; `short-otak-kecanduan/`) |
-| Sel 8 Des | [ ] Notifikasi dari dia & dopamin (teaser #8) | [ ] #8 Kimia jatuh cinta: dopamin, oksitosin, serotonin | [ ] Kimia cinta jangka panjang |
-| Rab 9 Des | [ ] Pelukan & oksitosin: fakta atau mitos? | – | [ ] Kenapa cinta baru bikin susah tidur |
-| Kam 10 Des | [ ] Ensiklopedia Jawa yang jarang dibahas (teaser #9) | [ ] #9 Serat Centhini & Asmaragama: pendidikan seks Jawa kuno | [ ] Kisah Amongraga & Tambangraras |
-| Jum 11 Des | [ ] Asmaragama: nasihat Jawa soal kelembutan | – | [ ] Candi Sukuh: relief yang bikin kaget |
-| Sab 12 Des | [ ] Patah hati itu nyata secara fisik (teaser #10) | [ ] #10 Kenapa patah hati terasa sakit fisik? | [ ] Sindrom patah hati (takotsubo) |
-| Min 13 Des | [ ] Patah hati & obat pereda nyeri | [ ] **MARATON #1 "Cinta, Cemburu & Kesetiaan"** (±35–40 menit; urutan: #1 Cinta 3 tahun → #8 Kimia jatuh cinta → #2 Kenapa cemburu → #3 Kenapa selingkuh → #4 Setia itu budaya → #5 Rahasia pernikahan awet; sumber: branch arsip) | [ ] Berapa lama move on menurut riset? |
-| Sen 14 Des | [ ] Otak saat melihat foto mantan | – | [ ] Menikah karena cinta itu ide baru (teaser #11) |
-| Sel 15 Des | [ ] Dulu pernikahan = kontrak keluarga (teaser #11) | [ ] #11 Sejarah pernikahan: dari kontrak ke cinta | [ ] Mahar di berbagai budaya |
-| Rab 16 Des | [ ] Pernikahan tertua yang tercatat | – | [ ] Studi kaus bau & gen MHC (teaser #12) |
-| Kam 17 Des | [ ] Bisakah kita "mencium" pasangan yang cocok? (teaser #12) | [ ] #12 Feromon manusia: mitos atau fakta? | [ ] Parfum feromon: buang uang? |
-| Jum 18 Des | [ ] Suara & daya tarik | – | [ ] Tes keperawanan dikecam WHO (teaser #13) |
-| Sab 19 Des | [ ] Mitos selaput dara (teaser #13) | [ ] #13 Mitos keperawanan & selaput dara | [ ] Asal mitos "darah malam pertama" |
+| Sel 8 Des | [ ] "Dia baru balas chat & kamu deg-degan? Itu dopamin" (teaser #8) | [ ] #8 Kimia jatuh cinta: kenapa kamu deg-degan, susah tidur & kepikiran dia | [ ] "Kenapa rasa 'kupu-kupu' hilang setelah 1–2 tahun?" |
+| Rab 9 Des | [ ] "Pelukan 20 detik bikin tenang? Cek faktanya" | – | [ ] "Susah tidur karena kepikiran dia? Ini sebabnya" |
+| Kam 10 Des | [ ] "Kamu cek medsos dia terus? Bisa jadi limerence" (teaser #9) | [ ] #9 Limerence: kenapa kamu terobsesi pada crush? (menggantikan Serat Centhini → dipindah ke Januari) | [ ] "Crush atau cinta? Bedanya menurut psikolog" |
+| Jum 11 Des | [ ] "Nafsu vs cinta: otakmu bisa membedakan" | – | [ ] "Tanda dia suka kamu menurut sains" |
+| Sab 12 Des | [ ] "Patah hati bikin dada sakit beneran?" (teaser #10) | [ ] #10 Kenapa patah hati terasa sakit fisik? | [ ] "Sindrom patah hati: jantungmu bisa 'kaget'" |
+| Min 13 Des | [ ] "Obat pereda nyeri meredakan patah hati?" | [ ] **MARATON #1 "Cinta, Cemburu & Kesetiaan"** (±35–40 menit; urutan: #1 Cinta 3 tahun → #8 Kimia jatuh cinta → #2 Kenapa cemburu → #3 Kenapa selingkuh → #4 Setia itu budaya → #5 Konflik rumah tangga; sumber: branch arsip) | [ ] "Berapa lama kamu butuh untuk move on? Kata riset" |
+| Sen 14 Des | [ ] "Kenapa kamu masih stalking mantan? Otakmu menjelaskan" | – | [ ] "Kamu menikah karena cinta? Leluhurmu tidak" (teaser #11) |
+| Sel 15 Des | [ ] "Dulu pernikahan urusan keluarga, bukan cinta" (teaser #11) | [ ] #11 Kenapa kita menikah? Dari kontrak keluarga ke cinta | [ ] "Mahar: kenapa masih ada sampai sekarang?" |
+| Rab 16 Des | [ ] "Kalau pasanganmu sering bilang 'terserah'…" | – | [ ] "Kenapa kamu tertarik pada bau orang tertentu?" (teaser #12) |
+| Kam 17 Des | [ ] "Suara pasangan bikin kamu nyaman? Ini sebabnya" (teaser #12) | [ ] #12 Kenapa kamu tertarik pada orang tertentu? (wajah, suara, bau, feromon) | [ ] "Parfum feromon: buang uang?" |
+| Jum 18 Des | [ ] "Cemburu pada mantan pasangan: wajar atau bahaya?" | – | [ ] "Mitos malam pertama yang masih dipercaya" (teaser #13) |
+| Sab 19 Des | [ ] "Tes keperawanan: kenapa WHO melarang" (teaser #13) | [ ] #13 Mitos keperawanan & malam pertama (bingkai kesehatan, sumber WHO, kalem) | [ ] "Asal mitos 'darah malam pertama'" |
 
 ## Maraton bulanan
 Satu video maraton (30–45 menit) per bulan, di hari tanpa video panjang, 17.00 WIB. #1: Min 13 Des. #2 (Jan 2027): "Sejarah & Budaya Asmara" (Kamasutra, Serat Centhini, sejarah pernikahan, ciuman, Mosuo/Himba).
 
 ## Cadangan topik
+Komposisi sejak 7 Des: ±60% "kamu & pasanganmu", ±40% budaya/sejarah/sains yang dibingkai relevan ke penonton (lihat PIPELINE "Perbaikan hook & topik").
+Januari: #? Serat Centhini & Asmaragama (dibingkai: "Leluhurmu lebih terbuka soal ini?") — juga untuk Maraton #2.
 Video: Daya tarik: simetri, suara, bau · Stres, tidur & gairah · Kenapa orang ghosting? · Sejarah kontrasepsi kuno · Kenapa kita cemburu pada mantan pasangan?
 - Riset vidIQ Kam 3 Des (rising + outliers, niche psikologi cinta): **Limerence: kenapa kita terobsesi pada crush?** (outlier Dr Tom Bellamy 2,4×; kata kunci "what if your crush" naik +235%/bulan) · **Tanda dia suka kamu menurut sains** (Zoomology 229 rb views dalam 1 bulan) · **Nafsu vs cinta: apa bedanya di otak?** (cocok jadi Short teaser #8). Volume pencarian Indonesia untuk topik ciuman masih < 750/bulan; "sejarah ciuman" kompetisi terendah (7).

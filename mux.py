@@ -11,7 +11,7 @@ files=sorted(glob.glob(f'audio/{prefix}-*.mp3'))
 assert len(starts)==len(files),(len(starts),len(files))
 endw=origin+d['end']/1000
 print('video',vdur,'expected end',endw,'first start',starts[0])
-cut0=max(0,starts[0]-0.6)  # potong awal: mulai 0,6 dtk sebelum suara pertama
+cut0=max(0,starts[0]-float(os.environ.get('LEAD','0.6')))  # potong awal: LEAD dtk sebelum suara pertama (Short: LEAD=0.05)
 inputs=['-ss',f'{cut0:.3f}','-i',webm]
 filt=[]
 for k,f in enumerate(files):

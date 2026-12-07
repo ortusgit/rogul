@@ -55,7 +55,7 @@ starts = {}
 for x in d['log']:
     if x['e'] == 'playing' and x['i'] not in starts:
         starts[x['i']] = origin + x['t'] / 1000
-cut0 = max(0, starts[0] - 0.6)
+cut0 = max(0, starts[0] - float(os.environ.get('LEAD', '0.6')))  # harus sama dengan LEAD di mux.py
 ids = re.findall(r'class="scene[^"]*"[^>]*?data-id="([^"]+)"', open(page).read())
 assert len(ids) == len(starts), (len(ids), len(starts))
 dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src]))

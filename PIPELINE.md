@@ -41,7 +41,7 @@ python3 ../kit/anim_page.py short.html "Judul" --short --src=scenes-short.html '
 cd .. && python3 render.py topik/short.html 1080 1930 "#x{}" NAMA
 # kalibrasi per adegan -> deltas.json, lalu mux + SFX
 python3 -c "import subprocess,json;ds=[float(subprocess.check_output(['python3','calib_mk.py','NAMA',str(i)]).decode()) for i in range(1,N)];json.dump([ds[0]]+ds,open('topik/deltas.json','w'));print(sum(ds)/len(ds))"
-cd topik && DELTAS=deltas.json CROP=crop=1920:1080:0:10 python3 ../mux.py NAMA adegan vo.mp4 RATA2   # Short: CROP=crop=1080:1920:0:10, prefix short
+cd topik && DELTAS=deltas.json CROP=crop=1920:1080:0:10 python3 ../mux.py NAMA adegan vo.mp4 RATA2   # Short: LEAD=0.05 CROP=crop=1080:1920:0:10, prefix short
 cd .. && python3 mix_sfx.py NAMA RATA2 topik/page.html topik/vo.mp4 topik/FINAL.mp4 topik/cues.json
 ```
 Target −14 s/d −15 LUFS. Cek beberapa frame sebelum lanjut.
@@ -91,6 +91,21 @@ Bagi anggaran bebas secara merata ke sisa hari sampai reset, lalu habiskan bagia
    Catatan harga musik (6 Des): estimasi `eleven_music_v2_5` 1.650, tagihan nyata ±900 untuk 6 dtk → musik latar video panjang kemungkinan lebih murah dari estimasi.
    Tips: `creative_get_generations` memberi URL unduhan lebih ringkas daripada `creative_get_flow_run_status`.
 Menjelang tanggal reset, anggaran bebas tersisa boleh dipakai seluruhnya. Jangan membuat ulang suara yang sudah ada; jangan memakai foto/AI realistis (kartun saja).
+
+## Perbaikan hook & topik (keputusan pemilik 7 Des 2026 — berdasarkan data 24 Nov–6 Des)
+Data: ±60% views dari iklan; dari 100 orang yang melihat Short hanya ±35 benar-benar menonton (banyak geser di detik awal). Short topik "kamu & pasanganmu" (kritik vs keluhan 74%, kalimat penyelamat 59%, 69% pertengkaran 59%, contempt 57%) jauh mengalahkan trivia/sejarah (ciuman bakteri 34%, bahasa cinta 32%, ciuman tertua 43%). Video panjang: #5 konflik 35%, #4 setia 29%, #6 ciuman 19%.
+
+**Short — hook di detik nol:**
+- Suara mulai di frame pertama: render Short lalu mux DAN mix_sfx dengan `LEAD=0.05` (bukan 0,6; nilai harus sama di kedua perintah).
+- Kalimat pertama = tantangan/pertanyaan langsung ke penonton ("Kalau pasanganmu sering bilang ini, hati-hati…", "Kamu pernah…?"). Dilarang membuka dengan salam, perkenalan, atau "tahukah kamu".
+- Judul di kepala layar (`--head` h1) = kalimat hook (bukan label topik); adegan 1 sudah berisi visual paling mencolok (angka besar/konflik), tanpa jeda.
+- Durasi 30–40 detik (4–5 adegan); payoff di adegan terakhir sebelum CTA; CTA ≤ 4 detik.
+
+**Komposisi topik (Short & video):** ±60% "kamu & pasanganmu" (konflik, cemburu, komunikasi, tanda bahaya, kebiasaan, keintiman emosional) dan ±40% budaya/sejarah/sains — yang terakhir WAJIB dibingkai relevan ke penonton ("Kenapa KAMU…", "Ternyata kebiasaanmu…"), bukan trivia murni.
+
+**Video panjang:** 15 detik pertama = cuplikan temuan paling mengejutkan + janji isi; tanpa perkenalan panjang; durasi 4–5 menit, tempo cepat (adegan ≤ 10 detik); pertanyaan menggantung di ±40% & ±70%.
+
+**Judul:** sapa penonton ("kamu/pasanganmu"), angka/kontras, ≤ 60 karakter; hindari judul yang terdengar seperti pelajaran sejarah.
 
 ## Strategi pertumbuhan (wajib sejak 1 Des 2026)
 Data 1 Okt–30 Nov: video panjang ±17 views/hari, rata-rata ditonton 1:40, total jam tayang memenuhi syarat ±5,7 jam. Target monetisasi (mulai 1 Feb 2027): 1.000 subscriber + 8.000 jam tayang video panjang/365 hari ≈ ±800 views video panjang/hari. Jam tayang video panjang adalah prioritas utama.
