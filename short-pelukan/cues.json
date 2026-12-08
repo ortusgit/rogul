@@ -1,0 +1,5 @@
+{"hook": [[0.0, "harp"], [0.6, "hug"], [2.0, "tick"]],
+ "unc": [[0.2, "paper"], [1.2, "heartbeat"], [4.5, "hug"]],
+ "kortisol": [[0.2, "pop"], [1.8, "ding"], [3.2, "buzzer"]],
+ "sering": [[0.1, "counter"], [2.4, "pop"], [3.4, "sparkle"]],
+ "CTA": [[0.1, "sigh"], [1.2, "pop"], [2.4, "sparkle"]]}

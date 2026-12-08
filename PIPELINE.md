@@ -87,6 +87,9 @@ Bagi anggaran bebas secara merata ke sisa hari sampai reset, lalu habiskan bagia
    Efek baru (6 Des): parrot (beo), sword (pedang beradu), press (mesin cetak tua), whisper (bisik-bisik), gavel (palu hakim).
    Efek baru (7 Des): bell (lonceng kuil), splash (cipratan air), mri (scanner MRI), zap (neuron menyala).
    Efek baru (8 Des): notif (ping chat), heartfast (jantung berdebar cepat), creak (jembatan gantung), flutter (kepak kupu-kupu), yawn (menguap).
+   Efek baru (9 Des): hug (gesekan kain berpelukan), sigh (hembusan napas lega), sheets (gelisah di kasur).
+   **Musik latar khusus (9 Des): `sfx/norm/musik-tenang.mp3`** (60 dtk, piano lembut + kotak musik + pad, instrumental — sudah dicek transkripsi: tanpa lirik; tagihan 900). Untuk tema pelukan, tidur, keintiman tenang. Pakai `MUSIC=musik-tenang.mp3`.
+   **Peringatan (9 Des):** `creative_transcribe_audio` (scribe) estimasi 20 tapi tagihan nyata 330 kredit untuk 60 dtk musik. Jangan dipakai untuk cek lirik; cukup tulis "no vocals, instrumental" di prompt.
    **Musik latar khusus (8 Des): `sfx/norm/musik-kimia.mp3`** (90 dtk, piano + pizzicato + celesta, untuk video #8 Kimia Jatuh Cinta & tema sains-cinta; tagihan nyata 900, estimasi 1.650). Pakai `MUSIC=musik-kimia.mp3`.
    **Musik latar khusus (7 Des): `sfx/norm/musik-cinta.mp3`** (90 dtk, pizzicato + marimba + denyut, untuk video #8 Kimia Jatuh Cinta & Short tema cinta-otak; tagihan nyata 900). Pakai dengan `MUSIC=musik-cinta.mp3 python3 mix_sfx.py …` (bawaan: musik-loop.mp3).
    **Jingle sudah ada (6 Des): `sfx/norm/jingle.wav`** (6 dtk, gamelan + sitar, instrumental; `eleven_music_v2_5`, estimasi 1.650 tapi tagihan nyata ±900). Pakai sebagai cue `jingle` di adegan hook/judul (gain −19, di bawah narasi). Jangan buat jingle lagi.
@@ -100,6 +103,8 @@ Menjelang tanggal reset, anggaran bebas tersisa boleh dipakai seluruhnya. Jangan
 - Video panjang: pakai LEAD=0.15 di mux & mix_sfx (suara hampir langsung, sesuai aturan hook 15 dtk).
 - Ruang layar akhir: tambah 8 dtk dengan `ffmpeg -i vo.mp4 -vf tpad=stop_mode=clone:stop_duration=8 -af apad=pad_dur=8 … vo_pad.mp4`, lalu jalankan mix_sfx pada vo_pad.mp4 (musik ikut menutup).
 - `short_build.sh <folder> <NAMA> "<h1>" [musik]`: render + kalibrasi + mux + mix Short sekali jalan (LEAD 0,05).
+- Short > 40 dtk setelah mix (625 karakter ≈ 43 dtk): percepat FINAL 1,08× (`setpts=PTS/1.08`, `atempo=1.08`, libx264 CRF 20) → ±40 dtk. Lebih baik: batasi narasi ±570 karakter.
+- Pratinjau adegan cepat tanpa render: `node shot.js` dengan `__player.go(k)` (hash `#xN` tidak bekerja di halaman --noaudio). `card(x,y)` = pojok kiri-atas, lebar 210 × tinggi 54; jaga y ≤ 320.
 - Narasi dipercepat dengan `ffmpeg -af atempo=1.1` (Short) / `1.08` (video) dari `raw/` ke `audio/` (raw/ tidak di-commit).
 
 ## Perbaikan hook & topik (keputusan pemilik 7 Des 2026 — berdasarkan data 24 Nov–6 Des)

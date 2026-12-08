@@ -1,0 +1,5 @@
+{"hook": [[0.0, "tick"], [0.4, "sheets"], [2.6, "notif"]],
+ "insom": [[0.2, "counter"], [2.8, "yawn"]],
+ "kimia": [[0.2, "zap"], [1.6, "heartfast"], [4.4, "alarm"]],
+ "swiss": [[0.2, "sheets"], [2.4, "rooster"], [4.0, "sparkle"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "ding"], [2.4, "pop"]]}
