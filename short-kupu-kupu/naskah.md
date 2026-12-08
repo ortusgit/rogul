@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Kupu-kupu di Perutmu Hilang? Itu Bukan Tanda Cinta Habis"
 
-Status: DRAF, menunggu tinjauan ahli · Jadwal Sel 8 Des 2026, 20.00 WIB · Draf vidIQ c1a7ce2b-ff5b-448d-b4ec-2a26c76ca451
+Status: DRAF, menunggu tinjauan ahli · Terjadwal Sel 8 Des 2026, 20.00 WIB · https://www.youtube.com/watch?v=sHi7NfKBpNk · Draf vidIQ c1a7ce2b-ff5b-448d-b4ec-2a26c76ca451
 Format: Short 9:16, 41,9 detik (1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `musik-cinta.mp3` · Mengarah ke video #8 & #1 (Cinta 3 tahun) · Kepala layar: "Kupu-kupu di perutmu sudah hilang?"
 
 **short-01.mp3** (hook): Dulu lihat dia saja perutmu bergejolak. Sekarang biasa saja? Tenang, itu bukan tanda cintamu habis.

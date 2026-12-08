@@ -30,6 +30,9 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 
 - [x] Short #21 — Kamasutra Justru Menyuruh Pengantin Baru Menahan Diri 3 Malam Pertama? (Sen 7 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=48_dbS9kzrI
 - [x] Short #22 — Otak Orang Jatuh Cinta Mirip Otak Pecandu? Ini Hasil Scan Otaknya (Sen 7 Des, terjadwal 20.00 WIB; diunggah 15.06 karena kuota vidIQ) https://www.youtube.com/watch?v=9brZQz-XDLs
+- [x] Short #23 — Dia Balas Chat, Kamu Deg-degan? Itu Dopamin, Bukan Lebay (Sel 8 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=PoBqlDGppyc
+- [x] Video #8 — Jatuh Cinta Bikin Kamu Deg-degan? Ini Kimia di Otakmu (Sel 8 Des, terjadwal 17.00 WIB; arsip: video08) https://www.youtube.com/watch?v=6k55kGVS34c
+- [x] Short #24 — Kupu-kupu di Perutmu Hilang? Itu Bukan Tanda Cinta Habis (Sel 8 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=sHi7NfKBpNk
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -50,7 +53,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Sab 5 Des | [x] "Kamasutra Bukan Buku Posisi Seks?" (digeser ke 18.30; `short-kamasutra-salah/`) https://www.youtube.com/watch?v=XwQ5zGHars4 | [x] #7 "Kamasutra yang Sebenarnya" (terjadwal 17.00; `video07-kamasutra/`, arsip: video07) https://www.youtube.com/watch?v=7e386AL6aXE | [x] "Siapa Vatsyayana?" (terjadwal 20.00; `short-vatsyayana/`) https://www.youtube.com/watch?v=qHgcxc9Tv2A |
 | Min 6 Des | [x] "Kamasutra Menyuruhmu Belajar Kimia & Ilmu Pedang? 64 Seni" (terjadwal 16.00; `short-64-seni/`) https://www.youtube.com/watch?v=axbuCEwmGvA | – | [x] "Kenapa Kamasutra Dianggap Buku Seks? Gara-gara Penerbit Palsu 1883" (terjadwal 20.00; `short-barat-salah/`) https://www.youtube.com/watch?v=qIkmXZppxTU |
 | Sen 7 Des | [x] "Kamasutra Justru Menyuruh Pengantin Baru Menahan Diri 3 Malam Pertama?" (terjadwal 12.00; `short-malam-pertama/`) https://www.youtube.com/watch?v=48_dbS9kzrI | – | [x] "Otak Orang Jatuh Cinta Mirip Otak Pecandu?" (terjadwal 20.00; `short-otak-kecanduan/`) https://www.youtube.com/watch?v=9brZQz-XDLs |
-| Sel 8 Des | [ ] "Dia Balas Chat, Kamu Deg-degan? Itu Dopamin" (SIAP, draf vidIQ, menunggu persetujuan; `short-notif-dopamin/`) | [ ] #8 "Jatuh Cinta Bikin Kamu Deg-degan? Ini Kimia di Otakmu" (SIAP, draf vidIQ, menunggu persetujuan; `video08-kimia-cinta/`) | [ ] "Kupu-kupu di Perutmu Hilang?" (SIAP, draf vidIQ, menunggu persetujuan; `short-kupu-kupu/`) |
+| Sel 8 Des | [x] "Dia Balas Chat, Kamu Deg-degan? Itu Dopamin" (terjadwal 12.00; `short-notif-dopamin/`) https://www.youtube.com/watch?v=PoBqlDGppyc | [x] #8 "Jatuh Cinta Bikin Kamu Deg-degan? Ini Kimia di Otakmu" (terjadwal 17.00; `video08-kimia-cinta/`, arsip: video08) https://www.youtube.com/watch?v=6k55kGVS34c | [x] "Kupu-kupu di Perutmu Hilang?" (terjadwal 20.00; `short-kupu-kupu/`) https://www.youtube.com/watch?v=sHi7NfKBpNk |
 | Rab 9 Des | [ ] "Pelukan 20 detik bikin tenang? Cek faktanya" | – | [ ] "Susah tidur karena kepikiran dia? Ini sebabnya" |
 | Kam 10 Des | [ ] "Kamu cek medsos dia terus? Bisa jadi limerence" (teaser #9) | [ ] #9 Limerence: kenapa kamu terobsesi pada crush? (menggantikan Serat Centhini → dipindah ke Januari) | [ ] "Crush atau cinta? Bedanya menurut psikolog" |
 | Jum 11 Des | [ ] "Nafsu vs cinta: otakmu bisa membedakan" | – | [ ] "Tanda dia suka kamu menurut sains" |

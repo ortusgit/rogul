@@ -1,6 +1,6 @@
 # Naskah voice-over: Video #8, "Jatuh Cinta Bikin Kamu Deg-degan? Ini Kimia di Otakmu"
 
-Status: DRAF, menunggu tinjauan ahli · Jadwal Sel 8 Des 2026, 17.00 WIB · Draf vidIQ 77c5b1ca-d14c-4d24-858e-18f9f3c676eb
+Status: DRAF, menunggu tinjauan ahli · Terjadwal Sel 8 Des 2026, 17.00 WIB · https://www.youtube.com/watch?v=6k55kGVS34c · Draf vidIQ 77c5b1ca-d14c-4d24-858e-18f9f3c676eb
 Format: 16:9, 4:54 (27 adegan, narasi 1,08×, +8 dtk layar akhir), LEAD 0,15 lalu potong 0,1 dtk awal · Suara: Mona (adegan 7 memakai audio-cadangan Short otak-kecanduan) · Musik baru: `sfx/norm/musik-kimia.mp3` · Efek baru: notif, heartfast, creak, flutter, yawn
 Kata kunci vidIQ (8 Des): "jatuh cinta" ±353 rb/bulan, kompetisi 56; "hormon jatuh cinta" < 750, kompetisi 47. Thumbnail: "MIRIP OCD?" / otak jatuh cinta / dopamin · serotonin.
 

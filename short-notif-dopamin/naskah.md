@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Dia Balas Chat, Kamu Deg-degan? Itu Dopamin, Bukan Lebay"
 
-Status: DRAF, menunggu tinjauan ahli · Jadwal Sel 8 Des 2026, 12.00 WIB · Draf vidIQ 9ddcae51-c5f8-4bec-8b64-4d785a8d8231
+Status: DRAF, menunggu tinjauan ahli · Terjadwal Sel 8 Des 2026, 12.00 WIB · https://www.youtube.com/watch?v=PoBqlDGppyc · Draf vidIQ 9ddcae51-c5f8-4bec-8b64-4d785a8d8231
 Format: Short 9:16, 38,1 detik (1,1×), 5 adegan, LEAD 0,05 · Suara: Mona (eleven_multilingual_v2) · Musik: `sfx/norm/musik-cinta.mp3` · Teaser video #8 · Kepala layar: "Dia balas chat, kamu deg-degan?"
 
 **short-01.mp3** (hook): Notif dari dia muncul, dan jantungmu langsung deg-degan? Itu bukan lebay. Itu otakmu sedang banjir dopamin.
