@@ -1,0 +1,5 @@
+{"hook": [[0.0, "harp"], [0.5, "sparkle"], [3.4, "crickets"]],
+ "siaga": [[0.2, "heartbeat"], [1.0, "zap"], [2.4, "whoosh"]],
+ "ngf": [[0.2, "ding"], [0.8, "counter"], [3.2, "pop"], [4.6, "paper"]],
+ "normal": [[0.2, "tick"], [1.6, "pop"], [3.4, "harp"]],
+ "CTA": [[0.1, "ding"], [1.2, "pop"], [2.4, "sparkle"]]}

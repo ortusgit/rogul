@@ -14,6 +14,7 @@ async def main():
         await pg.add_style_tag(content=css)
         await pg.evaluate("""()=>{window.__log=[];const a=__player.audio;
           ['playing','waiting','ended'].forEach(ev=>a.addEventListener(ev,()=>window.__log.push({e:ev,i:__player.i,t:performance.now(),c:a.currentTime})));}""")
+        await pg.evaluate("document.getElementById('startOv').style.display='none'")  # sembunyikan tombol jauh sebelum rekaman dipakai
         await pg.wait_for_timeout(1500)
         if preview:
             await pg.evaluate("document.getElementById('startOv').style.display='none'")
@@ -21,6 +22,7 @@ async def main():
                 await pg.evaluate(f"__player.go({k})"); await pg.wait_for_timeout(2500)
                 await pg.screenshot(path=f'/tmp/{out}-p{k}.png')
             await b.close(); return
+        await pg.evaluate("document.getElementById('startOv').style.display='none'")  # jangan sampai tombol terekam di frame pertama (LEAD=0.05)
         click_wall=time.monotonic()-t0
         nav=await pg.evaluate("performance.now()")
         await pg.evaluate('__player.setPlaying(true)')

@@ -1,0 +1,5 @@
+{"hook": [[0.0, "phone"], [0.4, "heartbeat"], [1.6, "zap"], [3.6, "sparkle"]],
+ "ingin": [[0.2, "ding"], [0.9, "counter"], [3.4, "pop"]],
+ "acak": [[0.2, "pop"], [0.9, "pop"], [1.6, "tick"], [4.2, "zap"]],
+ "nore": [[0.2, "heartbeat"], [2.2, "crickets"], [4.0, "tick"]],
+ "CTA": [[0.1, "ding"], [1.0, "zap"], [2.2, "pop"], [3.4, "sparkle"]]}

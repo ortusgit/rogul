@@ -17,7 +17,7 @@ filt=[]
 for k,f in enumerate(files):
     inputs+=['-i',f]
     dk=(json.load(open(os.environ['DELTAS']))[k]-delta) if os.environ.get('DELTAS') else 0
-    ms=int(round((starts[k]+dk-cut0)*1000))
+    ms=max(0,int(round((starts[k]+dk-cut0)*1000)))
     filt.append(f'[{k+1}:a]adelay={ms}|{ms}[a{k}]')
 filt.append(''.join(f'[a{k}]' for k in range(len(files)))+f'amix=inputs={len(files)}:normalize=0[aout]')
 cmd=['ffmpeg','-y','-loglevel','error',*inputs,'-filter_complex',';'.join(filt),'-map','0:v','-map','[aout]',*(['-vf',os.environ['CROP']] if os.environ.get('CROP') else []),

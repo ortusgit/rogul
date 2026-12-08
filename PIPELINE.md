@@ -86,11 +86,21 @@ Bagi anggaran bebas secara merata ke sisa hari sampai reset, lalu habiskan bagia
    Efek baru (4 Des): oud (petikan oud Timur Tengah), gasp (penonton terkejut), counter (angka berputar + ding, 2,6 dtk), slurp (minum pakai sedotan), squish (mikroba lucu berlipat), sparkle (kilau penemuan).
    Efek baru (6 Des): parrot (beo), sword (pedang beradu), press (mesin cetak tua), whisper (bisik-bisik), gavel (palu hakim).
    Efek baru (7 Des): bell (lonceng kuil), splash (cipratan air), mri (scanner MRI), zap (neuron menyala).
+   Efek baru (8 Des): notif (ping chat), heartfast (jantung berdebar cepat), creak (jembatan gantung), flutter (kepak kupu-kupu), yawn (menguap).
+   **Musik latar khusus (8 Des): `sfx/norm/musik-kimia.mp3`** (90 dtk, piano + pizzicato + celesta, untuk video #8 Kimia Jatuh Cinta & tema sains-cinta; tagihan nyata 900, estimasi 1.650). Pakai `MUSIC=musik-kimia.mp3`.
    **Musik latar khusus (7 Des): `sfx/norm/musik-cinta.mp3`** (90 dtk, pizzicato + marimba + denyut, untuk video #8 Kimia Jatuh Cinta & Short tema cinta-otak; tagihan nyata 900). Pakai dengan `MUSIC=musik-cinta.mp3 python3 mix_sfx.py …` (bawaan: musik-loop.mp3).
    **Jingle sudah ada (6 Des): `sfx/norm/jingle.wav`** (6 dtk, gamelan + sitar, instrumental; `eleven_music_v2_5`, estimasi 1.650 tapi tagihan nyata ±900). Pakai sebagai cue `jingle` di adegan hook/judul (gain −19, di bawah narasi). Jangan buat jingle lagi.
    Catatan harga musik (6 Des): estimasi `eleven_music_v2_5` 1.650, tagihan nyata ±900 untuk 6 dtk → musik latar video panjang kemungkinan lebih murah dari estimasi.
    Tips: `creative_get_generations` memberi URL unduhan lebih ringkas daripada `creative_get_flow_run_status`.
 Menjelang tanggal reset, anggaran bebas tersisa boleh dipakai seluruhnya. Jangan membuat ulang suara yang sudah ada; jangan memakai foto/AI realistis (kartun saja).
+
+## Perbaikan teknis render (8 Des 2026)
+- Tombol "▶ Putar dengan suara" sempat terekam di frame awal (terlihat di Short dengan LEAD=0,05). `render.py` kini menyembunyikannya segera setelah halaman dimuat. Tetap cek frame t=0 setiap kali: `ffmpeg -ss 0 -i FINAL.mp4 -frames:v 1 cek.png`; bila masih tampak, potong 0,1 dtk awal (`ffmpeg -ss 0.1 …`, video+audio ikut terpotong sehingga tetap sinkron).
+- `mux.py`: jeda negatif dijepit ke 0 (adegan 1 bisa bernilai −10 ms saat delta ≠ rata-rata).
+- Video panjang: pakai LEAD=0.15 di mux & mix_sfx (suara hampir langsung, sesuai aturan hook 15 dtk).
+- Ruang layar akhir: tambah 8 dtk dengan `ffmpeg -i vo.mp4 -vf tpad=stop_mode=clone:stop_duration=8 -af apad=pad_dur=8 … vo_pad.mp4`, lalu jalankan mix_sfx pada vo_pad.mp4 (musik ikut menutup).
+- `short_build.sh <folder> <NAMA> "<h1>" [musik]`: render + kalibrasi + mux + mix Short sekali jalan (LEAD 0,05).
+- Narasi dipercepat dengan `ffmpeg -af atempo=1.1` (Short) / `1.08` (video) dari `raw/` ke `audio/` (raw/ tidak di-commit).
 
 ## Perbaikan hook & topik (keputusan pemilik 7 Des 2026 — berdasarkan data 24 Nov–6 Des)
 Data: ±60% views dari iklan; dari 100 orang yang melihat Short hanya ±35 benar-benar menonton (banyak geser di detik awal). Short topik "kamu & pasanganmu" (kritik vs keluhan 74%, kalimat penyelamat 59%, 69% pertengkaran 59%, contempt 57%) jauh mengalahkan trivia/sejarah (ciuman bakteri 34%, bahasa cinta 32%, ciuman tertua 43%). Video panjang: #5 konflik 35%, #4 setia 29%, #6 ciuman 19%.
