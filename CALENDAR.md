@@ -33,6 +33,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #23 — Dia Balas Chat, Kamu Deg-degan? Itu Dopamin, Bukan Lebay (Sel 8 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=PoBqlDGppyc
 - [x] Video #8 — Jatuh Cinta Bikin Kamu Deg-degan? Ini Kimia di Otakmu (Sel 8 Des, terjadwal 17.00 WIB; arsip: video08) https://www.youtube.com/watch?v=6k55kGVS34c
 - [x] Short #24 — Kupu-kupu di Perutmu Hilang? Itu Bukan Tanda Cinta Habis (Sel 8 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=sHi7NfKBpNk
+- [x] Short #25 — Peluk Pasanganmu 20 Detik, Stres Turun? Cek Faktanya (Rab 9 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=x6d9nm-xgDI
+- [x] Short #26 — Susah Tidur Karena Kepikiran Dia? Ini Sebabnya (Rab 9 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=cPPfzjbIPy4
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -54,7 +56,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Min 6 Des | [x] "Kamasutra Menyuruhmu Belajar Kimia & Ilmu Pedang? 64 Seni" (terjadwal 16.00; `short-64-seni/`) https://www.youtube.com/watch?v=axbuCEwmGvA | – | [x] "Kenapa Kamasutra Dianggap Buku Seks? Gara-gara Penerbit Palsu 1883" (terjadwal 20.00; `short-barat-salah/`) https://www.youtube.com/watch?v=qIkmXZppxTU |
 | Sen 7 Des | [x] "Kamasutra Justru Menyuruh Pengantin Baru Menahan Diri 3 Malam Pertama?" (terjadwal 12.00; `short-malam-pertama/`) https://www.youtube.com/watch?v=48_dbS9kzrI | – | [x] "Otak Orang Jatuh Cinta Mirip Otak Pecandu?" (terjadwal 20.00; `short-otak-kecanduan/`) https://www.youtube.com/watch?v=9brZQz-XDLs |
 | Sel 8 Des | [x] "Dia Balas Chat, Kamu Deg-degan? Itu Dopamin" (terjadwal 12.00; `short-notif-dopamin/`) https://www.youtube.com/watch?v=PoBqlDGppyc | [x] #8 "Jatuh Cinta Bikin Kamu Deg-degan? Ini Kimia di Otakmu" (terjadwal 17.00; `video08-kimia-cinta/`, arsip: video08) https://www.youtube.com/watch?v=6k55kGVS34c | [x] "Kupu-kupu di Perutmu Hilang?" (terjadwal 20.00; `short-kupu-kupu/`) https://www.youtube.com/watch?v=sHi7NfKBpNk |
-| Rab 9 Des | [ ] DRAF "Peluk Pasanganmu 20 Detik, Stres Turun? Cek Faktanya" (12.00; `short-pelukan/`, menunggu persetujuan) | – | [ ] DRAF "Susah Tidur Karena Kepikiran Dia? Ini Sebabnya" (20.00; `short-susah-tidur/`, menunggu persetujuan) |
+| Rab 9 Des | [x] "Peluk Pasanganmu 20 Detik, Stres Turun? Cek Faktanya" (terjadwal 12.00; `short-pelukan/`) https://www.youtube.com/watch?v=x6d9nm-xgDI | – | [x] "Susah Tidur Karena Kepikiran Dia? Ini Sebabnya" (terjadwal 20.00; `short-susah-tidur/`) https://www.youtube.com/watch?v=cPPfzjbIPy4 |
 | Kam 10 Des | [ ] "Kamu cek medsos dia terus? Bisa jadi limerence" (teaser #9) | [ ] #9 Limerence: kenapa kamu terobsesi pada crush? (menggantikan Serat Centhini → dipindah ke Januari) | [ ] "Crush atau cinta? Bedanya menurut psikolog" |
 | Jum 11 Des | [ ] "Nafsu vs cinta: otakmu bisa membedakan" | – | [ ] "Tanda dia suka kamu menurut sains" |
 | Sab 12 Des | [ ] "Patah hati bikin dada sakit beneran?" (teaser #10) | [ ] #10 Kenapa patah hati terasa sakit fisik? | [ ] "Sindrom patah hati: jantungmu bisa 'kaget'" |

@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Susah Tidur Karena Kepikiran Dia? Ini Sebabnya"
 
-Status: DRAF, menunggu persetujuan · Rencana Rab 9 Des 2026, 20.00 WIB · Draf vidIQ 595a0d7a-366d-4b8e-a587-f1d7f9c4fd09
+Status: TERJADWAL (disetujui pemilik 07.03 WIB) · Rab 9 Des 2026, 20.00 WIB · https://www.youtube.com/watch?v=cPPfzjbIPy4 · Draf vidIQ 595a0d7a-366d-4b8e-a587-f1d7f9c4fd09
 Format: Short 9:16, 40,2 detik (narasi 1,1× lalu video akhir 1,08×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-tenang.mp3` · Teaser video #9 Limerence (Kam 10 Des 17.00); link deskripsi ke video #8 · Kepala layar: "Susah tidur karena kepikiran dia?"
 
 **short-01.mp3** (hook): Jam dua pagi, kamu masih kepikiran dia dan mata tidak mau terpejam? Kamu tidak sendirian, dan ada penjelasannya.

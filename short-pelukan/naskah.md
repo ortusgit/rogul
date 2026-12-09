@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Peluk Pasanganmu 20 Detik, Stres Turun? Cek Faktanya"
 
-Status: DRAF, menunggu persetujuan · Rencana Rab 9 Des 2026, 12.00 WIB · Draf vidIQ 9f7c256b-1796-4237-9bf3-3cfc5d7d1e14
+Status: TERJADWAL (disetujui pemilik 07.03 WIB) · Rab 9 Des 2026, 12.00 WIB · https://www.youtube.com/watch?v=x6d9nm-xgDI · Draf vidIQ 9f7c256b-1796-4237-9bf3-3cfc5d7d1e14
 Format: Short 9:16, 40,5 detik (narasi 1,1× lalu video akhir 1,08×), 5 adegan, LEAD 0,05 · Suara: Mona (eleven_multilingual_v2) · Musik: `sfx/norm/musik-tenang.mp3` (baru) · Mengarah ke video #8 Kimia Jatuh Cinta · Kepala layar: "Pelukan 20 detik bikin tenang?"
 
 **short-01.mp3** (hook): Kamu pernah dengar: peluk pasanganmu dua puluh detik, stresmu langsung turun? Kita cek faktanya.
