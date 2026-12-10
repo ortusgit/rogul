@@ -1,0 +1,5 @@
+{"hook": [[0.0, "heartfast"], [0.3, "zap"], [1.0, "pop"], [1.2, "pop"]],
+ "lab": [[0.2, "click"], [1.2, "whoosh"], [3.5, "paper"]],
+ "tatap": [[0.3, "sparkle"], [2.6, "gasp"], [5.5, "ding"]],
+ "otak": [[0.2, "mri"], [3.0, "zap"], [6.5, "harp"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "pop"], [2.4, "ding"]]}

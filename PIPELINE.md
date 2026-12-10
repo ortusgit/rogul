@@ -70,6 +70,8 @@ Kuota 3 upload YouTube/hari dihitung per hari **Pacific** (reset 15.00 WIB). Upl
 - Pengunduhan audio ElevenLabs (10 Des): `credit_costs` di hasil generate = generation_id; `preview_url` dari `creative_get_generations` (tanpa response-content-disposition) bisa langsung di-curl. Bila panggilan generate terputus ("connection closed"), JANGAN panggil ulang: cari flow-nya lewat `creative_list_flows` → `creative_get_flow` → `creative_get_flow_node` (generations).
 - Mona membaca lambat: 7 kalimat × ±140 karakter ≈ 72 dtk mentah. Untuk Short ≤55 dtk, batasi total narasi ±700–750 karakter (lalu percepat 1,1×).
 
+- Kuota vidIQ (11 Des): dua Short dipublikasikan 07.05 WIB → masuk hari Pacific 10 Des (sisa 1 sampai 15.00 WIB). Jangan unggah apa pun setelah 15.00 WIB pada hari sebelum hari video, agar 3 upload pagi berikutnya muat.
+
 ## Jadwal tayang (WIB)
 - Short **12.00** & **20.00** (setiap hari) · Video **17.00** (Selasa, Kamis, Sabtu). Hari video = 3 upload (batas harian vidIQ gratis). Siapkan kedua Short sekaligus agar pengguna cukup menyetujui sekali. Sesuaikan bila data vidIQ menunjukkan jam lain lebih baik.
 
@@ -90,6 +92,8 @@ Bagi anggaran bebas secara merata ke sisa hari sampai reset, lalu habiskan bagia
    Efek baru (8 Des): notif (ping chat), heartfast (jantung berdebar cepat), creak (jembatan gantung), flutter (kepak kupu-kupu), yawn (menguap).
    Efek baru (9 Des): hug (gesekan kain berpelukan), sigh (hembusan napas lega), sheets (gelisah di kasur).
    Efek baru (10 Des): typing (mengetik di ponsel), swipe (geser layar), crack (hati retak kartun, 3 dtk — cocok untuk video #10 patah hati).
+   Efek baru (11 Des, ±8 kredit/efek — lebih murah dari catatan lama): pills (botol obat dikocok), monitor (bip monitor jantung), rain (hujan di jendela), tear (foto dirobek), ouch (sengatan kartun "aduh"). Semua ±1 dtk kecuali ouch 3 dtk; untuk video #10 patah hati.
+   **Musik latar khusus (11 Des): `sfx/norm/musik-patah-hati.mp3`** (90 dtk, piano + cello + denyut pelan, bangkit penuh harapan di 30 dtk akhir; `eleven_music_v2_5`, estimasi 825, tagihan nyata 450). Untuk video #10 patah hati & Short move on. Node menunjukkan "Instrumental: Off" → dengarkan sekilas sebelum dipakai.
    **Musik latar khusus (10 Des): `sfx/norm/musik-limerence.mp3`** (90 dtk, piano + pizzicato + denyut, gelisah-lembut; tagihan 900). Untuk tema obsesi/crush/rindu. Pakai `MUSIC=musik-limerence.mp3`. Catatan: node musik ElevenLabs menunjukkan "Instrumental: Off, Lyrics: auto" walau prompt "no vocals" — dengarkan sebelum dipakai ulang.
    **Musik latar khusus (9 Des): `sfx/norm/musik-tenang.mp3`** (60 dtk, piano lembut + kotak musik + pad, instrumental — sudah dicek transkripsi: tanpa lirik; tagihan 900). Untuk tema pelukan, tidur, keintiman tenang. Pakai `MUSIC=musik-tenang.mp3`.
    **Peringatan (9 Des):** `creative_transcribe_audio` (scribe) estimasi 20 tapi tagihan nyata 330 kredit untuk 60 dtk musik. Jangan dipakai untuk cek lirik; cukup tulis "no vocals, instrumental" di prompt.

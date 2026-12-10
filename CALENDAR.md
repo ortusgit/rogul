@@ -38,6 +38,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #27 — Kamu Cek Medsos Dia Terus? Bisa Jadi Ini Limerence (Kam 10 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=RSW3RJOWA7I
 - [x] Video #9 — Crush Kamu Bikin Gila? Ini Namanya Limerence (Kam 10 Des, terjadwal 17.00 WIB; arsip: video09) https://www.youtube.com/watch?v=eyB8ON1Wjm8
 - [x] Short #28 — Crush atau Cinta? 1 Pertanyaan untuk Membedakannya (Kam 10 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=_JkOliOvKOs
+- [x] Short #29 — Cinta atau Cuma Nafsu? Matamu yang Membocorkannya (Jum 11 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=qvCFY5NCZpg
+- [x] Short #30 — Dia Cuma Ramah atau Suka Kamu? Kamu Mungkin Salah Tebak (Jum 11 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=ZZwEaEOWOnE
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -61,7 +63,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Sel 8 Des | [x] "Dia Balas Chat, Kamu Deg-degan? Itu Dopamin" (terjadwal 12.00; `short-notif-dopamin/`) https://www.youtube.com/watch?v=PoBqlDGppyc | [x] #8 "Jatuh Cinta Bikin Kamu Deg-degan? Ini Kimia di Otakmu" (terjadwal 17.00; `video08-kimia-cinta/`, arsip: video08) https://www.youtube.com/watch?v=6k55kGVS34c | [x] "Kupu-kupu di Perutmu Hilang?" (terjadwal 20.00; `short-kupu-kupu/`) https://www.youtube.com/watch?v=sHi7NfKBpNk |
 | Rab 9 Des | [x] "Peluk Pasanganmu 20 Detik, Stres Turun? Cek Faktanya" (terjadwal 12.00; `short-pelukan/`) https://www.youtube.com/watch?v=x6d9nm-xgDI | – | [x] "Susah Tidur Karena Kepikiran Dia? Ini Sebabnya" (terjadwal 20.00; `short-susah-tidur/`) https://www.youtube.com/watch?v=cPPfzjbIPy4 |
 | Kam 10 Des | [x] "Kamu Cek Medsos Dia Terus? Bisa Jadi Ini Limerence" (terjadwal 12.00; `short-cek-medsos/`) https://www.youtube.com/watch?v=RSW3RJOWA7I | [x] #9 "Crush Kamu Bikin Gila? Ini Namanya Limerence" (terjadwal 17.00; `video09-limerence/`, arsip: video09) https://www.youtube.com/watch?v=eyB8ON1Wjm8 | [x] "Crush atau Cinta? 1 Pertanyaan untuk Membedakannya" (terjadwal 20.00; `short-crush-cinta/`) https://www.youtube.com/watch?v=_JkOliOvKOs |
-| Jum 11 Des | [ ] "Nafsu vs cinta: otakmu bisa membedakan" | – | [ ] "Tanda dia suka kamu menurut sains" |
+| Jum 11 Des | [x] "Cinta atau Cuma Nafsu? Matamu yang Membocorkannya" (terjadwal 12.00; `short-nafsu-cinta/`) https://www.youtube.com/watch?v=qvCFY5NCZpg | – | [x] "Dia Cuma Ramah atau Suka Kamu? Kamu Mungkin Salah Tebak" (liking gap; terjadwal 20.00; `short-cuma-ramah/`) https://www.youtube.com/watch?v=ZZwEaEOWOnE |
 | Sab 12 Des | [ ] "Patah hati bikin dada sakit beneran?" (teaser #10) | [ ] #10 Kenapa patah hati terasa sakit fisik? | [ ] "Sindrom patah hati: jantungmu bisa 'kaget'" |
 | Min 13 Des | [ ] "Obat pereda nyeri meredakan patah hati?" | [ ] **MARATON #1 "Cinta, Cemburu & Kesetiaan"** (±35–40 menit; urutan: #1 Cinta 3 tahun → #8 Kimia jatuh cinta → #2 Kenapa cemburu → #3 Kenapa selingkuh → #4 Setia itu budaya → #5 Konflik rumah tangga; sumber: branch arsip) | [ ] "Berapa lama kamu butuh untuk move on? Kata riset" |
 | Sen 14 Des | [ ] "Kenapa kamu masih stalking mantan? Otakmu menjelaskan" | – | [ ] "Kamu menikah karena cinta? Leluhurmu tidak" (teaser #11) |
