@@ -1,0 +1,5 @@
+{"hook": [[0.0, "notif"], [0.3, "counter"], [2.2, "stamp"]],
+ "apa": [[0.2, "ding"], [1.0, "paper"], [4.0, "harp"]],
+ "mood": [[0.2, "whoosh"], [1.0, "buzzer"], [3.5, "sparkle"]],
+ "ragu": [[0.2, "whisper"], [1.5, "heartfast"], [4.5, "paper"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "ding"], [2.4, "pop"]]}

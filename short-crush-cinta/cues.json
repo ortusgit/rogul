@@ -1,0 +1,5 @@
+{"hook": [[0.0, "heartfast"], [0.4, "pop"], [1.0, "pop"], [3.0, "ding"]],
+ "tanya": [[0.2, "whisper"], [1.6, "notif"], [4.0, "tick"]],
+ "cinta": [[0.2, "harp"], [2.0, "sigh"], [4.6, "stamp"]],
+ "kristal": [[0.2, "sparkle"], [1.5, "pop"], [2.5, "pop"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "ding"], [2.4, "pop"]]}
