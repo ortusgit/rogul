@@ -1,6 +1,6 @@
 # Naskah voice-over: Video #9, "Crush Kamu Bikin Gila? Ini Namanya Limerence"
 
-Status: DRAF · Kam 10 Des 2026, 17.00 WIB
+Status: TERJADWAL (disetujui pemilik) · Kam 10 Des 2026, 17.00 WIB · https://www.youtube.com/watch?v=eyB8ON1Wjm8 · Draf vidIQ 56048348-9773-4ae6-8e15-bb3525ddf5e1 · arsip: video09-limerence.mp4
 Format: 16:9, 28 adegan, narasi 1,08×, +8 dtk layar akhir, LEAD 0,15 · Suara: Mona · Musik baru: `sfx/norm/musik-limerence.mp3` (90 dtk, piano + pizzicato + denyut; tagihan 900)
 Kata kunci vidIQ (10 Des, ID): "crush" ±125 rb/bulan di Indonesia, kompetisi 62; "obsesi pada crush" < 750. Thumbnail: "OBSESI?" / kepikiran dia terus / limerence.
 

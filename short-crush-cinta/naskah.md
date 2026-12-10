@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Crush atau Cinta? 1 Pertanyaan untuk Membedakannya"
 
-Status: DRAF · Kam 10 Des 2026, 20.00 WIB
+Status: TERJADWAL (disetujui pemilik) · Kam 10 Des 2026, 20.00 WIB · https://www.youtube.com/watch?v=_JkOliOvKOs · Draf vidIQ 92a3a3e7-a8f9-40c5-8855-b76ba7f35275
 Format: Short 9:16, 39,1 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-cinta.mp3` · Link deskripsi ke video #9 Limerence · Kepala layar: "Crush atau cinta?"
 
 **short-01.mp3** (hook): Kamu yakin ini cinta? Atau cuma crush yang kebablasan? Ada satu pertanyaan untuk membedakannya.
