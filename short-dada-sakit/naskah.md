@@ -1,7 +1,7 @@
 # Naskah voice-over: Short, "Patah Hati Bikin Dadamu Sakit? Itu Bukan Lebay"
 
-Status: DRAF (menunggu persetujuan) · Sab 12 Des 2026, 12.00 WIB · Draf vidIQ 38f0023a-f816-447b-a739-5b91245c3042
-Format: Short 9:16, 37,5 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-patah-hati.mp3` · Teaser video #10 (17.00); link deskripsi sementara ke video #9 · Kepala layar: "Patah hati, dadamu sakit?"
+Status: TERJADWAL (disetujui pemilik) · https://www.youtube.com/watch?v=u2C6YtMpzkI · Sab 12 Des 2026, 12.00 WIB · Draf vidIQ 38f0023a-f816-447b-a739-5b91245c3042
+Format: Short 9:16, 37,5 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-patah-hati.mp3` · Teaser video #10 (17.00); link deskripsi ke video #9 (Limerence) · Kepala layar: "Patah hati, dadamu sakit?"
 
 **short-01.mp3** (hook): Kamu pernah patah hati sampai dadamu terasa sakit? Itu bukan lebay. Otakmu memang memprosesnya mirip luka.
 

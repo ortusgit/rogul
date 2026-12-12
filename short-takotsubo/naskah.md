@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Patah Hati Bisa Mengubah Bentuk Jantungmu? Ini Faktanya"
 
-Status: DRAF (menunggu persetujuan) · Sab 12 Des 2026, 20.00 WIB · Draf vidIQ a1d3a9f1-b7cc-4f4b-a15e-df2f9667e61a
+Status: TERJADWAL (disetujui pemilik) · https://www.youtube.com/watch?v=say6nsdZ9bk · Sab 12 Des 2026, 20.00 WIB · Draf vidIQ a1d3a9f1-b7cc-4f4b-a15e-df2f9667e61a
 Format: Short 9:16, 37,9 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-patah-hati.mp3` · Link deskripsi ke video #10 · Kepala layar: "Jantungmu bisa berubah bentuk?"
 
 **short-01.mp3** (hook): Patah hati bisa membuat jantungmu berubah bentuk. Ini bukan kiasan.

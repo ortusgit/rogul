@@ -40,6 +40,9 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #28 — Crush atau Cinta? 1 Pertanyaan untuk Membedakannya (Kam 10 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=_JkOliOvKOs
 - [x] Short #29 — Cinta atau Cuma Nafsu? Matamu yang Membocorkannya (Jum 11 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=qvCFY5NCZpg
 - [x] Short #30 — Dia Cuma Ramah atau Suka Kamu? Kamu Mungkin Salah Tebak (Jum 11 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=ZZwEaEOWOnE
+- [x] Short #31 — Patah Hati Bikin Dadamu Sakit? Itu Bukan Lebay (Sab 12 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=u2C6YtMpzkI
+- [x] Video #10 — Patah Hati Bikin Dadamu Sakit? Ini Kata Sains (Sab 12 Des, terjadwal 17.00 WIB; arsip: video10) https://www.youtube.com/watch?v=CJHz_FwBG00
+- [x] Short #32 — Patah Hati Bisa Mengubah Bentuk Jantungmu? Ini Faktanya (Sab 12 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=say6nsdZ9bk
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -64,7 +67,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Rab 9 Des | [x] "Peluk Pasanganmu 20 Detik, Stres Turun? Cek Faktanya" (terjadwal 12.00; `short-pelukan/`) https://www.youtube.com/watch?v=x6d9nm-xgDI | – | [x] "Susah Tidur Karena Kepikiran Dia? Ini Sebabnya" (terjadwal 20.00; `short-susah-tidur/`) https://www.youtube.com/watch?v=cPPfzjbIPy4 |
 | Kam 10 Des | [x] "Kamu Cek Medsos Dia Terus? Bisa Jadi Ini Limerence" (terjadwal 12.00; `short-cek-medsos/`) https://www.youtube.com/watch?v=RSW3RJOWA7I | [x] #9 "Crush Kamu Bikin Gila? Ini Namanya Limerence" (terjadwal 17.00; `video09-limerence/`, arsip: video09) https://www.youtube.com/watch?v=eyB8ON1Wjm8 | [x] "Crush atau Cinta? 1 Pertanyaan untuk Membedakannya" (terjadwal 20.00; `short-crush-cinta/`) https://www.youtube.com/watch?v=_JkOliOvKOs |
 | Jum 11 Des | [x] "Cinta atau Cuma Nafsu? Matamu yang Membocorkannya" (terjadwal 12.00; `short-nafsu-cinta/`) https://www.youtube.com/watch?v=qvCFY5NCZpg | – | [x] "Dia Cuma Ramah atau Suka Kamu? Kamu Mungkin Salah Tebak" (liking gap; terjadwal 20.00; `short-cuma-ramah/`) https://www.youtube.com/watch?v=ZZwEaEOWOnE |
-| Sab 12 Des | [ ] "Patah hati bikin dada sakit beneran?" (teaser #10) | [ ] #10 Kenapa patah hati terasa sakit fisik? | [ ] "Sindrom patah hati: jantungmu bisa 'kaget'" |
+| Sab 12 Des | [x] "Patah Hati Bikin Dadamu Sakit? Itu Bukan Lebay" (terjadwal 12.00; `short-dada-sakit/`) https://www.youtube.com/watch?v=u2C6YtMpzkI | [x] #10 "Patah Hati Bikin Dadamu Sakit? Ini Kata Sains" (terjadwal 17.00; `video10-patah-hati/`, arsip: video10) https://www.youtube.com/watch?v=CJHz_FwBG00 | [x] "Patah Hati Bisa Mengubah Bentuk Jantungmu? Ini Faktanya" (takotsubo; terjadwal 20.00; `short-takotsubo/`) https://www.youtube.com/watch?v=say6nsdZ9bk |
 | Min 13 Des | [ ] "Obat pereda nyeri meredakan patah hati?" | [ ] **MARATON #1 "Cinta, Cemburu & Kesetiaan"** (±35–40 menit; urutan: #1 Cinta 3 tahun → #8 Kimia jatuh cinta → #2 Kenapa cemburu → #3 Kenapa selingkuh → #4 Setia itu budaya → #5 Konflik rumah tangga; sumber: branch arsip) | [ ] "Berapa lama kamu butuh untuk move on? Kata riset" |
 | Sen 14 Des | [ ] "Kenapa kamu masih stalking mantan? Otakmu menjelaskan" | – | [ ] "Kamu menikah karena cinta? Leluhurmu tidak" (teaser #11) |
 | Sel 15 Des | [ ] "Dulu pernikahan urusan keluarga, bukan cinta" (teaser #11) | [ ] #11 Kenapa kita menikah? Dari kontrak keluarga ke cinta | [ ] "Mahar: kenapa masih ada sampai sekarang?" |

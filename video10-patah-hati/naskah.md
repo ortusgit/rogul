@@ -1,6 +1,6 @@
 # Naskah voice-over: Video #10, "Patah Hati Bikin Dadamu Sakit? Ini Kata Sains"
 
-Status: DRAF (menunggu persetujuan) · Sab 12 Des 2026, 17.00 WIB · Draf vidIQ 13f61b77-7234-43ea-9322-3df77e056811
+Status: TERJADWAL (disetujui pemilik) · https://www.youtube.com/watch?v=CJHz_FwBG00 · Sab 12 Des 2026, 17.00 WIB · arsip: video10-patah-hati.mp4 · Draf vidIQ 13f61b77-7234-43ea-9322-3df77e056811
 Format: 16:9, 28 adegan, 4:55 (narasi 1,08×, +8 dtk layar akhir, LEAD 0,15) · Suara: Mona · Musik: `sfx/norm/musik-patah-hati.mp3` · Efek baru: sizzle, bounce, pageflip, applause, balloon
 Kata kunci vidIQ (12 Des, ID): "patah hati" ±96 rb/bulan di Indonesia, kompetisi 49; turunan didominasi lagu. Thumbnail: "SAKIT BENERAN?" / dadamu nyeri saat putus / patah hati.
 
