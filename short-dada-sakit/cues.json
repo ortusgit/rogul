@@ -1,0 +1,5 @@
+{"hook": [[0.0, "crack"], [0.4, "heartfast"], [2.6, "stamp"]],
+ "scan": [[0.2, "mri"], [1.5, "click"], [3.5, "paper"]],
+ "panas": [[0.2, "zap"], [1.2, "ouch"], [4.0, "pop"], [5.5, "gasp"]],
+ "nyata": [[0.2, "paper"], [2.5, "stamp"], [4.0, "heartbeat"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "pop"], [2.4, "ding"]]}

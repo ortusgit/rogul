@@ -1,0 +1,5 @@
+{"hook": [[0.0, "heartfast"], [1.2, "whoosh"], [1.6, "squish"], [2.8, "stamp"]],
+ "nama": [[0.2, "ding"], [1.5, "bell"], [3.5, "paper"]],
+ "gurita": [[0.2, "zap"], [2.0, "heartfast"], [4.5, "splash"]],
+ "pasien": [[0.2, "monitor"], [1.0, "pop"], [1.8, "pop"], [5.0, "sparkle"]],
+ "CTA": [[0.1, "alarm"], [1.6, "whoosh"], [2.6, "ding"]]}

@@ -72,6 +72,11 @@ Kuota 3 upload YouTube/hari dihitung per hari **Pacific** (reset 15.00 WIB). Upl
 
 - Kuota vidIQ (11 Des): dua Short dipublikasikan 07.05 WIB → masuk hari Pacific 10 Des (sisa 1 sampai 15.00 WIB). Jangan unggah apa pun setelah 15.00 WIB pada hari sebelum hari video, agar 3 upload pagi berikutnya muat.
 
+- Biaya ElevenLabs nyata (12 Des): narasi `eleven_multilingual_v2` ≈ 0,5 kredit/karakter (video 28 adegan ±2.150, Short ±280). Kebutuhan dasar lama (video 4.800, Short 600) terlalu tinggi → hitung anggaran bebas dengan video ±2.200, Short ±300, maraton ±700 (≈ ±2.500/hari bebas per 12 Des). Musik `eleven_music_v2_5` 90 dtk = tagihan 450.
+- vidIQ draft_update (12 Des): mengubah `text` bersama (tanpa destinations) MENGHAPUS publishAt destinasi YouTube → selalu kirim ulang publishAt + privacyStatus (+ thumbnailImageId) di destinations, atau ubah teks lewat destinations[].text.
+- Limiter: setelah menaikkan volume, pakai `alimiter=limit=0.79:level=false` (0,89 masih menghasilkan true peak +0,2 dBFS pada video panjang).
+- Efek baru (12 Des): sizzle (desis panas), bounce (bola memantul), pageflip (kalender dibalik), applause (tepuk tangan kecil), balloon (balon mengembang). Helper grafis patah hati: `video10-patah-hati/ph_kit.py` (broken_heart, chest_person, arm_heat, venn, heart_organ(balloon), octopot, pillbottle, calendar, ecg).
+
 ## Jadwal tayang (WIB)
 - Short **12.00** & **20.00** (setiap hari) · Video **17.00** (Selasa, Kamis, Sabtu). Hari video = 3 upload (batas harian vidIQ gratis). Siapkan kedua Short sekaligus agar pengguna cukup menyetujui sekali. Sesuaikan bila data vidIQ menunjukkan jam lain lebih baik.
 
@@ -93,6 +98,7 @@ Bagi anggaran bebas secara merata ke sisa hari sampai reset, lalu habiskan bagia
    Efek baru (9 Des): hug (gesekan kain berpelukan), sigh (hembusan napas lega), sheets (gelisah di kasur).
    Efek baru (10 Des): typing (mengetik di ponsel), swipe (geser layar), crack (hati retak kartun, 3 dtk — cocok untuk video #10 patah hati).
    Efek baru (11 Des, ±8 kredit/efek — lebih murah dari catatan lama): pills (botol obat dikocok), monitor (bip monitor jantung), rain (hujan di jendela), tear (foto dirobek), ouch (sengatan kartun "aduh"). Semua ±1 dtk kecuali ouch 3 dtk; untuk video #10 patah hati.
+   **Musik latar khusus (12 Des): `sfx/norm/musik-sejarah.mp3`** (90 dtk, gamelan bonang/saron + gitar akustik + string, hangat-ingin tahu; `eleven_music_v2_5`, tagihan 450). Untuk video #11 sejarah pernikahan, Maraton #1/#2 dan tema budaya/sejarah. Node "Instrumental: Off" → dengarkan sekilas sebelum dipakai.
    **Musik latar khusus (11 Des): `sfx/norm/musik-patah-hati.mp3`** (90 dtk, piano + cello + denyut pelan, bangkit penuh harapan di 30 dtk akhir; `eleven_music_v2_5`, estimasi 825, tagihan nyata 450). Untuk video #10 patah hati & Short move on. Node menunjukkan "Instrumental: Off" → dengarkan sekilas sebelum dipakai.
    **Musik latar khusus (10 Des): `sfx/norm/musik-limerence.mp3`** (90 dtk, piano + pizzicato + denyut, gelisah-lembut; tagihan 900). Untuk tema obsesi/crush/rindu. Pakai `MUSIC=musik-limerence.mp3`. Catatan: node musik ElevenLabs menunjukkan "Instrumental: Off, Lyrics: auto" walau prompt "no vocals" — dengarkan sebelum dipakai ulang.
    **Musik latar khusus (9 Des): `sfx/norm/musik-tenang.mp3`** (60 dtk, piano lembut + kotak musik + pad, instrumental — sudah dicek transkripsi: tanpa lirik; tagihan 900). Untuk tema pelukan, tidur, keintiman tenang. Pakai `MUSIC=musik-tenang.mp3`.
