@@ -78,6 +78,9 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Kam 17 Des | [ ] "Suara pasangan bikin kamu nyaman? Ini sebabnya" (teaser #12) | [ ] #12 Kenapa kamu tertarik pada orang tertentu? (wajah, suara, bau, feromon) | [ ] "Parfum feromon: buang uang?" |
 | Jum 18 Des | [ ] "Cemburu pada mantan pasangan: wajar atau bahaya?" | – | [ ] "Mitos malam pertama yang masih dipercaya" (teaser #13) |
 | Sab 19 Des | [ ] "Tes keperawanan: kenapa WHO melarang" (teaser #13) | [ ] #13 Mitos keperawanan & malam pertama (bingkai kesehatan, sumber WHO, kalem) | [ ] "Asal mitos 'darah malam pertama'" |
+| Min 20 Des | [ ] "Pasanganmu jarang membalas chat? Ini kata psikologi" | – | [ ] "Kenapa kamu takut crush tahu perasaanmu?" |
+| Sen 21 Des | [ ] "Dia menghilang tanpa kabar? Kenapa orang ghosting" (teaser #14) | – | [ ] "Bisakah kamu jatuh cinta tanpa melihat? Eksperimen sains" |
+| Sel 22 Des | [ ] "Di-ghosting lebih menyakitkan daripada ditolak?" (teaser #14) | [ ] #14 Kenapa orang ghosting? (kamu & pasanganmu; sumber riset ghosting 2018–2024) | [ ] "Cara mengakhiri hubungan tanpa ghosting" |
 
 ## Maraton bulanan
 Satu video maraton (30–45 menit) per bulan, di hari tanpa video panjang, 17.00 WIB. #1: Min 13 Des. #2 (Jan 2027): "Sejarah & Budaya Asmara" (Kamasutra, Serat Centhini, sejarah pernikahan, ciuman, Mosuo/Himba).
