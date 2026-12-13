@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Move On Butuh 11 Minggu? Angka Itu Salah Kutip"
 
-Status: DRAF vidIQ 0d41c8e2-920f-4f83-b9c6-cc04ed88b297 · rencana Min 13 Des 2026, 20.00 WIB (menunggu persetujuan)
+Status: TERJADWAL (disetujui pemilik) · https://www.youtube.com/watch?v=NZ6AK25yqTE · Min 13 Des 2026, 20.00 WIB · Draf vidIQ 0d41c8e2-920f-4f83-b9c6-cc04ed88b297
 Format: Short 9:16, 37,9 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-patah-hati.mp3` · Link deskripsi ke video #10 · Kepala layar: "Move on butuh 11 minggu?"
 
 **short-01.mp3** (hook): Kamu pernah dengar, move on butuh sebelas minggu? Angka itu ternyata salah kutip.

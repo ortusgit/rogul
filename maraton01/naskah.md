@@ -1,6 +1,6 @@
 # Naskah voice-over: MARATON #1 "Cinta, Cemburu & Kesetiaan"
 
-Status: DRAF vidIQ · rencana Min 13 Des 2026, 17.00 WIB (menunggu persetujuan)
+Status: TERJADWAL (disetujui pemilik) · https://www.youtube.com/watch?v=O_yf-7YqpEY · Min 13 Des 2026, 17.00 WIB · Draf vidIQ 10657052-8e95-45fa-a703-f67bf7dabd74 · arsip: maraton01-cinta-cemburu-kesetiaan.mp4 (95 MB)
 Format: 16:9, 32:50, gabungan 6 video arsip (#1 Cinta 3 tahun → #8 Kimia → #2 Cemburu → #3 Selingkuh → #4 Setia → #5 Konflik) tanpa adegan pustaka/komentar/teaser masing-masing, + 11 adegan narasi baru (pembuka, 5 jembatan, penutup + 18 dtk layar akhir). Suara: Mona (1,08×). Musik narasi baru: musik-cinta.mp3. Thumbnail: "MARATON". Folder `maraton01/` (build.py, chapters.json).
 Titik potong arsip (detik): v1 307,8 · v8 268,6 · v2 323,7 · v3 302,0 · v4 327,4 · v5 317,0.
 

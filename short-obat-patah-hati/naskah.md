@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Patah Hati Bisa Reda dengan Obat Sakit Kepala?"
 
-Status: DRAF vidIQ d4ddc544-7abd-46b3-95e0-ad34f883d68c · rencana Min 13 Des 2026, 12.00 WIB (menunggu persetujuan)
+Status: TERJADWAL (disetujui pemilik) · https://www.youtube.com/watch?v=pZ0z48ckykw · Min 13 Des 2026, 12.00 WIB · Draf vidIQ d4ddc544-7abd-46b3-95e0-ad34f883d68c
 Format: Short 9:16, 39,0 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-patah-hati.mp3` · Link deskripsi ke video #10 · Kepala layar: "Patah hati diobati obat sakit kepala?"
 
 **short-01.mp3** (hook): Patah hati? Ilmuwan pernah mencoba meredakannya dengan obat sakit kepala biasa.
