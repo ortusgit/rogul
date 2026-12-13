@@ -1,0 +1,5 @@
+{"hook": [[0.0, "pageflip"], [0.6, "pop"], [1.6, "buzzer"], [3.0, "stamp"]],
+ "survei": [[0.2, "paper"], [1.5, "counter"], [4.5, "gasp"]],
+ "leluhur": [[0.2, "coins"], [1.8, "pop"], [3.5, "gavel"]],
+ "baru": [[0.2, "whoosh"], [1.5, "harp"], [5.0, "stamp"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "ding"], [2.4, "pop"]]}

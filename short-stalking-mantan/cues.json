@@ -1,0 +1,5 @@
+{"hook": [[0.0, "notif"], [0.3, "counter"], [1.0, "crack"], [2.6, "stamp"]],
+ "survei": [[0.2, "paper"], [1.6, "swipe"], [3.5, "pop"], [6.5, "buzzer"]],
+ "otak": [[0.2, "zap"], [1.5, "swipe"], [5.0, "stamp"]],
+ "bisukan": [[0.2, "whoosh"], [1.8, "click"], [4.0, "sigh"]],
+ "CTA": [[0.1, "whoosh"], [1.2, "heartfast"], [2.6, "ding"]]}

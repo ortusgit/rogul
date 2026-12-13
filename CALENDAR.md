@@ -46,6 +46,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #33 — Patah Hati Bisa Reda dengan Obat Sakit Kepala? (Min 13 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=pZ0z48ckykw
 - [x] Maraton #1 — Cinta Kamu Cuma 3 Tahun? Maraton Cinta, Cemburu & Setia (Min 13 Des, terjadwal 17.00 WIB; 32:50; arsip: maraton01) https://www.youtube.com/watch?v=O_yf-7YqpEY
 - [x] Short #34 — Move On Butuh 11 Minggu? Angka Itu Salah Kutip (Min 13 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=NZ6AK25yqTE
+- [x] Short #35 — Kamu Masih Sering Buka Profil Mantan? Ini Kata Sains (Sen 14 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=HLQJHREhwh8
+- [x] Short #36 — Kamu Mau Menikah Tanpa Cinta? Leluhurmu Mau (Sen 14 Des, terjadwal 20.00 WIB; teaser #11) https://www.youtube.com/watch?v=J006SSCFISY
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -72,7 +74,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Jum 11 Des | [x] "Cinta atau Cuma Nafsu? Matamu yang Membocorkannya" (terjadwal 12.00; `short-nafsu-cinta/`) https://www.youtube.com/watch?v=qvCFY5NCZpg | – | [x] "Dia Cuma Ramah atau Suka Kamu? Kamu Mungkin Salah Tebak" (liking gap; terjadwal 20.00; `short-cuma-ramah/`) https://www.youtube.com/watch?v=ZZwEaEOWOnE |
 | Sab 12 Des | [x] "Patah Hati Bikin Dadamu Sakit? Itu Bukan Lebay" (terjadwal 12.00; `short-dada-sakit/`) https://www.youtube.com/watch?v=u2C6YtMpzkI | [x] #10 "Patah Hati Bikin Dadamu Sakit? Ini Kata Sains" (terjadwal 17.00; `video10-patah-hati/`, arsip: video10) https://www.youtube.com/watch?v=CJHz_FwBG00 | [x] "Patah Hati Bisa Mengubah Bentuk Jantungmu? Ini Faktanya" (takotsubo; terjadwal 20.00; `short-takotsubo/`) https://www.youtube.com/watch?v=say6nsdZ9bk |
 | Min 13 Des | [x] "Patah Hati Bisa Reda dengan Obat Sakit Kepala?" (terjadwal 12.00; `short-obat-patah-hati/`) https://www.youtube.com/watch?v=pZ0z48ckykw | [x] **MARATON #1** "Cinta Kamu Cuma 3 Tahun? Maraton Cinta, Cemburu & Setia" (32:50; terjadwal 17.00; `maraton01/`, arsip: maraton01) https://www.youtube.com/watch?v=O_yf-7YqpEY | [x] "Move On Butuh 11 Minggu? Angka Itu Salah Kutip" (terjadwal 20.00; `short-move-on/`) https://www.youtube.com/watch?v=NZ6AK25yqTE |
-| Sen 14 Des | [ ] "Kenapa kamu masih stalking mantan? Otakmu menjelaskan" | – | [ ] "Kamu menikah karena cinta? Leluhurmu tidak" (teaser #11) |
+| Sen 14 Des | [x] "Kamu Masih Sering Buka Profil Mantan? Ini Kata Sains" (terjadwal 12.00; `short-stalking-mantan/`) https://www.youtube.com/watch?v=HLQJHREhwh8 | – | [x] "Kamu Mau Menikah Tanpa Cinta? Leluhurmu Mau" (teaser #11; terjadwal 20.00; `short-menikah-cinta/`) https://www.youtube.com/watch?v=J006SSCFISY |
 | Sel 15 Des | [ ] "Dulu pernikahan urusan keluarga, bukan cinta" (teaser #11) | [ ] #11 Kenapa kita menikah? Dari kontrak keluarga ke cinta | [ ] "Mahar: kenapa masih ada sampai sekarang?" |
 | Rab 16 Des | [ ] "Kalau pasanganmu sering bilang 'terserah'…" | – | [ ] "Kenapa kamu tertarik pada bau orang tertentu?" (teaser #12) |
 | Kam 17 Des | [ ] "Suara pasangan bikin kamu nyaman? Ini sebabnya" (teaser #12) | [ ] #12 Kenapa kamu tertarik pada orang tertentu? (wajah, suara, bau, feromon) | [ ] "Parfum feromon: buang uang?" |
@@ -86,6 +88,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 Satu video maraton (30–45 menit) per bulan, di hari tanpa video panjang, 17.00 WIB. #1: Min 13 Des. #2 (Jan 2027): "Sejarah & Budaya Asmara" (Kamasutra, Serat Centhini, sejarah pernikahan, ciuman, Mosuo/Himba).
 
 ## Cadangan topik
+- Laporan mingguan 14 Des: format "tes dirimu / kamu mungkin salah tebak" paling kuat (liking gap 105%, peluk 82%) → ide Short: **"Kamu pikir kamu pendengar yang baik? Tes 1 pertanyaan"**, **"Kamu merasa lebih sering mengalah dari pasanganmu? Hampir semua pasangan merasa begitu"** (bias egosentris pembagian kerja; Ross & Sicoly 1979), **"Kamu yakin tahu bahasa cinta pasanganmu?"** (kamu & pasanganmu).
 Komposisi sejak 7 Des: ±60% "kamu & pasanganmu", ±40% budaya/sejarah/sains yang dibingkai relevan ke penonton (lihat PIPELINE "Perbaikan hook & topik").
 Januari: #? Serat Centhini & Asmaragama (dibingkai: "Leluhurmu lebih terbuka soal ini?") — juga untuk Maraton #2.
 Video: Daya tarik: simetri, suara, bau · Stres, tidur & gairah · Kenapa orang ghosting? · Sejarah kontrasepsi kuno · Kenapa kita cemburu pada mantan pasangan?
