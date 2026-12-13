@@ -1,0 +1,5 @@
+{"hook": [[0.0, "pageflip"], [0.9, "crack"], [2.6, "stamp"]],
+ "angka": [[0.2, "paper"], [2.2, "counter"], [5.5, "sparkle"], [7.0, "buzzer"]],
+ "tebak": [[0.2, "whoosh"], [2.5, "gasp"], [5.5, "tick"]],
+ "lambat": [[0.2, "heartfast"], [2.5, "sigh"], [5.5, "stamp"]],
+ "CTA": [[0.1, "whoosh"], [1.5, "pop"], [2.8, "ding"]]}

@@ -1,0 +1,5 @@
+{"hook": [[0.0, "crack"], [0.8, "pills"], [2.4, "stamp"]],
+ "uji": [[0.2, "ding"], [1.6, "pills"], [3.2, "pop"], [5.0, "pageflip"]],
+ "hasil": [[0.2, "tick"], [2.0, "bounce"], [5.0, "mri"], [7.0, "sparkle"]],
+ "tapi": [[0.1, "buzzer"], [3.5, "zap"], [7.0, "ouch"]],
+ "CTA": [[0.1, "whoosh"], [1.5, "heartfast"], [2.8, "ding"]]}

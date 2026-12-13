@@ -1,0 +1,11 @@
+{"hook": [[0.0, "jingle"], [0.3, "counter"], [3.0, "mri"], [5.5, "zap"], [8.0, "stamp"]],
+ "janji": [[0.2, "whoosh"], [1.5, "pop"], [2.5, "pop"], [3.5, "pop"], [8.5, "sparkle"]],
+ "bab1": [[0.1, "pageflip"], [2.0, "ding"], [5.0, "tick"]],
+ "bab2": [[0.1, "whoosh"], [2.0, "ding"], [4.5, "heartfast"]],
+ "bab3": [[0.1, "whoosh"], [2.0, "ding"], [3.5, "notif"]],
+ "bab4": [[0.1, "whoosh"], [2.0, "ding"], [4.0, "crack"]],
+ "bab5": [[0.1, "whoosh"], [2.0, "ding"], [4.5, "bell"]],
+ "bab6": [[0.1, "whoosh"], [2.0, "ding"], [4.0, "pop"]],
+ "ringkas": [[0.2, "pop"], [1.5, "pop"], [3.0, "pop"], [4.5, "pop"], [6.5, "heartbeat"]],
+ "komentar": [[0.2, "whoosh"], [2.0, "pop"], [6.0, "click"]],
+ "penutup": [[0.2, "harp"], [5.0, "applause"]]}
