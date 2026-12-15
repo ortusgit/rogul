@@ -1,0 +1,5 @@
+{"hook": [[0.0, "sniff"], [0.6, "pop"], [2.4, "stamp"]],
+ "kaos": [[0.2, "pop"], [1.2, "yawn"], [3.6, "paper"]],
+ "mhc": [[0.2, "zap"], [1.8, "sparkle"], [4.4, "hmm"]],
+ "pasangan": [[0.2, "sniff"], [2.0, "sigh"], [4.2, "heartfast"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "drumroll"], [3.2, "pop"]]}

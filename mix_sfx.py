@@ -22,7 +22,9 @@ GAIN = {'whoosh': -15, 'pop': -15, 'stamp': -11, 'click': -13, 'heartbeat': -12,
         'sizzle': -15, 'bounce': -14, 'pageflip': -13, 'applause': -16, 'balloon': -15,
         'sniff': -13, 'coins': -14, 'drumroll': -15,
         'ring': -14, 'quill': -13, 'gong': -16, 'poof': -14, 'vibrate': -15, 'door': -13, 'crowd': -17, 'hmm': -14,
-        'kaching': -15, 'organ': -17, 'scroll': -14, 'weddingbells': -17}
+        'kaching': -15, 'organ': -17, 'scroll': -14, 'weddingbells': -17,
+        'scratch': -15, 'shutter': -14, 'clink': -14, 'trombone': -16, 'knock': -13, 'typebell': -14,
+        'match': -15, 'reveal': -14, 'schoolbell': -16, 'unlock': -14, 'candle': -14, 'footsteps': -14}
 # isyarat per adegan: (detik setelah adegan mulai, efek)
 CUES = {
     'judul': [(0.3, 'ding')],

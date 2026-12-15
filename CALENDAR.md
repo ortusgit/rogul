@@ -51,6 +51,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #37 — Kenapa Cincin Kawin di Jari Manis? Alasannya Salah Anatomi (Sel 15 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=IimjpJxIaLA
 - [x] Video #11 — Kenapa Kamu Menikah? Dulu Pernikahan Bukan Soal Cinta (Sel 15 Des, terjadwal 17.00 WIB; arsip: video11) https://www.youtube.com/watch?v=oiL8D8nisEA
 - [x] Short #38 — Mahar Itu Milik Siapa? Kamu Mungkin Salah Jawab (Sel 15 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=QMkElPVxWe0
+- [x] Short #39 — Pasanganmu Bilang "Terserah" Lalu Ngambek? Ini Artinya (Rab 16 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=2VPaQGf-tNY
+- [x] Short #40 — Kenapa Bau Dia Bikin Kamu Nyaman? Ini Kata Sains (Rab 16 Des, terjadwal 20.00 WIB; teaser #12) https://www.youtube.com/watch?v=z4pP1wVbTR0
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -79,13 +81,15 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Min 13 Des | [x] "Patah Hati Bisa Reda dengan Obat Sakit Kepala?" (terjadwal 12.00; `short-obat-patah-hati/`) https://www.youtube.com/watch?v=pZ0z48ckykw | [x] **MARATON #1** "Cinta Kamu Cuma 3 Tahun? Maraton Cinta, Cemburu & Setia" (32:50; terjadwal 17.00; `maraton01/`, arsip: maraton01) https://www.youtube.com/watch?v=O_yf-7YqpEY | [x] "Move On Butuh 11 Minggu? Angka Itu Salah Kutip" (terjadwal 20.00; `short-move-on/`) https://www.youtube.com/watch?v=NZ6AK25yqTE |
 | Sen 14 Des | [x] "Kamu Masih Sering Buka Profil Mantan? Ini Kata Sains" (terjadwal 12.00; `short-stalking-mantan/`) https://www.youtube.com/watch?v=HLQJHREhwh8 | – | [x] "Kamu Mau Menikah Tanpa Cinta? Leluhurmu Mau" (teaser #11; terjadwal 20.00; `short-menikah-cinta/`) https://www.youtube.com/watch?v=J006SSCFISY |
 | Sel 15 Des | [x] "Kenapa Cincin Kawin di Jari Manis? Alasannya Salah Anatomi" (teaser #11; terjadwal 12.00; `short-cincin/`) https://www.youtube.com/watch?v=IimjpJxIaLA | [x] #11 "Kenapa Kamu Menikah? Dulu Pernikahan Bukan Soal Cinta" (terjadwal 17.00; `video11-menikah/`, arsip: video11) https://www.youtube.com/watch?v=oiL8D8nisEA | [x] "Mahar Itu Milik Siapa? Kamu Mungkin Salah Jawab" (terjadwal 20.00; `short-mahar/`) https://www.youtube.com/watch?v=QMkElPVxWe0 |
-| Rab 16 Des | [ ] "Kalau pasanganmu sering bilang 'terserah'…" | – | [ ] "Kenapa kamu tertarik pada bau orang tertentu?" (teaser #12) |
+| Rab 16 Des | [x] "Pasanganmu Bilang "Terserah" Lalu Ngambek?" (terjadwal 12.00; `short-terserah/`) https://www.youtube.com/watch?v=2VPaQGf-tNY | – | [x] "Kenapa Bau Dia Bikin Kamu Nyaman?" (teaser #12; terjadwal 20.00; `short-bau/`) https://www.youtube.com/watch?v=z4pP1wVbTR0 |
 | Kam 17 Des | [ ] "Suara pasangan bikin kamu nyaman? Ini sebabnya" (teaser #12) | [ ] #12 Kenapa kamu tertarik pada orang tertentu? (wajah, suara, bau, feromon) | [ ] "Parfum feromon: buang uang?" |
 | Jum 18 Des | [ ] "Cemburu pada mantan pasangan: wajar atau bahaya?" | – | [ ] "Mitos malam pertama yang masih dipercaya" (teaser #13) |
 | Sab 19 Des | [ ] "Tes keperawanan: kenapa WHO melarang" (teaser #13) | [ ] #13 Mitos keperawanan & malam pertama (bingkai kesehatan, sumber WHO, kalem) | [ ] "Asal mitos 'darah malam pertama'" |
 | Min 20 Des | [ ] "Pasanganmu jarang membalas chat? Ini kata psikologi" | – | [ ] "Kenapa kamu takut crush tahu perasaanmu?" |
 | Sen 21 Des | [ ] "Dia menghilang tanpa kabar? Kenapa orang ghosting" (teaser #14) | – | [ ] "Bisakah kamu jatuh cinta tanpa melihat? Eksperimen sains" |
 | Sel 22 Des | [ ] "Di-ghosting lebih menyakitkan daripada ditolak?" (teaser #14) | [ ] #14 Kenapa orang ghosting? (kamu & pasanganmu; sumber riset ghosting 2018–2024) | [ ] "Cara mengakhiri hubungan tanpa ghosting" |
+| Rab 23 Des | [ ] "Kamu merasa lebih sering mengalah dari pasanganmu? Hampir semua pasangan merasa begitu" (bias egosentris; Ross & Sicoly 1979) | – | [ ] "Kamu pikir kamu pendengar yang baik? Tes 1 pertanyaan" (format tes dirimu) |
+| Kam 24 Des | [ ] "Kurang tidur bikin kamu gampang bertengkar dengan pasangan?" (teaser #15; Gordon & Chen 2014) | [ ] #15 Capek, stres & kurang tidur: kenapa kamu menjauh dari pasangan? (kamu & pasanganmu + sains; reset ElevenLabs 24 Des 11.35 WIB) | [ ] "Kamu yakin tahu bahasa cinta pasanganmu?" |
 
 ## Maraton bulanan
 Satu video maraton (30–45 menit) per bulan, di hari tanpa video panjang, 17.00 WIB. #1: Min 13 Des. #2 (Jan 2027): "Sejarah & Budaya Asmara" (Kamasutra, Serat Centhini, sejarah pernikahan, ciuman, Mosuo/Himba).
