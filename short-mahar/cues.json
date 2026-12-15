@@ -1,0 +1,5 @@
+{"hook": [[0.0, "coins"], [0.6, "pop"], [2.5, "hmm"], [5.0, "stamp"]],
+ "babilonia": [[0.2, "clay"], [2.0, "coins"], [4.5, "gavel"]],
+ "islam": [[0.2, "pageflip"], [1.5, "whoosh"], [3.0, "harp"]],
+ "khi": [[0.3, "gavel"], [2.0, "stamp"], [4.5, "buzzer"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "ding"], [2.4, "pop"]]}

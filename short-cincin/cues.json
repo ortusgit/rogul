@@ -1,0 +1,5 @@
+{"hook": [[0.0, "ring"], [0.5, "pop"], [2.6, "hmm"], [4.0, "stamp"]],
+ "macrobius": [[0.2, "pageflip"], [1.4, "oud"], [4.0, "heartbeat"]],
+ "vena": [[0.3, "sparkle"], [3.2, "buzzer"], [5.0, "heartbeat"]],
+ "tradisi": [[0.2, "whoosh"], [1.2, "ring"], [3.0, "coins"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "ding"], [2.4, "pop"]]}
