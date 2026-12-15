@@ -48,6 +48,9 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #34 — Move On Butuh 11 Minggu? Angka Itu Salah Kutip (Min 13 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=NZ6AK25yqTE
 - [x] Short #35 — Kamu Masih Sering Buka Profil Mantan? Ini Kata Sains (Sen 14 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=HLQJHREhwh8
 - [x] Short #36 — Kamu Mau Menikah Tanpa Cinta? Leluhurmu Mau (Sen 14 Des, terjadwal 20.00 WIB; teaser #11) https://www.youtube.com/watch?v=J006SSCFISY
+- [x] Short #37 — Kenapa Cincin Kawin di Jari Manis? Alasannya Salah Anatomi (Sel 15 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=IimjpJxIaLA
+- [x] Video #11 — Kenapa Kamu Menikah? Dulu Pernikahan Bukan Soal Cinta (Sel 15 Des, terjadwal 17.00 WIB; arsip: video11) https://www.youtube.com/watch?v=oiL8D8nisEA
+- [x] Short #38 — Mahar Itu Milik Siapa? Kamu Mungkin Salah Jawab (Sel 15 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=QMkElPVxWe0
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -75,7 +78,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Sab 12 Des | [x] "Patah Hati Bikin Dadamu Sakit? Itu Bukan Lebay" (terjadwal 12.00; `short-dada-sakit/`) https://www.youtube.com/watch?v=u2C6YtMpzkI | [x] #10 "Patah Hati Bikin Dadamu Sakit? Ini Kata Sains" (terjadwal 17.00; `video10-patah-hati/`, arsip: video10) https://www.youtube.com/watch?v=CJHz_FwBG00 | [x] "Patah Hati Bisa Mengubah Bentuk Jantungmu? Ini Faktanya" (takotsubo; terjadwal 20.00; `short-takotsubo/`) https://www.youtube.com/watch?v=say6nsdZ9bk |
 | Min 13 Des | [x] "Patah Hati Bisa Reda dengan Obat Sakit Kepala?" (terjadwal 12.00; `short-obat-patah-hati/`) https://www.youtube.com/watch?v=pZ0z48ckykw | [x] **MARATON #1** "Cinta Kamu Cuma 3 Tahun? Maraton Cinta, Cemburu & Setia" (32:50; terjadwal 17.00; `maraton01/`, arsip: maraton01) https://www.youtube.com/watch?v=O_yf-7YqpEY | [x] "Move On Butuh 11 Minggu? Angka Itu Salah Kutip" (terjadwal 20.00; `short-move-on/`) https://www.youtube.com/watch?v=NZ6AK25yqTE |
 | Sen 14 Des | [x] "Kamu Masih Sering Buka Profil Mantan? Ini Kata Sains" (terjadwal 12.00; `short-stalking-mantan/`) https://www.youtube.com/watch?v=HLQJHREhwh8 | – | [x] "Kamu Mau Menikah Tanpa Cinta? Leluhurmu Mau" (teaser #11; terjadwal 20.00; `short-menikah-cinta/`) https://www.youtube.com/watch?v=J006SSCFISY |
-| Sel 15 Des | [ ] "Kenapa Cincin Kawin di Jari Manis? Alasannya Salah Anatomi" (teaser #11; menggantikan topik "urusan keluarga" yang sudah dibahas Short #36; draf menunggu persetujuan; `short-cincin/`) | [ ] #11 "Kenapa Kamu Menikah? Dulu Pernikahan Bukan Soal Cinta" (draf; `video11-menikah/`) | [ ] "Mahar Itu Milik Siapa? Kamu Mungkin Salah Jawab" (draf; `short-mahar/`) |
+| Sel 15 Des | [x] "Kenapa Cincin Kawin di Jari Manis? Alasannya Salah Anatomi" (teaser #11; terjadwal 12.00; `short-cincin/`) https://www.youtube.com/watch?v=IimjpJxIaLA | [x] #11 "Kenapa Kamu Menikah? Dulu Pernikahan Bukan Soal Cinta" (terjadwal 17.00; `video11-menikah/`, arsip: video11) https://www.youtube.com/watch?v=oiL8D8nisEA | [x] "Mahar Itu Milik Siapa? Kamu Mungkin Salah Jawab" (terjadwal 20.00; `short-mahar/`) https://www.youtube.com/watch?v=QMkElPVxWe0 |
 | Rab 16 Des | [ ] "Kalau pasanganmu sering bilang 'terserah'…" | – | [ ] "Kenapa kamu tertarik pada bau orang tertentu?" (teaser #12) |
 | Kam 17 Des | [ ] "Suara pasangan bikin kamu nyaman? Ini sebabnya" (teaser #12) | [ ] #12 Kenapa kamu tertarik pada orang tertentu? (wajah, suara, bau, feromon) | [ ] "Parfum feromon: buang uang?" |
 | Jum 18 Des | [ ] "Cemburu pada mantan pasangan: wajar atau bahaya?" | – | [ ] "Mitos malam pertama yang masih dipercaya" (teaser #13) |
