@@ -1,6 +1,6 @@
 # Naskah voice-over video #12: Kenapa Kamu Tertarik pada Dia? Wajah, Suara, atau Bau
 
-Kam 17 Des 2026 17.00 WIB (draf vidIQ 98fbce38-2121-4787-83bb-c03b6ea8f2be, menunggu persetujuan) · folder `video12-tertarik/` · 4:00 (25 adegan, narasi 1,08×, LEAD 0,15, +8 dtk layar akhir) · musik `musik-tertarik.mp3` · thumbnail "tipe idealmu SALAH?"
+Kam 17 Des 2026 17.00 WIB TERJADWAL (disetujui pemilik) · https://www.youtube.com/watch?v=hZiVcY0Ki0c · draf vidIQ 98fbce38-2121-4787-83bb-c03b6ea8f2be · arsip: video12-tertarik.mp4 · folder `video12-tertarik/` · 4:00 (25 adegan, narasi 1,08×, LEAD 0,15, +8 dtk layar akhir) · musik `musik-tertarik.mp3` · thumbnail "tipe idealmu SALAH?"
 
 Status: DRAF — menunggu tinjauan ahli. Suara: Mona (eleven_multilingual_v2).
 
