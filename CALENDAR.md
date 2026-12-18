@@ -95,6 +95,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Sel 22 Des | [ ] "Di-ghosting lebih menyakitkan daripada ditolak?" (teaser #14) | [ ] #14 Kenapa orang ghosting? (kamu & pasanganmu; sumber riset ghosting 2018–2024) | [ ] "Cara mengakhiri hubungan tanpa ghosting" |
 | Rab 23 Des | [ ] "Kamu merasa lebih sering mengalah dari pasanganmu? Hampir semua pasangan merasa begitu" (bias egosentris; Ross & Sicoly 1979) | – | [ ] "Kamu pikir kamu pendengar yang baik? Tes 1 pertanyaan" (format tes dirimu) |
 | Kam 24 Des | [ ] "Kurang tidur bikin kamu gampang bertengkar dengan pasangan?" (teaser #15; Gordon & Chen 2014) | [ ] #15 Capek, stres & kurang tidur: kenapa kamu menjauh dari pasangan? (kamu & pasanganmu + sains; reset ElevenLabs 24 Des 11.35 WIB) | [ ] "Kamu yakin tahu bahasa cinta pasanganmu?" |
+| Jum 25 Des | [ ] "Kamu sudah minta maaf tapi dia masih marah? Ini isi 'maaf' yang ampuh" (kamu & pasanganmu; Lewicki dkk. 2016, 6 komponen permintaan maaf — cek ulang) | – | [ ] "Kenapa kamu canggung bermesraan di depan umum? Aturan PDA di berbagai negara" (budaya, dibingkai kamu) |
+| Sab 26 Des | [ ] "Pasanganmu main ponsel saat bersamamu? Itu namanya phubbing" (teaser #16) | [ ] #16 Phubbing: ponsel diam-diam merusak hubunganmu? (kamu & pasanganmu + sains; Roberts & David 2016 — cek ulang; reset vidIQ 26 Des 14.44 WIB → riset kata kunci setelah reset) | [ ] "Tes dirimu: seberapa sering kamu cek ponsel saat ngobrol dengan dia?" (format tes dirimu) |
 
 ## Maraton bulanan
 Satu video maraton (30–45 menit) per bulan, di hari tanpa video panjang, 17.00 WIB. #1: Min 13 Des. #2 (Jan 2027): "Sejarah & Budaya Asmara" (Kamasutra, Serat Centhini, sejarah pernikahan, ciuman, Mosuo/Himba).
