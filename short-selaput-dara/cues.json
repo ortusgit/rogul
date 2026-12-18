@@ -1,0 +1,5 @@
+{"hook": [[0.0, "padlock"], [0.5, "buzzer"], [2.6, "stamp"]],
+ "bentuk": [[0.2, "pop"], [1.8, "pop"], [4.5, "stretch"], [7.5, "chime"]],
+ "data": [[0.2, "counter"], [5.0, "magnify"], [8.0, "typebell"]],
+ "who": [[0.2, "gavel"], [3.5, "stamp"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "pageflip"], [3.0, "ding"]]}

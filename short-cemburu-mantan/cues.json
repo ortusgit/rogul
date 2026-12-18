@@ -1,0 +1,5 @@
+{"hook": [[0.0, "grumble"], [0.6, "whoosh"], [3.2, "stamp"]],
+ "loop": [[0.2, "pop"], [1.6, "spin"], [4.5, "spin"], [7.0, "paper"]],
+ "banding": [[0.2, "shutter"], [1.4, "magnify"], [4.0, "buzzer"]],
+ "batas": [[0.2, "chime"], [3.0, "alarm"]],
+ "CTA": [[0.1, "whoosh"], [1.2, "heartfast"], [3.4, "ding"]]}
