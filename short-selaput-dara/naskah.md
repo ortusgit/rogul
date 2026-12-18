@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Selaput Dara Itu Segel? Kamu Mungkin Salah Kaprah"
 
-Status: DRAF (menunggu persetujuan pemilik) · Jum 18 Des 2026, 20.00 WIB · Draf vidIQ fdb69d47-e3f3-455a-b65a-4746f1acc132
+Status: TERJADWAL (disetujui pemilik 07.22 WIB) · https://www.youtube.com/watch?v=rufxkDLrsFA · Jum 18 Des 2026, 20.00 WIB · Draf vidIQ fdb69d47-e3f3-455a-b65a-4746f1acc132
 Format: Short 9:16, 39,8 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-mitos.mp3` · Kepala layar: "Selaput dara itu segel?" · Teaser video #13 (Sab 19 Des)
 Catatan: menggantikan topik kalender "Mitos malam pertama yang masih dipercaya" dengan mitos anatomi (segel), supaya tidak tumpang tindih dengan Short 19 Des (tes keperawanan & asal mitos darah). Grafis skematis (cincin/bulan sabit), bukan anatomi.
 

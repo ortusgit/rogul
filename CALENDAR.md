@@ -56,6 +56,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #41 — Kamu Lebih Suka Chat daripada Telepon Dia? Kamu Salah Tebak (Kam 17 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=yUdFXkpa21s
 - [x] Video #12 — Kenapa Kamu Tertarik pada Dia? Wajah, Suara, atau Bau (Kam 17 Des, terjadwal 17.00 WIB; arsip: video12) https://www.youtube.com/watch?v=hZiVcY0Ki0c
 - [x] Short #42 — Parfum Feromon Bikin Kamu Lebih Menarik? Tahan Dulu Dompetmu (Kam 17 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=h5ECTB1NwsU
+- [x] Short #43 — Kamu Cemburu pada Mantan Pasanganmu? Ini Kata Sains (Jum 18 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=nbyh8Sm7zrw
+- [x] Short #44 — Selaput Dara Itu Segel? Kamu Mungkin Salah Kaprah (Jum 18 Des, terjadwal 20.00 WIB; teaser #13) https://www.youtube.com/watch?v=rufxkDLrsFA
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -86,7 +88,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Sel 15 Des | [x] "Kenapa Cincin Kawin di Jari Manis? Alasannya Salah Anatomi" (teaser #11; terjadwal 12.00; `short-cincin/`) https://www.youtube.com/watch?v=IimjpJxIaLA | [x] #11 "Kenapa Kamu Menikah? Dulu Pernikahan Bukan Soal Cinta" (terjadwal 17.00; `video11-menikah/`, arsip: video11) https://www.youtube.com/watch?v=oiL8D8nisEA | [x] "Mahar Itu Milik Siapa? Kamu Mungkin Salah Jawab" (terjadwal 20.00; `short-mahar/`) https://www.youtube.com/watch?v=QMkElPVxWe0 |
 | Rab 16 Des | [x] "Pasanganmu Bilang "Terserah" Lalu Ngambek?" (terjadwal 12.00; `short-terserah/`) https://www.youtube.com/watch?v=2VPaQGf-tNY | – | [x] "Kenapa Bau Dia Bikin Kamu Nyaman?" (teaser #12; terjadwal 20.00; `short-bau/`) https://www.youtube.com/watch?v=z4pP1wVbTR0 |
 | Kam 17 Des | [x] "Kamu Lebih Suka Chat daripada Telepon Dia? Kamu Salah Tebak" (teaser #12; terjadwal 12.00; `short-telepon/`) https://www.youtube.com/watch?v=yUdFXkpa21s | [x] #12 "Kenapa Kamu Tertarik pada Dia? Wajah, Suara, atau Bau" (terjadwal 17.00; `video12-tertarik/`, arsip: video12) https://www.youtube.com/watch?v=hZiVcY0Ki0c | [x] "Parfum Feromon Bikin Kamu Lebih Menarik? Tahan Dulu Dompetmu" (terjadwal 20.00; `short-feromon/`) https://www.youtube.com/watch?v=h5ECTB1NwsU |
-| Jum 18 Des | [ ] "Kamu Cemburu pada Mantan Pasanganmu? Ini Kata Sains" (draf 12.00; `short-cemburu-mantan/`) | – | [ ] "Selaput Dara Itu Segel? Kamu Mungkin Salah Kaprah" (teaser #13; draf 20.00; `short-selaput-dara/`) |
+| Jum 18 Des | [x] "Kamu Cemburu pada Mantan Pasanganmu? Ini Kata Sains" (terjadwal 12.00; `short-cemburu-mantan/`) https://www.youtube.com/watch?v=nbyh8Sm7zrw | – | [x] "Selaput Dara Itu Segel? Kamu Mungkin Salah Kaprah" (teaser #13; terjadwal 20.00; `short-selaput-dara/`) https://www.youtube.com/watch?v=rufxkDLrsFA |
 | Sab 19 Des | [ ] "Tes keperawanan: kenapa WHO melarang" (teaser #13) | [ ] #13 Mitos keperawanan & malam pertama (bingkai kesehatan, sumber WHO, kalem) | [ ] "Asal mitos 'darah malam pertama'" |
 | Min 20 Des | [ ] "Pasanganmu jarang membalas chat? Ini kata psikologi" | – | [ ] "Kenapa kamu takut crush tahu perasaanmu?" |
 | Sen 21 Des | [ ] "Dia menghilang tanpa kabar? Kenapa orang ghosting" (teaser #14) | – | [ ] "Bisakah kamu jatuh cinta tanpa melihat? Eksperimen sains" |

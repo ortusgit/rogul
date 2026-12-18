@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Kamu Cemburu pada Mantan Pasanganmu? Ini Kata Sains"
 
-Status: DRAF (menunggu persetujuan pemilik) · Jum 18 Des 2026, 12.00 WIB · Draf vidIQ a4f30231-5971-47a9-8d37-bb8ebb81bdd1
+Status: TERJADWAL (disetujui pemilik 07.22 WIB) · https://www.youtube.com/watch?v=nbyh8Sm7zrw · Jum 18 Des 2026, 12.00 WIB · Draf vidIQ a4f30231-5971-47a9-8d37-bb8ebb81bdd1
 Format: Short 9:16, 39,7 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-cemburu.mp3` (baru) · Kepala layar: "Kamu cemburu pada mantannya?" · CTA → Maraton #1 bagian 3 (cemburu, 10:19)
 
 **short-01.mp3** (hook): Kamu cemburu pada mantan pasanganmu, padahal mereka sudah lama putus? Itu ada namanya: cemburu retroaktif.
