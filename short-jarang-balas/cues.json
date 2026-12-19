@@ -1,0 +1,5 @@
+{"hook": [[0.0, "notif"], [0.6, "notif"], [1.2, "notif"], [2.8, "stamp"]],
+ "studi": [[0.2, "counter"], [3.0, "pop"], [5.4, "paper"]],
+ "mirip": [[0.2, "typing"], [1.5, "chime"], [4.0, "sparkle"]],
+ "beda": [[0.1, "notif"], [0.5, "notif"], [1.0, "notif"], [2.2, "vibrate"], [4.5, "pop"]],
+ "CTA": [[0.1, "whoosh"], [1.2, "notif"], [3.4, "ding"]]}
