@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Pasanganmu Jarang Balas Chat? Ini Kata Psikologi"
 
-Status: DRAF (menunggu persetujuan) · Min 20 Des 2026, 12.00 WIB · Draf vidIQ 57b212e3-1fba-4906-820e-c9eea09b6ed4
+Status: TERJADWAL (disetujui pemilik 06.55 WIB) · https://www.youtube.com/watch?v=dAEDUCvKkHE · Min 20 Des 2026, 12.00 WIB · Draf vidIQ 57b212e3-1fba-4906-820e-c9eea09b6ed4
 Format: Short 9:16, 36,0 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-lofi.mp3` · Kepala layar: "Dia jarang balas chat?" · CTA → video #5 konflik
 
 **short-01.mp3** (hook): Pasanganmu jarang membalas chat, lalu kamu merasa tidak disayang? Tunggu dulu.
