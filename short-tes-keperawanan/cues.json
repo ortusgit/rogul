@@ -1,0 +1,5 @@
+{"hook": [[0.0, "click"], [0.4, "hmm"], [3.0, "buzzer"], [3.4, "stamp"]],
+ "who": [[0.2, "whoosh"], [3.0, "pageflip"], [7.0, "gavel"], [7.4, "stamp"]],
+ "indo": [[0.2, "whistle"], [3.5, "pageflip"], [6.5, "stamp"], [7.0, "chime"]],
+ "why": [[0.2, "pop"], [4.0, "ouch"], [6.0, "sigh"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "pop"], [3.0, "ding"]]}
