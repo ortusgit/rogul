@@ -58,6 +58,9 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #42 — Parfum Feromon Bikin Kamu Lebih Menarik? Tahan Dulu Dompetmu (Kam 17 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=h5ECTB1NwsU
 - [x] Short #43 — Kamu Cemburu pada Mantan Pasanganmu? Ini Kata Sains (Jum 18 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=nbyh8Sm7zrw
 - [x] Short #44 — Selaput Dara Itu Segel? Kamu Mungkin Salah Kaprah (Jum 18 Des, terjadwal 20.00 WIB; teaser #13) https://www.youtube.com/watch?v=rufxkDLrsFA
+- [x] Short #45 — Dokter Bisa Tahu Kamu Masih Perawan? WHO: Tidak Bisa (Sab 19 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=o7Fa2P8jrz0
+- [x] Video #13 — Kamu Kira Malam Pertama Harus Berdarah? Itu Mitos (Sab 19 Des, terjadwal 17.00 WIB; arsip: video13-keperawanan) https://www.youtube.com/watch?v=gXppunixHIA
+- [x] Short #46 — Darah Malam Pertama Bukti Perawan? Dulu Bahkan Dipalsukan (Sab 19 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=a5KmyTzzf3o
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -89,7 +92,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Rab 16 Des | [x] "Pasanganmu Bilang "Terserah" Lalu Ngambek?" (terjadwal 12.00; `short-terserah/`) https://www.youtube.com/watch?v=2VPaQGf-tNY | – | [x] "Kenapa Bau Dia Bikin Kamu Nyaman?" (teaser #12; terjadwal 20.00; `short-bau/`) https://www.youtube.com/watch?v=z4pP1wVbTR0 |
 | Kam 17 Des | [x] "Kamu Lebih Suka Chat daripada Telepon Dia? Kamu Salah Tebak" (teaser #12; terjadwal 12.00; `short-telepon/`) https://www.youtube.com/watch?v=yUdFXkpa21s | [x] #12 "Kenapa Kamu Tertarik pada Dia? Wajah, Suara, atau Bau" (terjadwal 17.00; `video12-tertarik/`, arsip: video12) https://www.youtube.com/watch?v=hZiVcY0Ki0c | [x] "Parfum Feromon Bikin Kamu Lebih Menarik? Tahan Dulu Dompetmu" (terjadwal 20.00; `short-feromon/`) https://www.youtube.com/watch?v=h5ECTB1NwsU |
 | Jum 18 Des | [x] "Kamu Cemburu pada Mantan Pasanganmu? Ini Kata Sains" (terjadwal 12.00; `short-cemburu-mantan/`) https://www.youtube.com/watch?v=nbyh8Sm7zrw | – | [x] "Selaput Dara Itu Segel? Kamu Mungkin Salah Kaprah" (teaser #13; terjadwal 20.00; `short-selaput-dara/`) https://www.youtube.com/watch?v=rufxkDLrsFA |
-| Sab 19 Des | [ ] "Tes keperawanan: kenapa WHO melarang" (teaser #13) | [ ] #13 Mitos keperawanan & malam pertama (bingkai kesehatan, sumber WHO, kalem) | [ ] "Asal mitos 'darah malam pertama'" |
+| Sab 19 Des | [x] "Dokter Bisa Tahu Kamu Masih Perawan? WHO: Tidak Bisa" (teaser #13; terjadwal 12.00; `short-tes-keperawanan/`) https://www.youtube.com/watch?v=o7Fa2P8jrz0 | [x] #13 "Kamu Kira Malam Pertama Harus Berdarah? Itu Mitos" (4:11; terjadwal 17.00; `video13-keperawanan/`, arsip: video13-keperawanan) https://www.youtube.com/watch?v=gXppunixHIA | [x] "Darah Malam Pertama Bukti Perawan? Dulu Bahkan Dipalsukan" (terjadwal 20.00; `short-darah-malam/`) https://www.youtube.com/watch?v=a5KmyTzzf3o |
 | Min 20 Des | [ ] "Pasanganmu jarang membalas chat? Ini kata psikologi" | – | [ ] "Kenapa kamu takut crush tahu perasaanmu?" |
 | Sen 21 Des | [ ] "Dia menghilang tanpa kabar? Kenapa orang ghosting" (teaser #14) | – | [ ] "Bisakah kamu jatuh cinta tanpa melihat? Eksperimen sains" |
 | Sel 22 Des | [ ] "Di-ghosting lebih menyakitkan daripada ditolak?" (teaser #14) | [ ] #14 Kenapa orang ghosting? (kamu & pasanganmu; sumber riset ghosting 2018–2024) | [ ] "Cara mengakhiri hubungan tanpa ghosting" |
@@ -97,6 +100,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Kam 24 Des | [ ] "Kurang tidur bikin kamu gampang bertengkar dengan pasangan?" (teaser #15; Gordon & Chen 2014) | [ ] #15 Capek, stres & kurang tidur: kenapa kamu menjauh dari pasangan? (kamu & pasanganmu + sains; reset ElevenLabs 24 Des 11.35 WIB) | [ ] "Kamu yakin tahu bahasa cinta pasanganmu?" |
 | Jum 25 Des | [ ] "Kamu sudah minta maaf tapi dia masih marah? Ini isi 'maaf' yang ampuh" (kamu & pasanganmu; Lewicki dkk. 2016, 6 komponen permintaan maaf — cek ulang) | – | [ ] "Kenapa kamu canggung bermesraan di depan umum? Aturan PDA di berbagai negara" (budaya, dibingkai kamu) |
 | Sab 26 Des | [ ] "Pasanganmu main ponsel saat bersamamu? Itu namanya phubbing" (teaser #16) | [ ] #16 Phubbing: ponsel diam-diam merusak hubunganmu? (kamu & pasanganmu + sains; Roberts & David 2016 — cek ulang; reset vidIQ 26 Des 14.44 WIB → riset kata kunci setelah reset) | [ ] "Tes dirimu: seberapa sering kamu cek ponsel saat ngobrol dengan dia?" (format tes dirimu) |
+| Min 27 Des | [ ] "Pasanganmu bilang “aku baik-baik saja” padahal tidak? Ini kata psikologi" (kamu & pasanganmu; menekan emosi — Gross & John 2003, cek ulang) | – | [ ] "Kenapa pengantin dulu dipingit? Asal tradisi pingitan" (budaya, dibingkai kamu; cek sumber) |
 
 ## Maraton bulanan
 Satu video maraton (30–45 menit) per bulan, di hari tanpa video panjang, 17.00 WIB. #1: Min 13 Des. #2 (Jan 2027): "Sejarah & Budaya Asmara" (Kamasutra, Serat Centhini, sejarah pernikahan, ciuman, Mosuo/Himba).
