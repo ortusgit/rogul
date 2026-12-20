@@ -1,0 +1,5 @@
+{"hook": [[0.0, "notif"], [1.2, "vibrate"], [2.4, "poof"], [3.0, "stamp"]],
+ "angka": [[0.2, "typebell"], [1.0, "counter"], [3.8, "pop"], [6.0, "paper"]],
+ "alasan": [[0.3, "buzzer"], [2.2, "chime"], [4.2, "hmm"]],
+ "jodoh": [[0.2, "harp"], [2.6, "poof"], [4.8, "scratch"], [6.2, "stamp"]],
+ "CTA": [[0.1, "whoosh"], [1.0, "footsteps"], [3.6, "ding"]]}

@@ -1,0 +1,5 @@
+{"hook": [[0.0, "click"], [0.4, "heartbeat"], [2.4, "whisper"], [4.0, "stamp"]],
+ "gelap": [[0.2, "typebell"], [1.6, "click"], [3.0, "tick"], [5.6, "paper"]],
+ "hasil": [[0.3, "lecture"], [3.4, "click"], [4.6, "heartfast"], [6.2, "hug"]],
+ "kunci": [[0.3, "chime"], [3.2, "door"], [5.0, "hmm"], [7.6, "stamp"]],
+ "CTA": [[0.1, "whoosh"], [1.4, "sniff"], [4.2, "ding"]]}
