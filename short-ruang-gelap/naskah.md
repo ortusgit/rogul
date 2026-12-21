@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Kamu Bisa Jatuh Cinta Tanpa Melihat? Eksperimen Ruang Gelap"
 
-Status: DRAF (menunggu persetujuan pemilik) · Sen 21 Des 2026, 20.00 WIB · Draf vidIQ dece89f8-6134-41ea-8044-79178c8f0d1d
+Status: TERJADWAL (disetujui pemilik 07.05 WIB) · https://www.youtube.com/watch?v=l5dZNoLOygg · Sen 21 Des 2026, 20.00 WIB · Draf vidIQ dece89f8-6134-41ea-8044-79178c8f0d1d
 Format: Short 9:16, 39,5 detik (narasi 1,1× lalu FINAL 1,04×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-buta.mp3` · Kepala layar: "Jatuh cinta tanpa melihat?" · CTA → video #12 daya tarik
 
 **short-01.mp3** (hook): Bisakah kamu jatuh cinta tanpa melihat wajahnya? Sains pernah mengujinya di ruang gelap gulita.

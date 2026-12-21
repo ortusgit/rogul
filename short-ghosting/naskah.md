@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Dia Menghilang Tanpa Kabar? Ternyata Ini Alasan Ghosting"
 
-Status: DRAF (menunggu persetujuan pemilik) · Sen 21 Des 2026, 12.00 WIB · Draf vidIQ 60ef8a28-616e-4764-a840-9c55676ec181
+Status: TERJADWAL (disetujui pemilik 07.05 WIB) · https://www.youtube.com/watch?v=ymXoCgsuR5Q · Sen 21 Des 2026, 12.00 WIB · Draf vidIQ 60ef8a28-616e-4764-a840-9c55676ec181
 Format: Short 9:16, 33,1 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-ghosting.mp3` · Kepala layar: "Dia menghilang tanpa kabar?" · CTA → video #14 (besok 17.00); link deskripsi sementara → video #10 patah hati
 
 **short-01.mp3** (hook): Dia tiba-tiba menghilang tanpa kabar? Kamu tidak sendirian.

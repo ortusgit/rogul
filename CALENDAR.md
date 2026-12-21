@@ -63,6 +63,8 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 - [x] Short #46 — Darah Malam Pertama Bukti Perawan? Dulu Bahkan Dipalsukan (Sab 19 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=a5KmyTzzf3o
 - [x] Short #47 — Pasanganmu Jarang Balas Chat? Ini Kata Psikologi (Min 20 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=dAEDUCvKkHE
 - [x] Short #48 — Kamu Kira Crush Sudah Tahu Kamu Suka? Belum Tentu (Min 20 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=lp71gIeGKe4
+- [x] Short #49 — Dia Menghilang Tanpa Kabar? Ternyata Ini Alasan Ghosting (Sen 21 Des, terjadwal 12.00 WIB) https://www.youtube.com/watch?v=ymXoCgsuR5Q
+- [x] Short #50 — Kamu Bisa Jatuh Cinta Tanpa Melihat? Eksperimen Ruang Gelap (Sen 21 Des, terjadwal 20.00 WIB) https://www.youtube.com/watch?v=l5dZNoLOygg
 
 
 ## Arsip jadwal lama (sampai 30 Nov)
@@ -96,7 +98,7 @@ Short 12.00 pada hari video memancing ke video itu; Short pada hari lain boleh m
 | Jum 18 Des | [x] "Kamu Cemburu pada Mantan Pasanganmu? Ini Kata Sains" (terjadwal 12.00; `short-cemburu-mantan/`) https://www.youtube.com/watch?v=nbyh8Sm7zrw | – | [x] "Selaput Dara Itu Segel? Kamu Mungkin Salah Kaprah" (teaser #13; terjadwal 20.00; `short-selaput-dara/`) https://www.youtube.com/watch?v=rufxkDLrsFA |
 | Sab 19 Des | [x] "Dokter Bisa Tahu Kamu Masih Perawan? WHO: Tidak Bisa" (teaser #13; terjadwal 12.00; `short-tes-keperawanan/`) https://www.youtube.com/watch?v=o7Fa2P8jrz0 | [x] #13 "Kamu Kira Malam Pertama Harus Berdarah? Itu Mitos" (4:11; terjadwal 17.00; `video13-keperawanan/`, arsip: video13-keperawanan) https://www.youtube.com/watch?v=gXppunixHIA | [x] "Darah Malam Pertama Bukti Perawan? Dulu Bahkan Dipalsukan" (terjadwal 20.00; `short-darah-malam/`) https://www.youtube.com/watch?v=a5KmyTzzf3o |
 | Min 20 Des | [x] "Pasanganmu Jarang Balas Chat? Ini Kata Psikologi" (terjadwal 12.00; `short-jarang-balas/`) https://www.youtube.com/watch?v=dAEDUCvKkHE | – | [x] "Kamu Kira Crush Sudah Tahu Kamu Suka? Belum Tentu" (bias amplifikasi sinyal; terjadwal 20.00; `short-kode-crush/`) https://www.youtube.com/watch?v=lp71gIeGKe4 |
-| Sen 21 Des | [ ] SIAP (draf, menunggu "ya") "Dia Menghilang Tanpa Kabar? Ternyata Ini Alasan Ghosting" (teaser #14; `short-ghosting/`) | – | [ ] SIAP (draf, menunggu "ya") "Kamu Bisa Jatuh Cinta Tanpa Melihat? Eksperimen Ruang Gelap" (Gergen 1973; `short-ruang-gelap/`) |
+| Sen 21 Des | [x] "Dia Menghilang Tanpa Kabar? Ternyata Ini Alasan Ghosting" (teaser #14; terjadwal 12.00; `short-ghosting/`) https://www.youtube.com/watch?v=ymXoCgsuR5Q | – | [x] "Kamu Bisa Jatuh Cinta Tanpa Melihat? Eksperimen Ruang Gelap" (Gergen 1973; terjadwal 20.00; `short-ruang-gelap/`) https://www.youtube.com/watch?v=l5dZNoLOygg |
 | Sel 22 Des | [ ] "Di-ghosting lebih menyakitkan daripada ditolak?" (teaser #14) | [ ] #14 Kenapa orang ghosting? (kamu & pasanganmu; sumber riset ghosting 2018–2024) | [ ] "Cara mengakhiri hubungan tanpa ghosting" |
 | Rab 23 Des | [ ] "Kamu merasa lebih sering mengalah dari pasanganmu? Hampir semua pasangan merasa begitu" (bias egosentris; Ross & Sicoly 1979) | – | [ ] "Kamu pikir kamu pendengar yang baik? Tes 1 pertanyaan" (format tes dirimu) |
 | Kam 24 Des | [ ] "Kurang tidur bikin kamu gampang bertengkar dengan pasangan?" (teaser #15; Gordon & Chen 2014) | [ ] #15 Capek, stres & kurang tidur: kenapa kamu menjauh dari pasangan? (kamu & pasanganmu + sains; reset ElevenLabs 24 Des 11.35 WIB) | [ ] "Kamu yakin tahu bahasa cinta pasanganmu?" |
