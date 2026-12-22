@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Di-ghosting atau Ditolak, Mana Lebih Sakit? Kamu Salah Tebak"
 
-Status: DRAF (menunggu persetujuan) · Sel 22 Des 2026, 12.00 WIB · Draf vidIQ 700f81b7-51f5-4379-88f8-9fd7a98ce52d
+Status: TERJADWAL (disetujui pemilik 07.36 WIB) · https://www.youtube.com/watch?v=wpZG6fh5Jq0 · Sel 22 Des 2026, 12.00 WIB · Draf vidIQ 700f81b7-51f5-4379-88f8-9fd7a98ce52d
 Format: Short 9:16, 39,2 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-sendu.mp3` · Kepala layar: "Di-ghosting atau ditolak?" · CTA → video #14 (17.00)
 
 **short-01.mp3** (hook): Di-ghosting atau ditolak terang-terangan, menurutmu mana yang lebih sakit? Jawabanmu mungkin salah.

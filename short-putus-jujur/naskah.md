@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Mau Putus tapi Takut Menyakiti Dia? Jangan Ghosting"
 
-Status: DRAF (menunggu persetujuan) · Sel 22 Des 2026, 20.00 WIB · Draf vidIQ 971f1b27-81a8-48a2-917d-825a9ac41331
+Status: TERJADWAL (disetujui pemilik 07.36 WIB) · https://www.youtube.com/watch?v=HqVAewbw2o8 · Sel 22 Des 2026, 20.00 WIB · Draf vidIQ 971f1b27-81a8-48a2-917d-825a9ac41331
 Format: Short 9:16, 35,7 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-maaf.mp3` · Kepala layar: "Mau putus tapi takut menyakiti?" · CTA → video #14
 
 **short-01.mp3** (hook): Mau mengakhiri hubungan, tapi menghilang terasa lebih gampang? Tunggu dulu.

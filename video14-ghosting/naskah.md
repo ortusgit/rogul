@@ -1,6 +1,6 @@
 # Naskah voice-over: Video #14, "Kenapa Dia Ghosting Kamu? Ini Kata Psikologi"
 
-Status: DRAF (menunggu persetujuan) · Sel 22 Des 2026, 17.00 WIB
+Status: TERJADWAL (disetujui pemilik 07.36 WIB) · https://www.youtube.com/watch?v=6RjnhV9ypWc · Sel 22 Des 2026, 17.00 WIB · Draf vidIQ 6b14b13d-9d88-443a-81cb-ea39c39402ce · arsip: video14-ghosting
 Format: 16:9, 26 adegan, narasi 1,08×, LEAD 0,15, + 8 dtk layar akhir · Suara: Mona · Musik: `sfx/norm/musik-ghosting.mp3` · Kata kunci vidIQ: "ghosting" (ID ±4.800/bln, kompetisi 62; "kenapa orang ghosting" < 750)
 
 **adegan-01.mp3** (hook): Dia menghilang tanpa kabar, dan kamu kira dia tidak peduli? Riset terbaru: banyak yang ghosting justru karena tidak ingin menyakitimu.
