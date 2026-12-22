@@ -1,0 +1,5 @@
+{"hook": [[0.0, "vanish"], [1.5, "whoosh"], [2.6, "whistle"]],
+ "riset": [[0.2, "typebell"], [2.0, "chime"], [4.4, "grumble"]],
+ "cara": [[0.2, "pop"], [2.2, "pop"], [4.4, "buzzer"], [6.6, "ding"]],
+ "diam": [[0.2, "notif"], [2.4, "boo"], [4.6, "tick"]],
+ "CTA": [[0.1, "whoosh"], [1.2, "sparkle"], [3.2, "ding"]]}
