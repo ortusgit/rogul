@@ -1,0 +1,5 @@
+{"hook": [[0.0, "notif"], [0.6, "fanfare"], [3.2, "hmm"]],
+ "opsi": [[0.1, "pop"], [3.3, "pop"], [6.3, "pop"], [8.6, "tick"]],
+ "jawab": [[0.2, "buzzer"], [1.6, "chime"], [3.8, "typebell"]],
+ "riset": [[0.2, "sparkle"], [2.2, "heartbeat"], [5.6, "pageflip"]],
+ "CTA": [[0.1, "whoosh"], [1.2, "sparkle"], [3.6, "ding"]]}

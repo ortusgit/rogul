@@ -7,7 +7,8 @@ import json, re, subprocess, sys
 name, delta, page, src, out = sys.argv[1], float(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5]
 import os
 SFX = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sfx', 'norm') + '/'
-GAIN = {'snore': -15, 'backspace': -14, 'coffee': -16, 'flop': -15, 'heal': -15, 'static': -17,  # 22 Des
+GAIN = {'scale': -14, 'broom': -13, 'dishes': -15, 'fireworks': -16, 'popper': -14, 'tugrope': -14, 'blink': -15, 'midnight': -15, 'quizmic': -15, 'rewind': -15,  # 23 Des
+        'snore': -15, 'backspace': -14, 'coffee': -16, 'flop': -15, 'heal': -15, 'static': -17,  # 22 Des
         'boo': -14, 'deflate': -14, 'vanish': -15, 'painzap': -14, 'why': -14,  # 21 Des
         'sheetflap': -15, 'stetho': -14, 'fanfare': -16, 'drip': -14,  # 19 Des
         'padlock': -13, 'stretch': -15, 'grumble': -15, 'sneak': -14, 'spin': -18, 'seal': -12, 'chime': -13, 'magnify': -15,  # 18 Des
