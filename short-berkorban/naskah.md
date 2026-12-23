@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Kamu Merasa Paling Berkorban? Pasanganmu Juga Merasa Begitu"
 
-Status: DRAF (menunggu persetujuan) · Rab 23 Des 2026, 12.00 WIB · Draf vidIQ 8230e061-9bbf-4dd1-bb7d-d2226fc3639f
+Status: TERJADWAL (disetujui pemilik 07.14 WIB) · https://www.youtube.com/watch?v=NjXGzZHq5zs · Rab 23 Des 2026, 12.00 WIB · Draf vidIQ 8230e061-9bbf-4dd1-bb7d-d2226fc3639f
 Format: Short 9:16, 39,7 detik (narasi 1,1×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-bias.mp3` · Kepala layar: "Kamu merasa paling banyak berkorban?" · CTA → video #5
 
 **short-01.mp3** (hook): Kamu merasa paling banyak berkorban dalam hubunganmu? Kabar buruknya, pasanganmu juga merasa begitu.

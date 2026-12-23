@@ -1,6 +1,6 @@
 # Naskah voice-over: Short, "Kamu Pendengar yang Baik? Tes 1 Pertanyaan Ini"
 
-Status: DRAF (menunggu persetujuan) · Rab 23 Des 2026, 20.00 WIB · Draf vidIQ 27b0127e-b13b-4fb5-a5f6-372bfcd6cc04
+Status: TERJADWAL (disetujui pemilik 07.14 WIB) · https://www.youtube.com/watch?v=JENA0_nR5i8 · Rab 23 Des 2026, 20.00 WIB · Draf vidIQ 27b0127e-b13b-4fb5-a5f6-372bfcd6cc04
 Format: Short 9:16, 39,9 detik (narasi 1,1×, lalu final 1,06×), 5 adegan, LEAD 0,05 · Suara: Mona · Musik: `sfx/norm/musik-dengar.mp3` · Kepala layar: "Kamu pendengar yang baik? Tes 1 pertanyaan" · CTA → video #5
 
 **short-01.mp3** (hook): Tes satu pertanyaan. Pasanganmu bilang: aku naik jabatan! Apa jawaban pertamamu?
