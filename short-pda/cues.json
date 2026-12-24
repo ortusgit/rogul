@@ -1,0 +1,5 @@
+{"hook": [[0.2, "pop"], [1.0, "whisper"], [2.6, "stamp"]],
+ "dubai": [[0.3, "kiss"], [1.6, "padlock"], [3.6, "gavel"]],
+ "aceh": [[0.3, "gong"], [2.2, "gavel"]],
+ "eropa": [[0.3, "harp"], [2.0, "chime"], [3.6, "stamp"]],
+ "CTA": [[0.3, "ding"]]}

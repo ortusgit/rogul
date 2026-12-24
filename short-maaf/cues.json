@@ -1,0 +1,5 @@
+{"hook": [[0.2, "pop"], [1.0, "grumble"], [2.6, "stamp"]],
+ "studi": [[0.2, "counter"], [2.4, "pop"], [3.4, "pop"], [4.4, "paper"]],
+ "juara": [[0.2, "fanfare"], [1.6, "chime"], [4.0, "buzzer"]],
+ "kedua": [[0.2, "typebell"], [1.2, "sparkle"], [3.0, "deflate"]],
+ "CTA": [[0.3, "ding"]]}
