@@ -1,0 +1,5 @@
+{"hook": [[0.1, "alarm"], [1.2, "grumble"], [2.2, "stamp"]],
+ "diary": [[0.3, "pageflip"], [1.5, "snore"], [4.5, "pop"]],
+ "lab": [[0.4, "pop"], [2.5, "buzzer"]],
+ "dua": [[0.3, "snore"], [2.2, "hmm"]],
+ "CTA": [[0.3, "ding"]]}

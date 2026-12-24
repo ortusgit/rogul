@@ -1,0 +1,5 @@
+{"hook": [[0.3, "pop"], [1.0, "hmm"], [2.4, "stamp"]],
+ "studi": [[0.2, "pop"], [1.5, "pop"], [3.0, "paper"]],
+ "selisih": [[0.6, "buzzer"], [2.0, "deflate"]],
+ "waktu": [[0.2, "pageflip"], [1.2, "pageflip"], [2.6, "gong"]],
+ "CTA": [[0.3, "ding"]]}
