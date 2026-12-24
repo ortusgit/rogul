@@ -1,7 +1,8 @@
 # Kurang Tidur Bikin Kamu Gampang Bertengkar dengan Pasangan?
 
 Short · Kam 24 Des 2026 12.00 WIB · teaser video #15 · musik-malam
-Status: draf menunggu persetujuan pemilik.
+Status: disetujui 24 Des 07.25 WIB, terjadwal.
+Link: https://www.youtube.com/watch?v=pTX7PBioCpM
 
 Voice: Mona (zjmMdjff4JG35O3EQJBV), eleven_multilingual_v2, tempo 1,1×.
 

@@ -1,7 +1,8 @@
 # Capek & Kurang Tidur Bikin Kamu Menjauh dari Pasangan?
 
 Video panjang #15 · Kam 24 Des 2026 17.00 WIB · 4:11 + 8 dtk layar akhir · musik-capek · kata kunci: kurang tidur / efek kurang tidur (ID < 750/bln)
-Status: draf menunggu persetujuan pemilik.
+Status: disetujui 24 Des 07.25 WIB, terjadwal.
+Link: https://www.youtube.com/watch?v=bGNYhaXe7B0
 
 Voice: Mona (zjmMdjff4JG35O3EQJBV), eleven_multilingual_v2, tempo 1,08×.
 

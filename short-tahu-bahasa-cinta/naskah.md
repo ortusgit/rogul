@@ -1,7 +1,8 @@
 # Kamu Yakin Tahu Bahasa Cinta Pasanganmu? Belum Tentu
 
 Short · Kam 24 Des 2026 20.00 WIB · musik-manis
-Status: draf menunggu persetujuan pemilik.
+Status: disetujui 24 Des 07.25 WIB, terjadwal.
+Link: https://www.youtube.com/watch?v=GlfR8IzKcdE
 
 Voice: Mona (zjmMdjff4JG35O3EQJBV), eleven_multilingual_v2, tempo 1,1×.
 
