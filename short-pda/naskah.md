@@ -1,7 +1,8 @@
 # Kamu Canggung Bermesraan di Depan Umum? Ini Sebabnya
 
 Short · Jum 25 Des 2026 20.00 WIB · musik-pda
-Status: draf vidIQ, menunggu persetujuan.
+Status: disetujui 25 Des 07.41 WIB, terjadwal.
+Link: https://www.youtube.com/watch?v=5Bc9EyVTeYk
 
 Voice: Mona (zjmMdjff4JG35O3EQJBV), eleven_multilingual_v2, tempo 1,1×.
 
