@@ -1,6 +1,8 @@
 # Pasanganmu Main HP Saat Bersamamu? Itu Namanya Phubbing
 
 Short · Sab 26 Des 2026 12.00 WIB · teaser #16 · musik-phubbing · 34,8 dtk · tempo 1,1×
+Status: disetujui 26 Des 07.46 WIB, terjadwal.
+Link: https://www.youtube.com/watch?v=uH-va1TKZgA
 
 Voice: Mona (zjmMdjff4JG35O3EQJBV), eleven_multilingual_v2.
 

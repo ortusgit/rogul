@@ -1,6 +1,8 @@
 # Phubbing: Ponsel Diam-diam Merusak Hubunganmu?
 
 Video panjang #16 · Sab 26 Des 2026 17.00 WIB · musik-phubbing · kata kunci: phubbing (±9.000/bln global, kompetisi 55), phubbing psychology (kompetisi 16) · tempo 1,08×
+Status: disetujui 26 Des 07.46 WIB, terjadwal.
+Link: https://www.youtube.com/watch?v=ygCPFwM9-2I
 
 Voice: Mona (zjmMdjff4JG35O3EQJBV), eleven_multilingual_v2.
 

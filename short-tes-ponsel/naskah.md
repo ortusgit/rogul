@@ -1,6 +1,8 @@
 # Berapa Kali Kamu Cek HP Saat Ngobrol dengan Dia? Tes Dirimu
 
 Short · Sab 26 Des 2026 20.00 WIB · format tes dirimu · musik-tes · 35,4 dtk · tempo 1,1× lalu 1,07×
+Status: disetujui 26 Des 07.46 WIB, terjadwal.
+Link: https://www.youtube.com/watch?v=7CIb-qywj3Q
 
 Voice: Mona (zjmMdjff4JG35O3EQJBV), eleven_multilingual_v2.
 
