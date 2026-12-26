@@ -1,7 +1,8 @@
 # Kenapa Pengantin Dulu Dipingit? Kamu Sanggup Sebulan?
 
 Short · Min 27 Des 2026 20.00 WIB · budaya dibingkai kamu · musik-pingit · tempo 1,1×
-Status: draf, menunggu persetujuan.
+Status: disetujui 27 Des 06.56 WIB, terjadwal 20.00 WIB.
+Link: https://www.youtube.com/watch?v=SpgkdS_-va8
 
 Voice: Mona (zjmMdjff4JG35O3EQJBV), eleven_multilingual_v2.
 

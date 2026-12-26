@@ -1,7 +1,8 @@
 # Pasanganmu Bilang “Aku Baik-baik Saja” Padahal Tidak? Ini Kata Psikologi
 
 Short · Min 27 Des 2026 12.00 WIB · kamu & pasanganmu · musik-pendam · tempo 1,1×
-Status: draf, menunggu persetujuan.
+Status: disetujui 27 Des 06.56 WIB, terjadwal 12.00 WIB.
+Link: https://www.youtube.com/watch?v=xZzwnjUrbYQ
 
 Voice: Mona (zjmMdjff4JG35O3EQJBV), eleven_multilingual_v2.
 
