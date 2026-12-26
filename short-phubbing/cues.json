@@ -1,0 +1,5 @@
+{"hook": [[0.05, "notif"], [1.0, "vibrate"], [3.4, "stamp"]],
+ "baylor": [[0.2, "counter"], [2.5, "hmm"]],
+ "konflik": [[0.2, "pop"], [1.2, "grumble"]],
+ "meta": [[0.3, "magnify"], [3.5, "deflate"]],
+ "CTA": [[0.3, "ding"]]}

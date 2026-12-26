@@ -1,0 +1,5 @@
+{"hook": [[0.05, "vibrate"], [0.8, "hmm"], [3.0, "stamp"]],
+ "amati": [[0.3, "shutter"], [1.5, "pop"], [4.5, "notif"]],
+ "lupa": [[0.2, "counter"], [3.5, "why"]],
+ "akrab": [[0.3, "deflate"], [3.5, "typebell"]],
+ "CTA": [[0.3, "ding"]]}
