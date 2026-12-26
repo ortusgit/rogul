@@ -1,0 +1,5 @@
+{"hook": [[0.05, "grumble"], [1.6, "pop"], [3.6, "heartfast"]],
+ "eksperimen": [[0.3, "click"], [2.5, "padlock"], [6.0, "whisper"]],
+ "tensi": [[0.3, "static"], [2.4, "monitor"]],
+ "akrab": [[0.3, "heartbeat"], [3.0, "deflate"]],
+ "CTA": [[0.3, "chime"], [3.5, "ding"]]}

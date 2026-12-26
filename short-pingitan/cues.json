@@ -1,0 +1,5 @@
+{"hook": [[0.05, "door"], [1.2, "pageflip"], [3.4, "stamp"]],
+ "pingit": [[0.2, "jail"], [4.5, "padlock"], [6.8, "gong"]],
+ "alasan": [[0.3, "chime"], [2.6, "sparkle"], [5.4, "heartbeat"]],
+ "kartini": [[0.3, "scroll"], [2.8, "tick"]],
+ "CTA": [[0.3, "weddingbells"], [3.2, "ding"]]}
