@@ -1,0 +1,5 @@
+{"hook": [[0.05, "kiss"], [1.0, "blink"], [3.0, "hmm"]],
+ "eksperimen": [[0.3, "typing"], [3.0, "buzz"]],
+ "hasil": [[0.3, "counter"], [3.4, "buzz"], [5.6, "trombone"]],
+ "fokus": [[0.3, "magnify"], [3.6, "reveal"]],
+ "CTA": [[0.3, "quizmic"], [3.8, "ding"]]}
