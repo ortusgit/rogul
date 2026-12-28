@@ -1,7 +1,8 @@
 # Kamu Kira Cemburu Tanda Sayang? Kamu Mungkin Salah Kaprah
 
 Short · Sen 28 Des 2026 12.00 WIB · kamu & pasanganmu · musik-cemburu · tempo 1,1× · 35,7 dtk
-Status: DRAF vidIQ, menunggu persetujuan pemilik.
+Status: disetujui 28 Des 07.49 WIB, terjadwal.
+Link: https://www.youtube.com/watch?v=c8Ld-Nuqu_0
 
 Voice: Mona (zjmMdjff4JG35O3EQJBV), eleven_multilingual_v2.
 

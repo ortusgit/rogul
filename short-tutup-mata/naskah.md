@@ -1,7 +1,8 @@
 # Kenapa Kamu Tutup Mata Saat Berciuman? Ini Dugaan Sains
 
 Short · Sen 28 Des 2026 20.00 WIB · sains dibingkai kamu · musik-mata · tempo 1,1× · 37,1 dtk
-Status: DRAF vidIQ, menunggu persetujuan pemilik.
+Status: disetujui 28 Des 07.49 WIB, terjadwal.
+Link: https://www.youtube.com/watch?v=vrLLDPFO4qI
 
 Voice: Mona (zjmMdjff4JG35O3EQJBV), eleven_multilingual_v2.
 
