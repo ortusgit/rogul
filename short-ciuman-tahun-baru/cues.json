@@ -1,0 +1,5 @@
+{"hook": [[0.05, "countdown"], [2.9, "fireworks"], [3.8, "kiss"]],
+ "koran": [[0.2, "newspaper"], [3.0, "press"], [5.6, "clink"]],
+ "takhayul": [[0.3, "harp"], [3.6, "rain"]],
+ "romawi": [[0.2, "fanfare"], [2.8, "trombone"]],
+ "CTA": [[0.2, "cork"], [2.6, "snore"], [4.6, "ding"]]}
