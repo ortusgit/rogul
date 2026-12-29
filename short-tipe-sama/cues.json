@@ -1,0 +1,5 @@
+{"hook": [[0.05, "pop"], [0.6, "pop"], [1.2, "pop"], [2.2, "hmm"]],
+ "studi": [[0.3, "typing"], [2.0, "pageflip"]],
+ "mirip": [[0.3, "counter"], [2.6, "morph"]],
+ "nyata": [[0.3, "magnify"], [2.4, "stamp"]],
+ "CTA": [[0.2, "rewind"], [2.2, "quizmic"], [4.0, "ding"]]}

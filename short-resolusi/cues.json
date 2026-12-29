@@ -1,0 +1,5 @@
+{"hook": [[0.05, "fireworks"], [1.6, "popper"], [3.2, "footsteps"]],
+ "studi": [[0.3, "typing"], [2.2, "pageflip"]],
+ "rokok": [[0.3, "match"], [3.6, "crack"], [4.6, "applause"]],
+ "olahraga": [[0.3, "flop"], [3.4, "whistle"], [4.4, "chime"]],
+ "CTA": [[0.2, "typebell"], [2.4, "quizmic"], [4.4, "ding"]]}
