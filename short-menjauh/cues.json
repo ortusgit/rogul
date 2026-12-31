@@ -1,0 +1,5 @@
+{"hook": [[0.05, "heartfast"], [1.0, "footsteps"], [1.6, "whoosh"]],
+ "angka": [[0.1, "counter"], [3.0, "pop"], [6.5, "typebell"]],
+ "tubuh": [[0.3, "hmm"], [3.0, "heartbeat"], [6.5, "shh"]],
+ "kunci": [[0.3, "chime"], [3.6, "checkmark"], [5.6, "buzzer"]],
+ "CTA": [[0.2, "spin"], [1.8, "magnet"], [4.6, "ding"]]}

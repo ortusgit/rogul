@@ -1,0 +1,5 @@
+{"hook": [[0.05, "pageflip"], [0.9, "stamp"], [1.8, "buzzer"]],
+ "angka": [[0.1, "gong"], [3.2, "fanfare"], [6.0, "scroll"]],
+ "isi": [[0.3, "checkmark"], [1.6, "checkmark"], [2.9, "checkmark"], [4.2, "kiss"]],
+ "twist": [[0.3, "whisper"], [4.5, "door"], [6.2, "gasp"]],
+ "CTA": [[0.2, "pageflip"], [2.4, "whoosh"], [4.6, "ding"]]}
