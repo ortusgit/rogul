@@ -1,0 +1,5 @@
+{"hook": [[0.05, "midnight"], [2.4, "slurp"], [4.6, "fireworks"]],
+ "anggur": [[0.2, "press"], [2.6, "tick"], [4.4, "bell"]],
+ "warna": [[0.2, "harp"], [2.4, "kiss"]],
+ "koper": [[0.2, "footsteps"], [3.4, "splash"]],
+ "CTA": [[0.2, "clink"], [2.5, "countdown"], [5.0, "ding"]]}
