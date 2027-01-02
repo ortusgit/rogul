@@ -1,0 +1,5 @@
+{"hook": [[0.05, "gem"], [1.2, "stamp"], [3.2, "scratch"]],
+ "angka": [[0.1, "counter"], [2.5, "radiotune"], [4.5, "typebell"]],
+ "iklan": [[0.2, "typebell"], [2.5, "projector"], [5.6, "shutter"], [7.0, "fanfare"]],
+ "hasil": [[0.1, "kaching"], [2.5, "gem"], [5.5, "weddingbells"]],
+ "CTA": [[0.2, "ring"], [2.2, "hmm"], [5.2, "ding"]]}

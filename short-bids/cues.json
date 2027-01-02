@@ -1,0 +1,5 @@
+{"hook": [[0.05, "bird"], [1.6, "notif"], [3.0, "hmm"]],
+ "angka": [[0.1, "counter"], [3.5, "chime"], [8.0, "buzzer"]],
+ "bids": [[0.3, "listpop"], [2.5, "sigh"], [4.2, "tap"]],
+ "kunci": [[0.2, "bird"], [2.0, "checkmark"], [3.4, "chime"]],
+ "CTA": [[0.2, "vibrate"], [2.0, "listpop"], [4.8, "ding"]]}
