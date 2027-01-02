@@ -1,1 +1,2 @@
-short 12.00 postId 8133a8e9-2fff-45dd-a50f-e16e8642dabb rev 7fdd5046 (draf, belum disetujui)
+short 12.00 postId 8133a8e9-2fff-45dd-a50f-e16e8642dabb rev 7fdd5046 rev awal; disetujui 07.10 WIB
+published: https://www.youtube.com/watch?v=hARDi7vQ3lY

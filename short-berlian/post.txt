@@ -1,1 +1,2 @@
-short 20.00 postId 4729f492-f99f-482c-a074-007b45399dfb rev eb70610d (draf, belum disetujui)
+short 20.00 postId 4729f492-f99f-482c-a074-007b45399dfb rev eb70610d rev awal; disetujui 07.10 WIB
+published: https://www.youtube.com/watch?v=w838mtuC9qA
